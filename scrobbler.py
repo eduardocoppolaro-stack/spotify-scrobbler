@@ -26,57 +26,63 @@ res = requests.get(
 res.raise_for_status()
 itens = res.json().get("items", [])
 
-# 3. Lê o histórico atual e atualiza o cabeçalho se ainda não tiver a coluna capa_url
+# Mapa de capas para preencher músicas antigas que estavam sem capa
+capas_por_chave = {}
+for item in itens:
+    track = item["track"]
+    imagens = track["album"].get("images", [])
+    capa_url = imagens[1]["url"] if len(imagens) > 1 else (imagens[0]["url"] if imagens else "")
+    if capa_url:
+        capas_por_chave[(track["name"], track["album"]["name"])] = capa_url
+
+# 3. Lê o histórico atual e preenche capas vazias
 ja_salvos = set()
 linhas_existentes = []
-arquivo_existe = os.path.isfile(ARQUIVO_CSV)
-precisa_migrar = False
+capas_preenchidas = 0
 
-if arquivo_existe:
+if os.path.isfile(ARQUIVO_CSV):
     with open(ARQUIVO_CSV, mode="r", encoding="utf-8") as f:
         reader = csv.DictReader(f)
-        if reader.fieldnames and "capa_url" not in reader.fieldnames:
-            precisa_migrar = True
         for row in reader:
             ja_salvos.add(row["played_at"])
-            if precisa_migrar:
-                linhas_existentes.append([
-                    row.get("played_at", ""),
-                    row.get("musica", ""),
-                    row.get("artista", ""),
-                    row.get("album", ""),
-                    row.get("duracao_ms", ""),
-                    "",
-                ])
-
-if precisa_migrar:
-    with open(ARQUIVO_CSV, mode="w", newline="", encoding="utf-8") as f:
-        writer = csv.writer(f)
-        writer.writerow(COLUNAS)
-        writer.writerows(linhas_existentes)
-
-# 4. Salva apenas as músicas novas (com a URL da capa)
-novas = 0
-with open(ARQUIVO_CSV, mode="a", newline="", encoding="utf-8") as f:
-    writer = csv.writer(f)
-    if not arquivo_existe:
-        writer.writerow(COLUNAS)
-
-    for item in reversed(itens):
-        played_at = item["played_at"]
-        if played_at not in ja_salvos:
-            track = item["track"]
-            artistas = ", ".join(a["name"] for a in track["artists"])
-            imagens = track["album"].get("images", [])
-            capa_url = imagens[1]["url"] if len(imagens) > 1 else (imagens[0]["url"] if imagens else "")
-            writer.writerow([
-                played_at,
-                track["name"],
-                artistas,
-                track["album"]["name"],
-                track["duration_ms"],
-                capa_url,
+            capa_atual = (row.get("capa_url") or "").strip()
+            if not capa_atual:
+                nova_capa = capas_por_chave.get((row.get("musica", ""), row.get("album", "")), "")
+                if nova_capa:
+                    capa_atual = nova_capa
+                    capas_preenchidas += 1
+            linhas_existentes.append([
+                row.get("played_at", ""),
+                row.get("musica", ""),
+                row.get("artista", ""),
+                row.get("album", ""),
+                row.get("duracao_ms", ""),
+                capa_atual,
             ])
-            novas += 1
 
-print(f"Concluído! {novas} músicas novas salvas.")
+# 4. Adiciona as músicas novas
+novas = 0
+for item in reversed(itens):
+    played_at = item["played_at"]
+    if played_at not in ja_salvos:
+        track = item["track"]
+        artistas = ", ".join(a["name"] for a in track["artists"])
+        imagens = track["album"].get("images", [])
+        capa_url = imagens[1]["url"] if len(imagens) > 1 else (imagens[0]["url"] if imagens else "")
+        linhas_existentes.append([
+            played_at,
+            track["name"],
+            artistas,
+            track["album"]["name"],
+            track["duration_ms"],
+            capa_url,
+        ])
+        novas += 1
+
+# 5. Salva o CSV atualizado
+with open(ARQUIVO_CSV, mode="w", newline="", encoding="utf-8") as f:
+    writer = csv.writer(f)
+    writer.writerow(COLUNAS)
+    writer.writerows(linhas_existentes)
+
+print(f"Concluído! {novas} músicas novas salvas e {capas_preenchidas} capas preenchidas.")
