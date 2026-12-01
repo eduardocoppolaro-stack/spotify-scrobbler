@@ -2,7 +2,7 @@ name: Spotify Scrobbler
 
 on:
   schedule:
-    - cron: '0 * * * *' # Roda automaticamente de hora em hora
+    - cron: '17,47 * * * *' # Roda automaticamente de hora em hora
   workflow_dispatch:    # Permite rodar manualmente quando você quiser testar
 
 permissions:
