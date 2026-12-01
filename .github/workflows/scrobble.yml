@@ -1,0 +1,38 @@
+name: Spotify Scrobbler
+
+on:
+  schedule:
+    - cron: '0 * * * *' # Roda automaticamente de hora em hora
+  workflow_dispatch:    # Permite rodar manualmente quando você quiser testar
+
+permissions:
+  contents: write
+
+jobs:
+  scrobble:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar arquivos do repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instalar biblioteca requests
+        run: pip install requests
+
+      - name: Rodar o Scrobbler
+        env:
+          SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
+          SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
+          SPOTIFY_REFRESH_TOKEN: ${{ secrets.SPOTIFY_REFRESH_TOKEN }}
+        run: python scrobbler.py
+
+      - name: Salvar histórico atualizado
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add historico_spotify.csv
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Atualizar histórico Spotify" && git push)
