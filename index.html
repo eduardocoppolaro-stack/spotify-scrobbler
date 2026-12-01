@@ -146,7 +146,7 @@
 
     async function carregarDados() {
       try {
-        const res = await fetch('historico_spotify.csv?t=' + Date.now());
+        const res = await fetch('https://raw.githubusercontent.com/eduardocoppolaro-stack/spotify-scrobbler/main/historico_spotify.csv?t=' + Date.now());
         if (!res.ok) throw new Error('Arquivo CSV não encontrado');
         const texto = await res.text();
 
