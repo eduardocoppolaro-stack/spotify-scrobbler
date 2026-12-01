@@ -167,7 +167,6 @@
           });
           document.getElementById('ultima-atualizacao').textContent = `Último play registrado: ${ultimo}`;
 
-          // Preenche datas padrão no filtro personalizado
           const inputInicio = document.getElementById('data-inicio');
           const inputFim = document.getElementById('data-fim');
           if (!inputInicio.value) {
@@ -235,9 +234,9 @@
       renderizarLista(filtrarDados());
     }
 
-    function toggleArtista(idx) {
-      const painel = document.getElementById(`artista-detalhe-${idx}`);
-      const seta = document.getElementById(`seta-artista-${idx}`);
+    function toggleExpandir(tipo, idx) {
+      const painel = document.getElementById(`${tipo}-detalhe-${idx}`);
+      const seta = document.getElementById(`seta-${tipo}-${idx}`);
       painel.classList.toggle('hidden');
       seta.classList.toggle('rotate-180');
     }
@@ -342,7 +341,7 @@
           const qtdUnicas = listaMusicas.length;
           return `
             <div>
-              <div onclick="toggleArtista(${i})" class="flex items-center justify-between px-5 py-3 hover:bg-[#222222] transition cursor-pointer select-none">
+              <div onclick="toggleExpandir('artista', ${i})" class="flex items-center justify-between px-5 py-3 hover:bg-[#222222] transition cursor-pointer select-none">
                 <div class="flex items-center gap-3.5 min-w-0">
                   <span class="text-xs font-bold w-6 text-center shrink-0 ${i < 3 ? 'spotify-green' : 'text-neutral-500'}">${i + 1}</span>
                   ${renderizarCapa(item.capa, item.artista)}
@@ -377,28 +376,49 @@
         const mapa = {};
         dados.forEach(d => {
           const chave = `${d.album}|||${d.artista}`;
-          if (!mapa[chave]) mapa[chave] = { album: d.album, artista: d.artista, capa: d.capa_url, plays: 0, ms: 0 };
+          if (!mapa[chave]) mapa[chave] = { album: d.album, artista: d.artista, capa: d.capa_url, plays: 0, ms: 0, musicas: {} };
           if (!mapa[chave].capa && d.capa_url) mapa[chave].capa = d.capa_url;
           mapa[chave].plays++;
           mapa[chave].ms += d.duracao;
+          if (!mapa[chave].musicas[d.musica]) mapa[chave].musicas[d.musica] = 0;
+          mapa[chave].musicas[d.musica]++;
         });
         const top = Object.values(mapa).sort((a, b) => b.plays - a.plays).slice(0, 20);
-        container.innerHTML = top.map((item, i) => `
-          <div class="flex items-center justify-between px-5 py-3 hover:bg-[#222222] transition">
-            <div class="flex items-center gap-3.5 min-w-0">
-              <span class="text-xs font-bold w-6 text-center shrink-0 ${i < 3 ? 'spotify-green' : 'text-neutral-500'}">${i + 1}</span>
-              ${renderizarCapa(item.capa, item.album)}
-              <div class="min-w-0">
-                <p class="text-sm font-medium truncate">${escaparHtml(item.album)}</p>
-                <p class="text-xs text-neutral-400 truncate">${escaparHtml(item.artista)}</p>
+        container.innerHTML = top.map((item, i) => {
+          const listaMusicas = Object.entries(item.musicas).sort((a, b) => b[1] - a[1]);
+          const qtdUnicas = listaMusicas.length;
+          return `
+            <div>
+              <div onclick="toggleExpandir('album', ${i})" class="flex items-center justify-between px-5 py-3 hover:bg-[#222222] transition cursor-pointer select-none">
+                <div class="flex items-center gap-3.5 min-w-0">
+                  <span class="text-xs font-bold w-6 text-center shrink-0 ${i < 3 ? 'spotify-green' : 'text-neutral-500'}">${i + 1}</span>
+                  ${renderizarCapa(item.capa, item.album)}
+                  <div class="min-w-0">
+                    <p class="text-sm font-medium truncate">${escaparHtml(item.album)}</p>
+                    <p class="text-xs text-neutral-400 truncate">${escaparHtml(item.artista)} • ${qtdUnicas} ${qtdUnicas === 1 ? 'faixa' : 'faixas'}</p>
+                  </div>
+                </div>
+                <div class="flex items-center gap-4 shrink-0 ml-4">
+                  <div class="text-right">
+                    <p class="text-sm font-bold">${item.plays}x</p>
+                    <p class="text-[11px] text-neutral-500">${Math.round(item.ms / 60000)} min</p>
+                  </div>
+                  <svg id="seta-album-${i}" xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-neutral-400 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                  </svg>
+                </div>
+              </div>
+              <div id="album-detalhe-${i}" class="hidden bg-[#141414] border-t border-[#242424] px-6 py-3 space-y-2">
+                ${listaMusicas.map(([nomeMusica, plays]) => `
+                  <div class="flex items-center justify-between text-xs pl-9">
+                    <span class="text-neutral-300 truncate pr-4">${escaparHtml(nomeMusica)}</span>
+                    <span class="text-neutral-400 font-semibold shrink-0">${plays}x</span>
+                  </div>
+                `).join('')}
               </div>
             </div>
-            <div class="text-right shrink-0 ml-4">
-              <p class="text-sm font-bold">${item.plays}x</p>
-              <p class="text-[11px] text-neutral-500">${Math.round(item.ms / 60000)} min</p>
-            </div>
-          </div>
-        `).join('');
+          `;
+        }).join('');
 
       } else {
         const recentes = dados.slice(0, 50);
