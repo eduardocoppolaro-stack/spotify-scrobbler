@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Meus Stats Spotify</title>
+
+  <!-- Configurações para abrir como App em tela cheia no celular -->
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Spotify Stats" />
+  <meta name="theme-color" content="#121212" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+
+  <style>
+    body {
+      background-color: #121212;
+      color: #ffffff;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .spotify-green { color: #1DB954; }
+    .bg-spotify-green { background-color: #1DB954; }
+    .card { background-color: #181818; border: 1px solid #282828; }
+    .tab-active { background-color: #1DB954; color: #000000; font-weight: 700; }
+    .tab-inactive { background-color: #282828; color: #b3b3b3; }
+  </style>
+</head>
+<body class="min-h-screen pb-12">
+
+  <!-- Cabeçalho -->
+  <header class="sticky top-0 z-20 bg-[#121212]/90 backdrop-blur-md border-b border-[#282828] px-4 py-4">
+    <div class="max-w-2xl mx-auto flex items-center justify-between">
+      <div>
+        <h1 class="text-xl font-bold tracking-tight flex items-center gap-2">
+          <span class="w-3 h-3 rounded-full bg-spotify-green inline-block"></span>
+          Spotify Stats
+        </h1>
+        <p id="ultima-atualizacao" class="text-xs text-neutral-400 mt-0.5">Carregando histórico...</p>
+      </div>
+      <button onclick="carregarDados()" class="text-xs bg-[#282828] hover:bg-[#383838] px-3 py-1.5 rounded-full text-neutral-200 transition">
+        Atualizar
+      </button>
+    </div>
+
+    <!-- Filtro de Período -->
+    <div class="max-w-2xl mx-auto flex gap-2 mt-3 overflow-x-auto pb-1">
+      <button onclick="mudarPeriodo(7)" id="btn-7" class="filtro-btn tab-inactive text-xs px-3.5 py-1.5 rounded-full whitespace-nowrap transition">7 dias</button>
+      <button onclick="mudarPeriodo(30)" id="btn-30" class="filtro-btn tab-inactive text-xs px-3.5 py-1.5 rounded-full whitespace-nowrap transition">30 dias</button>
+      <button onclick="mudarPeriodo(365)" id="btn-365" class="filtro-btn tab-inactive text-xs px-3.5 py-1.5 rounded-full whitespace-nowrap transition">1 ano</button>
+      <button onclick="mudarPeriodo(0)" id="btn-0" class="filtro-btn tab-active text-xs px-3.5 py-1.5 rounded-full whitespace-nowrap transition">Tudo</button>
+    </div>
+  </header>
+
+  <main class="max-w-2xl mx-auto px-4 mt-5 space-y-6">
+
+    <!-- Cards de Resumo -->
+    <section class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+      <div class="card rounded-2xl p-4">
+        <p class="text-xs text-neutral-400">Plays</p>
+        <p id="stat-plays" class="text-2xl font-bold mt-1">-</p>
+      </div>
+      <div class="card rounded-2xl p-4">
+        <p class="text-xs text-neutral-400">Minutos</p>
+        <p id="stat-minutos" class="text-2xl font-bold mt-1 spotify-green">-</p>
+      </div>
+      <div class="card rounded-2xl p-4">
+        <p class="text-xs text-neutral-400">Artistas</p>
+        <p id="stat-artistas" class="text-2xl font-bold mt-1">-</p>
+      </div>
+      <div class="card rounded-2xl p-4">
+        <p class="text-xs text-neutral-400">Músicas</p>
+        <p id="stat-musicas" class="text-2xl font-bold mt-1">-</p>
+      </div>
+    </section>
+
+    <!-- Gráfico de Horários -->
+    <section class="card rounded-2xl p-4">
+      <h2 class="text-sm font-semibold text-neutral-200 mb-3">Horários em que você mais ouve</h2>
+      <div class="h-44">
+        <canvas id="graficoHoras"></canvas>
+      </div>
+    </section>
+
+    <!-- Abas de Ranking -->
+    <section>
+      <div class="flex gap-2 mb-3">
+        <button onclick="mudarAba('musicas')" id="aba-musicas" class="aba-btn tab-active flex-1 py-2 text-xs rounded-xl transition">Top Músicas</button>
+        <button onclick="mudarAba('artistas')" id="aba-artistas" class="aba-btn tab-inactive flex-1 py-2 text-xs rounded-xl transition">Top Artistas</button>
+        <button onclick="mudarAba('recentes')" id="aba-recentes" class="aba-btn tab-inactive flex-1 py-2 text-xs rounded-xl transition">Recentes</button>
+      </div>
+
+      <div id="lista-conteudo" class="card rounded-2xl divide-y divide-[#282828] overflow-hidden">
+        <p class="p-6 text-center text-sm text-neutral-400">Carregando...</p>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    let todosDados = [];
+    let periodoAtual = 0; // 0 = tudo
+    let abaAtual = 'musicas';
+    let chartHoras = null;
+
+    function escaparHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    async function carregarDados() {
+      try {
+        const res = await fetch('historico_spotify.csv?t=' + Date.now());
+        if (!res.ok) throw new Error('Arquivo CSV não encontrado');
+        const texto = await res.text();
+
+        const parsed = Papa.parse(texto, { header: true, skipEmptyLines: true });
+        todosDados = parsed.data
+          .filter(r => r.played_at && r.musica)
+          .map(r => ({
+            ...r,
+            dataObj: new Date(r.played_at),
+            duracao: parseInt(r.duracao_ms, 10) || 0
+          }))
+          .sort((a, b) => b.dataObj - a.dataObj);
+
+        if (todosDados.length > 0) {
+          const ultimo = todosDados[0].dataObj.toLocaleString('pt-BR', {
+            day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit'
+          });
+          document.getElementById('ultima-atualizacao').textContent = `Último play: ${ultimo}`;
+        } else {
+          document.getElementById('ultima-atualizacao').textContent = 'Nenhum dado ainda';
+        }
+
+        renderizar();
+      } catch (err) {
+        document.getElementById('lista-conteudo').innerHTML =
+          `<p class="p-6 text-center text-sm text-red-400">Erro ao carregar historico_spotify.csv. Verifique se o arquivo está na raiz do repositório.</p>`;
+      }
+    }
+
+    function filtrarDados() {
+      if (periodoAtual === 0) return todosDados;
+      const limite = new Date(Date.now() - periodoAtual * 24 * 60 * 60 * 1000);
+      return todosDados.filter(d => d.dataObj >= limite);
+    }
+
+    function mudarPeriodo(dias) {
+      periodoAtual = dias;
+      document.querySelectorAll('.filtro-btn').forEach(btn => {
+        btn.classList.remove('tab-active');
+        btn.classList.add('tab-inactive');
+      });
+      const ativo = document.getElementById(`btn-${dias}`);
+      ativo.classList.remove('tab-inactive');
+      ativo.classList.add('tab-active');
+      renderizar();
+    }
+
+    function mudarAba(aba) {
+      abaAtual = aba;
+      document.querySelectorAll('.aba-btn').forEach(btn => {
+        btn.classList.remove('tab-active');
+        btn.classList.add('tab-inactive');
+      });
+      const ativa = document.getElementById(`aba-${aba}`);
+      ativa.classList.remove('tab-inactive');
+      ativa.classList.add('tab-active');
+      renderizarLista(filtrarDados());
+    }
+
+    function renderizar() {
+      const dados = filtrarDados();
+
+      // KPIs
+      const totalMs = dados.reduce((acc, d) => acc + d.duracao, 0);
+      const minutos = Math.round(totalMs / 60000);
+      const artistasUnicos = new Set(dados.flatMap(d => d.artista.split(',').map(a => a.trim())));
+      const musicasUnicas = new Set(dados.map(d => `${d.musica} - ${d.artista}`));
+
+      document.getElementById('stat-plays').textContent = dados.length.toLocaleString('pt-BR');
+      document.getElementById('stat-minutos').textContent = minutos.toLocaleString('pt-BR');
+      document.getElementById('stat-artistas').textContent = artistasUnicos.size.toLocaleString('pt-BR');
+      document.getElementById('stat-musicas').textContent = musicasUnicas.size.toLocaleString('pt-BR');
+
+      renderizarGraficoHoras(dados);
+      renderizarLista(dados);
+    }
+
+    function renderizarGraficoHoras(dados) {
+      const contagemHoras = Array(24).fill(0);
+      dados.forEach(d => contagemHoras[d.dataObj.getHours()]++);
+
+      const ctx = document.getElementById('graficoHoras').getContext('2d');
+      if (chartHoras) chartHoras.destroy();
+
+      chartHoras = new Chart(ctx, {
+        type: 'bar',
+        data: {
+          labels: Array.from({ length: 24 }, (_, i) => `${i}h`),
+          datasets: [{
+            data: contagemHoras,
+            backgroundColor: '#1DB954',
+            borderRadius: 4
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: false } },
+          scales: {
+            x: { grid: { display: false }, ticks: { color: '#9ca3af', font: { size: 10 } } },
+            y: { grid: { color: '#282828' }, ticks: { color: '#9ca3af', precision: 0, font: { size: 10 } } }
+          }
+        }
+      });
+    }
+
+    function renderizarLista(dados) {
+      const container = document.getElementById('lista-conteudo');
+      if (dados.length === 0) {
+        container.innerHTML = `<p class="p-6 text-center text-sm text-neutral-400">Nenhuma música nesse período.</p>`;
+        return;
+      }
+
+      if (abaAtual === 'musicas') {
+        const mapa = {};
+        dados.forEach(d => {
+          const chave = `${d.musica}|||${d.artista}`;
+          if (!mapa[chave]) mapa[chave] = { musica: d.musica, artista: d.artista, plays: 0, ms: 0 };
+          mapa[chave].plays++;
+          mapa[chave].ms += d.duracao;
+        });
+        const top = Object.values(mapa).sort((a, b) => b.plays - a.plays).slice(0, 20);
+        container.innerHTML = top.map((item, i) => `
+          <div class="flex items-center justify-between px-4 py-3 hover:bg-[#222222] transition">
+            <div class="flex items-center gap-3 min-w-0">
+              <span class="text-xs font-bold w-5 text-center ${i < 3 ? 'spotify-green' : 'text-neutral-500'}">${i + 1}</span>
+              <div class="min-w-0">
+                <p class="text-sm font-medium truncate">${escaparHtml(item.musica)}</p>
+                <p class="text-xs text-neutral-400 truncate">${escaparHtml(item.artista)}</p>
+              </div>
+            </div>
+            <div class="text-right shrink-0 ml-3">
+              <p class="text-sm font-bold">${item.plays}x</p>
+              <p class="text-[11px] text-neutral-500">${Math.round(item.ms / 60000)} min</p>
+            </div>
+          </div>
+        `).join('');
+      } else if (abaAtual === 'artistas') {
+        const mapa = {};
+        dados.forEach(d => {
+          d.artista.split(',').map(a => a.trim()).forEach(art => {
+            if (!mapa[art]) mapa[art] = { artista: art, plays: 0, ms: 0 };
+            mapa[art].plays++;
+            mapa[art].ms += d.duracao;
+          });
+        });
+        const top = Object.values(mapa).sort((a, b) => b.plays - a.plays).slice(0, 20);
+        container.innerHTML = top.map((item, i) => `
+          <div class="flex items-center justify-between px-4 py-3 hover:bg-[#222222] transition">
+            <div class="flex items-center gap-3 min-w-0">
+              <span class="text-xs font-bold w-5 text-center ${i < 3 ? 'spotify-green' : 'text-neutral-500'}">${i + 1}</span>
+              <p class="text-sm font-medium truncate">${escaparHtml(item.artista)}</p>
+            </div>
+            <div class="text-right shrink-0 ml-3">
+              <p class="text-sm font-bold">${item.plays}x</p>
+              <p class="text-[11px] text-neutral-500">${Math.round(item.ms / 60000)} min</p>
+            </div>
+          </div>
+        `).join('');
+      } else {
+        const recentes = dados.slice(0, 30);
+        container.innerHTML = recentes.map(item => {
+          const hora = item.dataObj.toLocaleString('pt-BR', {
+            day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit'
+          });
+          return `
+            <div class="flex items-center justify-between px-4 py-3 hover:bg-[#222222] transition">
+              <div class="min-w-0">
+                <p class="text-sm font-medium truncate">${escaparHtml(item.musica)}</p>
+                <p class="text-xs text-neutral-400 truncate">${escaparHtml(item.artista)}</p>
+              </div>
+              <span class="text-[11px] text-neutral-500 shrink-0 ml-3">${hora}</span>
+            </div>
+          `;
+        }).join('');
+      }
+    }
+
+    carregarDados();
+  </script>
+</body>
+</html>
