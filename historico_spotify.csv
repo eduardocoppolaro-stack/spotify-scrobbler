@@ -100,7 +100,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2019-11-02T19:32:49Z,Seven Nation Army,The White Stripes,Elephant,231920,
 2019-11-02T19:37:14Z,Take a Walk,Passion Pit,Gossamer,264493,
 2019-11-02T19:41:11Z,American Idiot,Green Day,American Idiot,176346,
-2019-11-02T19:44:15Z,Fluorescent Adolescent,Arctic Monkeys,Favourite Worst Nightmare,183893,
+2019-11-02T19:44:15Z,Fluorescent Adolescent,Arctic Monkeys,Favourite Worst Nightmare,183893,https://i.scdn.co/image/ab67616d00001e02b1f8da74f225fa1225cdface
 2019-11-02T19:47:38Z,Sex on Fire,Kings of Leon,Only By The Night,203347,
 2019-11-02T19:52:07Z,Can't Stop,Red Hot Chili Peppers,By the Way,269000,
 2019-11-02T19:55:03Z,Ain't No Rest For The Wicked - Original Version,Cage The Elephant,Cage The Elephant,175493,https://i.scdn.co/image/ab67616d00001e02ce6b979ca98da4c27157dc17
@@ -248,7 +248,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2020-04-27T15:18:11Z,Seven Nation Army,The White Stripes,Elephant,231920,
 2020-04-27T15:22:36Z,Take a Walk,Passion Pit,Gossamer,264493,
 2020-04-27T15:26:41Z,American Idiot,Green Day,American Idiot,176346,
-2020-04-27T15:49:50Z,Fluorescent Adolescent,Arctic Monkeys,Favourite Worst Nightmare,183893,
+2020-04-27T15:49:50Z,Fluorescent Adolescent,Arctic Monkeys,Favourite Worst Nightmare,183893,https://i.scdn.co/image/ab67616d00001e02b1f8da74f225fa1225cdface
 2020-04-27T15:53:14Z,Sex on Fire,Kings of Leon,Only By The Night,203347,
 2020-04-27T15:56:54Z,Is This It,The Strokes,Is This It,151333,
 2020-04-27T16:01:23Z,Can't Stop,Red Hot Chili Peppers,By the Way,269000,
@@ -323,8 +323,8 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2020-05-17T00:58:37Z,Panini,Lil Nas X,Panini,34881,
 2020-05-19T01:08:18Z,"Beat Mbappe, Paquetá & Ronaldinho",PES MIL GRAU,"Beat Mbappe, Paquetá & Ronaldinho",45932,
 2020-05-19T20:01:42Z,Pumped Up Kicks,Foster The People,Torches,249761,
-2020-05-19T20:04:54Z,What You Know,Two Door Cinema Club,Tourist History,191411,
-2020-05-19T20:04:54Z,What You Know,Two Door Cinema Club,Tourist History,191411,
+2020-05-19T20:04:54Z,What You Know,Two Door Cinema Club,Tourist History,191411,https://i.scdn.co/image/ab67616d00001e02852930b799f484bf60faacb2
+2020-05-19T20:04:54Z,What You Know,Two Door Cinema Club,Tourist History,191411,https://i.scdn.co/image/ab67616d00001e02852930b799f484bf60faacb2
 2020-05-19T20:08:58Z,Lisztomania,Phoenix,Wolfgang Amadeus Phoenix,241228,
 2020-05-19T20:13:38Z,Paranoid Android - Remastered,Radiohead,OK Computer OKNOTOK 1997 2017,276669,
 2020-05-19T20:17:29Z,Mr. Brightside,The Killers,Hot Fuss,222156,
@@ -377,8 +377,8 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2020-06-06T02:13:36Z,Ain't No Rest For The Wicked - Original Version,Cage The Elephant,Cage The Elephant,175493,https://i.scdn.co/image/ab67616d00001e02ce6b979ca98da4c27157dc17
 2020-06-06T02:16:27Z,Warriors,Imagine Dragons,Smoke + Mirrors,171040,
 2020-06-06T02:19:39Z,Burning,The Whitest Boy Alive,Dreams,191173,
-2020-06-06T02:23:21Z,What You Know,Two Door Cinema Club,Tourist History,191427,
-2020-06-06T02:26:25Z,Fluorescent Adolescent,Arctic Monkeys,Favourite Worst Nightmare,183893,
+2020-06-06T02:23:21Z,What You Know,Two Door Cinema Club,Tourist History,191427,https://i.scdn.co/image/ab67616d00001e02852930b799f484bf60faacb2
+2020-06-06T02:26:25Z,Fluorescent Adolescent,Arctic Monkeys,Favourite Worst Nightmare,183893,https://i.scdn.co/image/ab67616d00001e02b1f8da74f225fa1225cdface
 2020-06-06T02:31:11Z,Giving Up The Gun,Vampire Weekend,Contra,286160,
 2020-06-06T02:35:04Z,Pink Bullets,The Shins,Chutes Too Narrow,233333,
 2020-06-06T02:38:32Z,Dawn Of The Dead,"Does It Offend You, Yeah?",You Have No Idea What You're Getting Yourself Into,207653,
@@ -472,7 +472,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2020-06-06T20:50:13Z,When The Sun Goes Down,Arctic Monkeys,"Whatever People Say I Am, That's What I'm Not",202133,
 2020-06-06T20:53:52Z,Hang Me up to Dry,Cold War Kids,Robbers & Cowards,218787,
 2020-06-06T20:57:33Z,Silhouettes,Friendly Fires,Inflorescent,221627,
-2020-06-06T21:00:45Z,What You Know,Two Door Cinema Club,Tourist History,191427,
+2020-06-06T21:00:45Z,What You Know,Two Door Cinema Club,Tourist History,191427,https://i.scdn.co/image/ab67616d00001e02852930b799f484bf60faacb2
 2020-06-06T21:04:29Z,There's No Home for You Here,The White Stripes,Elephant,223627,
 2020-06-06T21:08:29Z,It's Time,Imagine Dragons,Night Visions,240307,
 2020-06-06T21:11:35Z,The End Has No End,The Strokes,Room On Fire,185435,
@@ -522,7 +522,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2020-06-07T01:02:06Z,When The Sun Goes Down,Arctic Monkeys,"Whatever People Say I Am, That's What I'm Not",202133,
 2020-06-07T01:05:45Z,Hang Me up to Dry,Cold War Kids,Robbers & Cowards,218787,
 2020-06-07T01:09:27Z,Silhouettes,Friendly Fires,Inflorescent,221627,
-2020-06-07T01:12:38Z,What You Know,Two Door Cinema Club,Tourist History,191427,
+2020-06-07T01:12:38Z,What You Know,Two Door Cinema Club,Tourist History,191427,https://i.scdn.co/image/ab67616d00001e02852930b799f484bf60faacb2
 2020-06-07T01:16:22Z,There's No Home for You Here,The White Stripes,Elephant,223627,
 2020-06-07T01:20:53Z,It's Time,Imagine Dragons,Night Visions,240307,
 2020-06-07T01:23:59Z,The End Has No End,The Strokes,Room On Fire,185435,
@@ -787,7 +787,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2020-09-11T15:34:21Z,Every Breath You Take,The Police,Synchronicity,253967,
 2020-09-11T15:37:59Z,Coming Around Again,Carly Simon,Coming Around Again,217686,
 2020-09-11T15:41:45Z,Strangelove,Depeche Mode,The Singles 86-98,225699,
-2020-09-11T15:51:10Z,What You Know,Two Door Cinema Club,Tourist History,191365,
+2020-09-11T15:51:10Z,What You Know,Two Door Cinema Club,Tourist History,191365,https://i.scdn.co/image/ab67616d00001e02852930b799f484bf60faacb2
 2020-09-11T16:19:36Z,Your Love,The Outfield,Super Hits,220679,
 2020-09-11T16:19:36Z,Your Love,The Outfield,Super Hits,220679,
 2020-09-11T20:44:39Z,Don't Worry Be Happy,Bobby McFerrin,The Collection,61391,
@@ -805,7 +805,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2020-09-13T15:32:29Z,Everybody (Backstreet's Back) - Radio Edit,Backstreet Boys,Backstreet's Back,225360,
 2020-09-13T15:36:57Z,Total Eclipse of the Heart,Bonnie Tyler,The Very Best of Bonnie Tyler,267360,
 2020-09-13T15:41:21Z,It's Raining Again,Supertramp,Famous Last Words,264240,
-2020-09-13T19:38:20Z,What You Know,Two Door Cinema Club,Tourist History,140640,
+2020-09-13T19:38:20Z,What You Know,Two Door Cinema Club,Tourist History,140640,https://i.scdn.co/image/ab67616d00001e02852930b799f484bf60faacb2
 2020-09-13T19:41:58Z,Sweet Dreams (Are Made of This) - Remastered,Eurythmics,Sweet Dreams (Are Made Of This),216933,
 2020-09-13T19:45:42Z,I Want To Break Free,Queen,Bohemian Rhapsody,223080,
 2020-09-13T19:50:06Z,Take My Breath Away,Berlin,Take My Breath Away,264213,
@@ -937,7 +937,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2020-09-21T04:35:16Z,E-Pro,Beck,Guero,202340,
 2020-09-21T04:40:19Z,Kids,MGMT,Oracular Spectacular,302789,
 2020-09-21T04:44:24Z,Somebody That I Used To Know,Gotye,Making Mirrors,244879,
-2020-09-21T04:47:36Z,What You Know,Two Door Cinema Club,Tourist History,191426,
+2020-09-21T04:47:36Z,What You Know,Two Door Cinema Club,Tourist History,191426,https://i.scdn.co/image/ab67616d00001e02852930b799f484bf60faacb2
 2020-09-21T04:51:51Z,Last Nite,The Strokes,Is This It,193506,
 2020-09-21T04:55:04Z,Modern Guilt,Beck,Modern Guilt,192448,
 2020-09-21T04:57:38Z,You're So Right,The Strokes,Angles,153760,
@@ -1988,7 +1988,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2020-12-18T21:55:18Z,Section 12 (Hold Me Now),The Polyphonic Spree,Together We're Heavy,270600,
 2020-12-18T21:58:31Z,1901,Phoenix,Wolfgang Amadeus Phoenix,193120,
 2020-12-18T22:01:44Z,Dirty Little Secret,The All-American Rejects,Move Along,193653,
-2020-12-18T22:07:18Z,Maybe Tomorrow,Stereophonics,You Gotta Go There To Come Back,272947,
+2020-12-18T22:07:18Z,Maybe Tomorrow,Stereophonics,You Gotta Go There To Come Back,272947,https://i.scdn.co/image/ab67616d00001e0262e5f8cd227dd6bef37d84d6
 2020-12-18T22:12:04Z,Giving Up the Gun,Vampire Weekend,Contra,286160,
 2020-12-18T22:15:20Z,Men's Needs,The Cribs,"Men's Needs, Women's Needs, Whatever",195698,
 2020-12-18T22:20:12Z,The Rat,The Walkmen,Bows + Arrows,262107,
@@ -37130,7 +37130,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-03-28T14:40:17Z,Bad Boys,Mc IG,Bad Boys,351496,
 2025-03-28T17:40:14Z,Angra dos Reis,Dj Batata,Funk Ostentação,305687,
 2025-03-28T17:45:54Z,Changes,Charles Bradley,Changes,342999,
-2025-03-28T17:49:14Z,The World (Is Going Up in Flames),Charles Bradley,No Time For Dreaming,202492,
+2025-03-28T17:49:14Z,The World (Is Going Up in Flames),Charles Bradley,No Time For Dreaming,202492,https://i.scdn.co/image/ab67616d00001e024e529fde7d61924b18e26ef5
 2025-03-28T20:35:17Z,Losing My Religion,R.E.M.,Out Of Time,239738,
 2025-03-28T20:37:06Z,Hoje o Dia Tá Bonito,MC Marks,Hoje o Dia Tá Bonito,109571,
 2025-03-28T20:40:14Z,Naquela Mesa,Nelson Gonçalves,Passado E Presente,182293,
@@ -39872,7 +39872,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-05-24T23:20:26Z,Honeypie,JAWNY,For Abby,135581,
 2025-05-24T23:22:47Z,Fast Life,GEE LEE,Fast Life,141120,
 2025-05-24T23:25:46Z,3 Nights,Dominic Fike,"Don't Forget About Me, Demos",177666,
-2025-05-24T23:34:51Z,Instant Crush (feat. Julian Casablancas),Daft Punk,Random Access Memories,80707,
+2025-05-24T23:34:51Z,Instant Crush (feat. Julian Casablancas),Daft Punk,Random Access Memories,80707,https://i.scdn.co/image/ab67616d00001e024d22198f946d9b32f25fc263
 2025-05-24T23:38:55Z,Adorei,Grupo Menos É Mais,Plano Piloto,179452,
 2025-05-24T23:42:44Z,Coladin (Minha Deusa),Zé Vaqueiro,Indícios,228301,
 2025-05-24T23:45:21Z,Nada Nada - Ao Vivo,Henrique & Juliano,Novas Histórias,156721,
@@ -40281,7 +40281,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-06-10T21:54:18Z,Move Your Body,Marshall Jefferson,Move Your Body,196109,
 2025-06-10T21:59:18Z,Everything She Wants,Wham!,Make It Big,302693,
 2025-06-10T22:01:39Z,under your spell - slowed,velours,under your spell,144097,
-2025-06-10T22:07:14Z,Instant Crush (feat. Julian Casablancas),Daft Punk,Random Access Memories,337560,
+2025-06-10T22:07:14Z,Instant Crush (feat. Julian Casablancas),Daft Punk,Random Access Memories,337560,https://i.scdn.co/image/ab67616d00001e024d22198f946d9b32f25fc263
 2025-06-10T22:10:21Z,Running Back To You,Royal Intention,Reach Out,190099,
 2025-06-10T22:13:38Z,FOREVER AGAIN,Yeat,LYFESTYLE,199732,
 2025-06-10T22:14:36Z,Meet Her At The Love Parade - Slowed,Vieze Asbak,Meet Her At The Love Parade,61593,
@@ -41182,7 +41182,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-07-21T22:47:22Z,LOVE. FEAT. ZACARI.,Kendrick Lamar,DAMN.,213358,
 2025-07-21T22:50:41Z,The London (feat. J. Cole & Travis Scott),Young Thug,So Much Fun,199185,
 2025-07-21T23:33:31Z,Private Landing (feat. Justin Bieber & Future),Don Toliver,Love Sick,193052,
-2025-07-22T15:01:01Z,End of Beginning,Djo,DECIDE,41963,
+2025-07-22T15:01:01Z,End of Beginning,Djo,DECIDE,41963,https://i.scdn.co/image/ab67616d00001e02987466cc3363ea26094ca3c4
 2025-07-22T23:56:46Z,Sai da Frente do Mano,Dj Gs da Reta velha,Sai da Frente do Mano,111594,
 2025-07-24T04:23:21Z,ASTROTHUNDER,Travis Scott,ASTROWORLD,142938,
 2025-07-24T04:25:51Z,YOSEMITE,Travis Scott,ASTROWORLD,149944,
@@ -41484,9 +41484,9 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-08-02T05:49:59Z,Imprevisto,Yago Oproprio,Imprevisto,139545,
 2025-08-02T05:52:15Z,Não Creio Mais em Nada,Paulo Sérgio,Sucessos Inesquecíveis,136242,
 2025-08-02T05:53:11Z,Deslocado,NAPA,Deslocado,55533,
-2025-08-02T05:56:25Z,End of Beginning,Djo,DECIDE,159099,
+2025-08-02T05:56:25Z,End of Beginning,Djo,DECIDE,159099,https://i.scdn.co/image/ab67616d00001e02987466cc3363ea26094ca3c4
 2025-08-02T05:59:19Z,Watermelon Sugar,Harry Styles,Fine Line,173904,
-2025-08-02T06:01:58Z,End of Beginning,Djo,DECIDE,159099,
+2025-08-02T06:01:58Z,End of Beginning,Djo,DECIDE,159099,https://i.scdn.co/image/ab67616d00001e02987466cc3363ea26094ca3c4
 2025-08-02T06:07:14Z,Gimme! Gimme! Gimme! (A Man After Midnight),ABBA,Voulez-Vous,123677,
 2025-08-02T06:11:10Z,Girls Just Want to Have Fun,Cyndi Lauper,She's So Unusual,236128,
 2025-08-02T06:12:53Z,Gimme! Gimme! Gimme! (A Man After Midnight),ABBA,Voulez-Vous,102801,
@@ -43768,7 +43768,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-10-06T00:10:53Z,Dark Necessities,Red Hot Chili Peppers,The Getaway,301901,
 2025-10-06T00:14:53Z,Sweater Weather,The Neighbourhood,I Love You.,240012,
 2025-10-06T00:18:10Z,Falling Down - Bonus Track,Lil Peep,"Come Over When You're Sober, Pt. 2",196242,
-2025-10-06T00:21:13Z,Fluorescent Adolescent,Arctic Monkeys,Favourite Worst Nightmare,182896,
+2025-10-06T00:21:13Z,Fluorescent Adolescent,Arctic Monkeys,Favourite Worst Nightmare,182896,https://i.scdn.co/image/ab67616d00001e02b1f8da74f225fa1225cdface
 2025-10-06T00:24:36Z,Sex on Fire,Kings of Leon,Only By The Night,203286,
 2025-10-06T00:28:12Z,The Less I Know The Better,Tame Impala,Currents,216298,
 2025-10-06T00:30:57Z,Shut up My Moms Calling,Hotel Ugly,Shut up My Moms Calling,164553,
@@ -44281,7 +44281,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-10-13T21:52:26Z,Falling Down - Bonus Track,Lil Peep,"Come Over When You're Sober, Pt. 2",196242,
 2025-10-13T22:02:39Z,Feel Good Inc.,Gorillaz,Demon Days,394453,https://i.scdn.co/image/ab67616d00001e02622aefd794f6fe4d8e714358
 2025-10-13T22:04:45Z,"Canción del Mariachi (Ilia Topuria ""El Matador"" Anthem)",Antonio Banderas,Mexico and Mariachis,127105,
-2025-10-13T22:07:48Z,Fluorescent Adolescent,Arctic Monkeys,Favourite Worst Nightmare,182896,
+2025-10-13T22:07:48Z,Fluorescent Adolescent,Arctic Monkeys,Favourite Worst Nightmare,182896,https://i.scdn.co/image/ab67616d00001e02b1f8da74f225fa1225cdface
 2025-10-13T22:11:27Z,Come As You Are,Nirvana,Nevermind,218908,
 2025-10-13T22:15:51Z,Adventure of a Lifetime,Coldplay,A Head Full of Dreams,263728,
 2025-10-13T22:19:27Z,The Less I Know The Better,Tame Impala,Currents,216298,
@@ -61110,3 +61110,22 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-12-03T14:53:14.014Z,Out of My League,Fitz and The Tantrums,More Than Just a Dream (Deluxe Edition),209386,https://i.scdn.co/image/ab67616d00001e025e145eb24e282b9554501a27
 2026-12-03T14:59:37.923Z,R U Mine?,Arctic Monkeys,AM,201726,https://i.scdn.co/image/ab67616d00001e024ae1c4c5c45aabe565499163
 2026-12-03T15:04:12.530Z,Wish I Knew You,The Revivalists,Men Amongst Mountains,274093,https://i.scdn.co/image/ab67616d00001e02c5214ee5d4300598a8a95264
+2026-12-03T15:13:53.060Z,Brazil,Declan McKenna,What Do You Think About the Car?,252305,https://i.scdn.co/image/ab67616d00001e0211b78d26863f111044c4060f
+2026-12-03T16:19:57.398Z,Brazil,Declan McKenna,What Do You Think About the Car?,252305,https://i.scdn.co/image/ab67616d00001e0211b78d26863f111044c4060f
+2026-12-03T16:26:45.520Z,The Look,Metronomy,The English Riviera,277653,https://i.scdn.co/image/ab67616d00001e028ca7d89456553e4bbbf3c981
+2026-12-03T16:30:08.509Z,The World (Is Going Up in Flames),"Charles Bradley, Menahan Street Band",No Time For Dreaming,202492,https://i.scdn.co/image/ab67616d00001e024e529fde7d61924b18e26ef5
+2026-12-03T16:35:46.566Z,Instant Crush (feat. Julian Casablancas),"Daft Punk, Julian Casablancas",Random Access Memories,337547,https://i.scdn.co/image/ab67616d00001e024d22198f946d9b32f25fc263
+2026-12-03T16:40:46.685Z,What You Know,Two Door Cinema Club,Tourist History,191400,https://i.scdn.co/image/ab67616d00001e02852930b799f484bf60faacb2
+2026-12-03T16:52:03.228Z,Meet Me Halfway,Black Eyed Peas,THE E.N.D. (THE ENERGY NEVER DIES) [Deluxe Version],284373,https://i.scdn.co/image/ab67616d00001e020bd44f5ff9ecc99f7770acc5
+2026-12-03T16:55:34.982Z,Tighten Up,The Black Keys,Brothers (Deluxe Remastered Anniversary Edition),211336,https://i.scdn.co/image/ab67616d00001e024e8a6ddb81ade2cf14effa8f
+2026-12-03T17:02:01.440Z,How You Like Me Now,The Heavy,The House That Dirt Built,217493,https://i.scdn.co/image/ab67616d00001e02463986d828c59a03f2ab0a3f
+2026-12-03T17:06:03.037Z,Down By The River,Milky Chance,Sadnecessary,241052,https://i.scdn.co/image/ab67616d00001e022001bc1b4dd82d06631fcb9e
+2026-12-03T17:09:37.031Z,Hell N Back,Bakar,Hell N Back (Sped Up),213573,https://i.scdn.co/image/ab67616d00001e023ee73eb16af247a0ea057542
+2026-12-03T17:13:13.431Z,Scar Tissue,Red Hot Chili Peppers,Californication (Deluxe Edition),215906,https://i.scdn.co/image/ab67616d00001e0294d08ab63e57b0cae74e8595
+2026-12-03T17:21:32.356Z,Fluorescent Adolescent,Arctic Monkeys,Favourite Worst Nightmare,183893,https://i.scdn.co/image/ab67616d00001e02b1f8da74f225fa1225cdface
+2026-12-03T17:25:27.247Z,Half Mast,Empire Of The Sun,Walking On A Dream (10th Anniversary Edition),234360,https://i.scdn.co/image/ab67616d00001e02f3aa0e6ca22a382007f61e4d
+2026-12-03T17:29:47.643Z,Your Woman,White Town,Women in Technology,259893,https://i.scdn.co/image/ab67616d00001e020d920d65d4e7c30cedc5eb53
+2026-12-03T17:33:16.835Z,Cigarette Daydreams,Cage The Elephant,Melophobia,208760,https://i.scdn.co/image/ab67616d00001e02415b79227c6cee25f42fbf41
+2026-12-03T17:37:50.332Z,Maybe Tomorrow,Stereophonics,You Gotta Go There To Come Back,272946,https://i.scdn.co/image/ab67616d00001e0262e5f8cd227dd6bef37d84d6
+2026-12-03T17:41:28.930Z,Electric Love,BØRNS,Dopamine,218106,https://i.scdn.co/image/ab67616d00001e02cc2cf912462d8ae4ef856434
+2026-12-03T17:44:08.693Z,End of Beginning,Djo,DECIDE,159245,https://i.scdn.co/image/ab67616d00001e02987466cc3363ea26094ca3c4
