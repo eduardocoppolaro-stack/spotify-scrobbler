@@ -96,7 +96,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2019-04-16T01:33:27Z,The Avengers,Alan Silvestri,The Avengers,80875,
 2019-04-16T01:34:19Z,The Avengers,Alan Silvestri,The Avengers,35108,
 2019-11-02T19:25:14Z,Mr. Brightside,The Killers,Hot Fuss,222107,
-2019-11-02T19:28:57Z,Feel Good Inc.,Gorillaz,Demon Days,222640,
+2019-11-02T19:28:57Z,Feel Good Inc.,Gorillaz,Demon Days,222640,https://i.scdn.co/image/ab67616d00001e02622aefd794f6fe4d8e714358
 2019-11-02T19:32:49Z,Seven Nation Army,The White Stripes,Elephant,231920,
 2019-11-02T19:37:14Z,Take a Walk,Passion Pit,Gossamer,264493,
 2019-11-02T19:41:11Z,American Idiot,Green Day,American Idiot,176346,
@@ -244,7 +244,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2020-04-27T01:54:19Z,What I Know,Sad Puppy,What I Know,208588,
 2020-04-27T01:57:55Z,Remember - Original Mix,Miza,Remember,215667,
 2020-04-27T15:10:37Z,Mr. Brightside,The Killers,Hot Fuss,222107,
-2020-04-27T15:14:19Z,Feel Good Inc.,Gorillaz,Demon Days,222640,
+2020-04-27T15:14:19Z,Feel Good Inc.,Gorillaz,Demon Days,222640,https://i.scdn.co/image/ab67616d00001e02622aefd794f6fe4d8e714358
 2020-04-27T15:18:11Z,Seven Nation Army,The White Stripes,Elephant,231920,
 2020-04-27T15:22:36Z,Take a Walk,Passion Pit,Gossamer,264493,
 2020-04-27T15:26:41Z,American Idiot,Green Day,American Idiot,176346,
@@ -281,14 +281,14 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2020-04-28T02:20:17Z,This Girl Is Gonna Cry,Vikki Carr,Ms. America,59243,
 2020-04-28T02:23:33Z,Não Faz Mal (Tô Carente Mas Eu To Legal),Aysha,"Carrossel, Vol. 2",94083,
 2020-04-28T02:26:08Z,Beautiful Girls,Sean Kingston,Beautiful Girls,154837,
-2020-04-28T02:29:06Z,Do I Wanna Know?,Arctic Monkeys,AM,177947,
+2020-04-28T02:29:06Z,Do I Wanna Know?,Arctic Monkeys,AM,177947,https://i.scdn.co/image/ab67616d00001e024ae1c4c5c45aabe565499163
 2020-04-28T02:34:08Z,Smells Like Teen Spirit,Nirvana,Nevermind,301920,
 2020-04-28T02:38:48Z,Come As You Are,Nirvana,Nevermind,218920,
 2020-04-28T02:42:42Z,Mr. Brightside,The Killers,Hot Fuss,222107,
 2020-04-28T02:45:33Z,Love In a Trashcan,The Raveonettes,Pretty In Black,171587,
 2020-04-28T02:50:42Z,21st Century Breakdown,Green Day,21st Century Breakdown,309107,
 2020-04-28T02:54:55Z,Fire,Kasabian,West Ryder Pauper Lunatic Asylum,252280,
-2020-04-28T18:39:31Z,Do I Wanna Know?,Arctic Monkeys,AM,35608,
+2020-04-28T18:39:31Z,Do I Wanna Know?,Arctic Monkeys,AM,35608,https://i.scdn.co/image/ab67616d00001e024ae1c4c5c45aabe565499163
 2020-04-28T18:40:43Z,"Beat Mbappe, Paquetá & Ronaldinho",PES MIL GRAU,"Beat Mbappe, Paquetá & Ronaldinho",55605,
 2020-04-29T00:42:12Z,"Beat Mbappe, Paquetá & Ronaldinho",PES MIL GRAU,"Beat Mbappe, Paquetá & Ronaldinho",58103,
 2020-04-29T00:44:38Z,Besta Enjaulada (Beat Cr7),PES MIL GRAU,Besta Enjaulada (Beat Cr7),67607,
@@ -296,14 +296,14 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2020-05-01T00:44:38Z,"Beat Mbappe, Paquetá & Ronaldinho",PES MIL GRAU,"Beat Mbappe, Paquetá & Ronaldinho",188684,
 2020-05-01T00:46:12Z,Besta Enjaulada (Beat Cr7),PES MIL GRAU,Besta Enjaulada (Beat Cr7),76810,
 2020-05-01T00:47:27Z,Não Faz Mal (Tô Carente Mas Eu To Legal),Aysha,"Carrossel, Vol. 2",57323,
-2020-05-01T00:52:00Z,Do I Wanna Know?,Arctic Monkeys,AM,272394,
+2020-05-01T00:52:00Z,Do I Wanna Know?,Arctic Monkeys,AM,272394,https://i.scdn.co/image/ab67616d00001e024ae1c4c5c45aabe565499163
 2020-05-01T01:16:03Z,Peraí,Jean Paulo Campos,"Carrossel, Vol. 2",47237,
 2020-05-01T01:25:20Z,Não Faz Mal (Tô Carente Mas Eu To Legal),Aysha,"Carrossel, Vol. 2",76625,
 2020-05-02T02:28:30Z,Não Faz Mal (Tô Carente Mas Eu To Legal),Aysha,"Carrossel, Vol. 2",66178,
-2020-05-03T19:46:17Z,Do I Wanna Know?,Arctic Monkeys,AM,375111,
+2020-05-03T19:46:17Z,Do I Wanna Know?,Arctic Monkeys,AM,375111,https://i.scdn.co/image/ab67616d00001e024ae1c4c5c45aabe565499163
 2020-05-04T05:34:08Z,"Beat Mbappe, Paquetá & Ronaldinho",PES MIL GRAU,"Beat Mbappe, Paquetá & Ronaldinho",179500,
 2020-05-04T05:35:24Z,Não Faz Mal (Tô Carente Mas Eu To Legal),Aysha,"Carrossel, Vol. 2",69684,
-2020-05-04T05:37:14Z,Do I Wanna Know?,Arctic Monkeys,AM,109782,
+2020-05-04T05:37:14Z,Do I Wanna Know?,Arctic Monkeys,AM,109782,https://i.scdn.co/image/ab67616d00001e024ae1c4c5c45aabe565499163
 2020-05-04T05:38:27Z,Pumped Up Kicks,Foster The People,Torches,57514,
 2020-05-04T05:39:32Z,Smells Like Teen Spirit,Nirvana,Nevermind,47570,
 2020-05-04T05:43:01Z,Sugar (feat. Francesco Yates),Robin Schulz,Sugar,177113,
@@ -337,7 +337,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2020-06-05T22:44:48Z,Sex on Fire,Kings of Leon,Only By The Night,203346,
 2020-06-05T22:48:02Z,"Alone, Together",The Strokes,Is This It,188733,
 2020-06-05T22:52:14Z,Fire,Kasabian,West Ryder Pauper Lunatic Asylum,252168,
-2020-06-05T22:55:58Z,Feel Good Inc.,Gorillaz,Demon Days,222634,
+2020-06-05T22:55:58Z,Feel Good Inc.,Gorillaz,Demon Days,222634,https://i.scdn.co/image/ab67616d00001e02622aefd794f6fe4d8e714358
 2020-06-05T23:01:40Z,If I Ever Feel Better,Phoenix,United,266600,
 2020-06-05T23:05:32Z,Seven Nation Army,The White Stripes,Elephant,231920,
 2020-06-05T23:10:20Z,Phantom Limb,The Shins,Wincing The Night Away,287510,
@@ -357,7 +357,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2020-06-06T00:45:02Z,Sex on Fire,Kings of Leon,Only By The Night,203347,
 2020-06-06T00:48:11Z,"Alone, Together",The Strokes,Is This It,188800,
 2020-06-06T00:52:23Z,Fire,Kasabian,West Ryder Pauper Lunatic Asylum,252280,
-2020-06-06T00:56:06Z,Feel Good Inc.,Gorillaz,Demon Days,222640,
+2020-06-06T00:56:06Z,Feel Good Inc.,Gorillaz,Demon Days,222640,https://i.scdn.co/image/ab67616d00001e02622aefd794f6fe4d8e714358
 2020-06-06T01:03:34Z,If I Ever Feel Better,Phoenix,United,266600,
 2020-06-06T01:08:07Z,Seven Nation Army,The White Stripes,Elephant,272648,
 2020-06-06T01:12:55Z,Phantom Limb,The Shins,Wincing The Night Away,287533,
@@ -399,7 +399,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2020-06-06T03:47:15Z,The Denial Twist,The White Stripes,Get Behind Me Satan,155760,
 2020-06-06T03:52:34Z,Weird Fishes/ Arpeggi,Radiohead,In Rainbows,318187,
 2020-06-06T03:56:34Z,It's Time,Imagine Dragons,Night Visions,240307,
-2020-06-06T04:01:38Z,Do I Wanna Know?,Arctic Monkeys,AM,272394,
+2020-06-06T04:01:38Z,Do I Wanna Know?,Arctic Monkeys,AM,272394,https://i.scdn.co/image/ab67616d00001e024ae1c4c5c45aabe565499163
 2020-06-06T04:08:00Z,Radioactive,Imagine Dragons,Night Visions,46722,
 2020-06-06T04:12:44Z,Faith,The Weeknd,After Hours,283227,
 2020-06-06T04:15:09Z,Drip Too Hard (Lil Baby & Gunna),Lil Baby,Drip Harder,145543,
@@ -412,7 +412,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2020-06-06T04:39:00Z,Sex on Fire,Kings of Leon,Only By The Night,203347,
 2020-06-06T04:42:09Z,"Alone, Together",The Strokes,Is This It,188800,
 2020-06-06T04:46:21Z,Fire,Kasabian,West Ryder Pauper Lunatic Asylum,252280,
-2020-06-06T04:50:04Z,Feel Good Inc.,Gorillaz,Demon Days,222640,
+2020-06-06T04:50:04Z,Feel Good Inc.,Gorillaz,Demon Days,222640,https://i.scdn.co/image/ab67616d00001e02622aefd794f6fe4d8e714358
 2020-06-06T04:54:30Z,If I Ever Feel Better,Phoenix,United,266600,
 2020-06-06T04:58:22Z,Seven Nation Army,The White Stripes,Elephant,231920,
 2020-06-06T05:03:14Z,Phantom Limb,The Shins,Wincing The Night Away,287533,
@@ -606,7 +606,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2020-06-11T23:19:32Z,Radioactive,Imagine Dragons,Night Visions,186689,
 2020-06-11T23:27:04Z,Blue Monday - 2016 Remaster,New Order,Singles,449816,
 2020-06-11T23:27:04Z,Blue Monday - 2016 Remaster,New Order,Singles,449816,
-2020-06-12T11:50:35Z,Feel Good Inc.,Gorillaz,Demon Days,210766,
+2020-06-12T11:50:35Z,Feel Good Inc.,Gorillaz,Demon Days,210766,https://i.scdn.co/image/ab67616d00001e02622aefd794f6fe4d8e714358
 2020-07-20T15:49:59Z,Barbie Girl,Aqua,Aquarium,197775,
 2020-07-20T15:53:36Z,Love Is Mystical,Cold War Kids,LA DIVINE,214179,
 2020-07-20T15:57:22Z,Isabel,Baxter Dury,Happy Soup,225453,
@@ -639,7 +639,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2020-08-05T04:32:12Z,Believer,Imagine Dragons,Evolve,204347,
 2020-08-05T04:35:49Z,Tell Me in the Morning,Cold War Kids,Robbers & Cowards,217373,
 2020-08-05T04:38:22Z,You're So Right,The Strokes,Angles,153760,
-2020-08-05T04:42:05Z,Feel Good Inc.,Gorillaz,Demon Days,222640,
+2020-08-05T04:42:05Z,Feel Good Inc.,Gorillaz,Demon Days,222640,https://i.scdn.co/image/ab67616d00001e02622aefd794f6fe4d8e714358
 2020-08-05T04:45:00Z,Sleepyhead,Passion Pit,Manners,174760,
 2020-08-05T04:49:13Z,Mr. Brightside,The Killers,Hot Fuss,222107,
 2020-08-05T04:54:26Z,Careful You,TV On The Radio,Seeds,312241,
@@ -651,7 +651,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2020-08-13T20:25:39Z,We Used to Vacation,Cold War Kids,Robbers & Cowards,32181,
 2020-08-13T20:29:41Z,Sunny,Boney M.,Take The Heat Off Me,242240,
 2020-08-13T20:33:34Z,Take on Me,a-ha,Hunting High and Low,214175,
-2020-08-13T20:37:17Z,Feel Good Inc.,Gorillaz,Demon Days,222640,
+2020-08-13T20:37:17Z,Feel Good Inc.,Gorillaz,Demon Days,222640,https://i.scdn.co/image/ab67616d00001e02622aefd794f6fe4d8e714358
 2020-08-13T20:41:12Z,Paris,Friendly Fires,Friendly Fires,235000,
 2020-08-13T20:45:03Z,Warriors,Imagine Dragons,Smoke + Mirrors,171040,
 2020-08-13T20:49:27Z,Take a Walk,Passion Pit,Gossamer,264493,
@@ -943,7 +943,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2020-09-21T04:57:38Z,You're So Right,The Strokes,Angles,153760,
 2020-09-21T05:01:29Z,Are We Ready? (Wreck),Two Door Cinema Club,Gameshow,230853,
 2020-09-21T05:04:36Z,Radioactive,Imagine Dragons,Night Visions,186813,
-2020-09-21T05:08:19Z,Feel Good Inc.,Gorillaz,Demon Days,222634,
+2020-09-21T05:08:19Z,Feel Good Inc.,Gorillaz,Demon Days,222634,https://i.scdn.co/image/ab67616d00001e02622aefd794f6fe4d8e714358
 2020-09-21T05:13:46Z,7/4 Shoreline,Broken Social Scene,Broken Social Scene,295637,
 2020-09-21T05:16:11Z,Dance With Me,Ra Ra Riot,Beta Love,144186,
 2020-09-21T22:29:36Z,Message In A Bottle,The Police,Reggatta De Blanc - Remastered 2003,290033,
@@ -2325,8 +2325,8 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2021-02-02T21:55:38Z,Bruises - Delta Jack Remix,Lewis Capaldi,Bruises,199945,
 2021-02-02T21:59:34Z,Isis,Joyner Lucas,Isis,235944,
 2021-02-02T22:00:58Z,Putin,YNG Martyr,Putin,83203,
-2021-02-02T22:05:31Z,Do I Wanna Know?,Arctic Monkeys,AM,272199,
-2021-02-02T22:05:31Z,Do I Wanna Know?,Arctic Monkeys,AM,272199,
+2021-02-02T22:05:31Z,Do I Wanna Know?,Arctic Monkeys,AM,272199,https://i.scdn.co/image/ab67616d00001e024ae1c4c5c45aabe565499163
+2021-02-02T22:05:31Z,Do I Wanna Know?,Arctic Monkeys,AM,272199,https://i.scdn.co/image/ab67616d00001e024ae1c4c5c45aabe565499163
 2021-02-02T22:09:04Z,Swan Dive,convolk,SWAN DIVE,151462,
 2021-02-02T22:09:04Z,Swan Dive,convolk,SWAN DIVE,151462,
 2021-02-02T22:48:39Z,Problems,Lil Peep,"Come Over When You're Sober, Pt. 1",209015,
@@ -5362,7 +5362,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2022-07-24T16:51:41Z,Stronger,Kanye West,Graduation,319775,
 2022-07-24T16:54:39Z,Crazy,Gnarls Barkley,St. Elsewhere,182022,
 2022-07-24T17:01:09Z,Californication,Red Hot Chili Peppers,Californication,338060,
-2022-07-24T17:04:51Z,Feel Good Inc.,Gorillaz,Demon Days,227554,
+2022-07-24T17:04:51Z,Feel Good Inc.,Gorillaz,Demon Days,227554,https://i.scdn.co/image/ab67616d00001e02622aefd794f6fe4d8e714358
 2022-07-24T17:09:15Z,All My Life,Foo Fighters,One By One (Expanded Edition),269554,
 2022-07-24T17:14:52Z,Empire State Of Mind,JAY-Z,The Blueprint 3,283180,
 2022-07-24T17:15:22Z,In the End,Linkin Park,Hybrid Theory,30731,
@@ -15036,7 +15036,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2023-12-30T08:06:37Z,Treat You Better,Shawn Mendes,Illuminate,187775,
 2023-12-30T08:09:36Z,Treasure,Bruno Mars,Unorthodox Jukebox,178490,
 2023-12-30T08:12:31Z,Demons,Imagine Dragons,Night Visions,175184,
-2023-12-30T08:13:01Z,Do I Wanna Know?,Arctic Monkeys,AM,30009,
+2023-12-30T08:13:01Z,Do I Wanna Know?,Arctic Monkeys,AM,30009,https://i.scdn.co/image/ab67616d00001e024ae1c4c5c45aabe565499163
 2023-12-30T20:09:52Z,Goodnight Menina 2,Mc IG,Ninguém Tá Puro!,149052,
 2023-12-30T20:12:17Z,Dolce & Gabbana,Vulgo FK,Dolce & Gabbana,145307,
 2023-12-30T20:14:37Z,Cheio de Vontade de Vencer,MC Cebezinho,Cheio de Vontade de Vencer,139058,
@@ -24880,7 +24880,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-07-13T13:57:23Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243804,
 2024-07-13T14:01:03Z,All Girls Are The Same,Juice WRLD,Goodbye & Good Riddance,165809,
 2024-07-13T14:03:19Z,Shut up My Moms Calling (Sped up),Hotel Ugly,Shut up My Moms Calling (Sped up),135356,
-2024-07-13T14:07:01Z,Feel Good Inc.,Gorillaz,Demon Days,221767,
+2024-07-13T14:07:01Z,Feel Good Inc.,Gorillaz,Demon Days,221767,https://i.scdn.co/image/ab67616d00001e02622aefd794f6fe4d8e714358
 2024-07-13T14:09:34Z,Ginseng Strip 2002,Yung Lean,Lavender,153889,
 2024-07-13T14:11:46Z,Devil Eyes,Hippie Sabotage,Providence,131267,
 2024-07-13T14:15:18Z,Smack That,Akon,Konvicted,212290,
@@ -24938,7 +24938,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-07-14T02:36:28Z,Shoot to Thrill,AC/DC,Back In Black,87612,
 2024-07-14T02:38:21Z,Stressed Out,Twenty One Pilots,Blurryface,111149,
 2024-07-14T02:42:17Z,505,Arctic Monkeys,Favourite Worst Nightmare,235789,
-2024-07-14T02:46:54Z,Do I Wanna Know?,Arctic Monkeys,AM,270211,
+2024-07-14T02:46:54Z,Do I Wanna Know?,Arctic Monkeys,AM,270211,https://i.scdn.co/image/ab67616d00001e024ae1c4c5c45aabe565499163
 2024-07-14T03:14:48Z,Smells Like Teen Spirit,Nirvana,Nevermind,465173,
 2024-07-14T03:18:28Z,Come As You Are,Nirvana,Nevermind,218920,
 2024-07-14T03:21:32Z,Mas Existe um Lugar - Remix,Cryzin,Mas Existe um Lugar,183652,
@@ -26595,7 +26595,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-08-17T03:58:17Z,Watch (feat. Lil Uzi Vert & Kanye West),Travis Scott,Watch (feat. Lil Uzi Vert & Kanye West),137430,
 2024-08-17T03:59:06Z,Watch (feat. Lil Uzi Vert & Kanye West),Travis Scott,Watch (feat. Lil Uzi Vert & Kanye West),48935,
 2024-08-17T04:03:28Z,Boys Don't Cry,The Cure,Three Imaginary Boys,104508,
-2024-08-17T04:07:10Z,Feel Good Inc.,Gorillaz,Demon Days,191497,
+2024-08-17T04:07:10Z,Feel Good Inc.,Gorillaz,Demon Days,191497,https://i.scdn.co/image/ab67616d00001e02622aefd794f6fe4d8e714358
 2024-08-17T04:09:11Z,Runnin,21 Savage,SAVAGE MODE II,89895,
 2024-08-17T04:10:26Z,Runnin,21 Savage,SAVAGE MODE II,69220,
 2024-08-17T04:13:40Z,Glock In My Lap,21 Savage,SAVAGE MODE II,163256,
@@ -30988,7 +30988,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-10-06T06:15:22Z,Beat Mata Professora,Mc Gw,Beat Mata Professora,70217,
 2024-10-06T06:16:21Z,Back In Black,AC/DC,Back In Black,58777,
 2024-10-06T06:25:28Z,Clint Eastwood,Gorillaz,Gorillaz,340705,
-2024-10-06T06:29:09Z,Feel Good Inc.,Gorillaz,Demon Days,221767,
+2024-10-06T06:29:09Z,Feel Good Inc.,Gorillaz,Demon Days,221767,https://i.scdn.co/image/ab67616d00001e02622aefd794f6fe4d8e714358
 2024-10-06T06:31:08Z,Time After Time,Cyndi Lauper,She's So Unusual,118724,
 2024-10-06T06:35:41Z,All of Me,John Legend,Love In The Future (Expanded Edition),269486,
 2024-10-06T06:38:38Z,a thousand years,Christina Perri,a thousand years,177566,
@@ -36020,7 +36020,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-02-08T02:15:21Z,Sereia Me Perdoa,MC Ryan SP,Sereia Me Perdoa,167958,
 2025-02-08T02:17:07Z,Run Nigga Run,Blackmagic,A Few from tha Spa - The Compilation,107146,
 2025-02-08T02:19:35Z,Clint Eastwood,Gorillaz,Gorillaz,104418,
-2025-02-08T02:23:17Z,Feel Good Inc.,Gorillaz,Demon Days,222640,
+2025-02-08T02:23:17Z,Feel Good Inc.,Gorillaz,Demon Days,222640,https://i.scdn.co/image/ab67616d00001e02622aefd794f6fe4d8e714358
 2025-02-08T02:24:58Z,FANTASMA (versão GORDÃO DO PC),GORDÃO DO PC,FANTASMA (versão GORDÃO DO PC),99060,
 2025-02-08T02:28:50Z,THE BOX MEDLEY FUNK 5,THE BOX,THE BOX MEDLEY FUNK 5,119809,
 2025-02-08T03:02:44Z,Run Nigga Run,Blackmagic,A Few from tha Spa - The Compilation,62513,
@@ -36431,7 +36431,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-02-26T22:34:51Z,Let Me Love You,DJ Snake,Encore,205946,
 2025-02-26T22:38:35Z,Just Can’t Get Enough,Black Eyed Peas,The Beginning,219426,
 2025-02-27T00:00:25Z,I Gotta Feeling,Black Eyed Peas,THE E.N.D. (THE ENERGY NEVER DIES),289133,
-2025-02-27T00:07:04Z,Feel Good Inc.,Gorillaz,Demon Days,176164,
+2025-02-27T00:07:04Z,Feel Good Inc.,Gorillaz,Demon Days,176164,https://i.scdn.co/image/ab67616d00001e02622aefd794f6fe4d8e714358
 2025-02-27T09:58:58Z,I'll Be Fine,Juice WRLD,Goodbye & Good Riddance,193979,
 2025-02-27T10:02:15Z,Time Flies,Drake,Dark Lane Demo Tapes,192931,
 2025-02-27T10:06:09Z,ZEZE (feat. Travis Scott & Offset),Kodak Black,Dying to Live,228759,
@@ -36446,7 +36446,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-02-27T14:30:46Z,The London (feat. J. Cole & Travis Scott),Young Thug,The London (feat. J. Cole & Travis Scott),200106,
 2025-02-27T14:34:24Z,Watch (feat. Lil Uzi Vert & Kanye West),Travis Scott,Watch (feat. Lil Uzi Vert & Kanye West),217405,
 2025-02-27T14:38:07Z,TOPIA TWINS (feat. Rob49 & 21 Savage),Travis Scott,UTOPIA,223173,
-2025-02-27T19:00:36Z,Feel Good Inc.,Gorillaz,Demon Days,46731,
+2025-02-27T19:00:36Z,Feel Good Inc.,Gorillaz,Demon Days,46731,https://i.scdn.co/image/ab67616d00001e02622aefd794f6fe4d8e714358
 2025-02-27T19:04:01Z,Waves - Robin Schulz Radio Edit,Mr. Probz,Waves,208133,
 2025-02-27T19:07:52Z,Unforgettable,French Montana,Jungle Rules,233901,
 2025-02-27T19:11:22Z,Blame (feat. John Newman),Calvin Harris,Motion,212960,
@@ -40349,7 +40349,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-06-13T18:47:06Z,The Thrill,Wiz Khalifa,The Thrill (feat. Empire of the Sun),234333,
 2025-06-13T18:50:29Z,Feel So Close - Radio Edit,Calvin Harris,18 Months,206413,
 2025-06-13T18:54:54Z,We Are The People,Empire Of The Sun,Walking On A Dream,267373,
-2025-06-13T18:58:34Z,Feel Good Inc.,Gorillaz,Demon Days,222640,
+2025-06-13T18:58:34Z,Feel Good Inc.,Gorillaz,Demon Days,222640,https://i.scdn.co/image/ab67616d00001e02622aefd794f6fe4d8e714358
 2025-06-13T19:02:07Z,Scar Tissue,Red Hot Chili Peppers,Californication,215906,
 2025-06-13T19:06:02Z,Borderline,Tame Impala,The Slow Rush,237800,
 2025-06-13T19:10:59Z,Little Dark Age,MGMT,Little Dark Age,299960,
@@ -41026,7 +41026,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-07-19T02:55:40Z,ASTROTHUNDER,Travis Scott,ASTROWORLD,151512,
 2025-07-19T03:01:09Z,Embarrassed (feat. Travis Scott),Don Toliver,Love Sick,329582,
 2025-07-19T03:06:34Z,ASTROTHUNDER,Travis Scott,ASTROWORLD,142938,
-2025-07-19T03:10:32Z,DUMBO,Travis Scott,JACKBOYS 2,238166,
+2025-07-19T03:10:32Z,DUMBO,Travis Scott,JACKBOYS 2,238166,https://i.scdn.co/image/ab67616d00001e025d0f8a4c3623e02a79928288
 2025-07-19T03:13:22Z,TOP FLOOR (feat. Travis Scott),Gunna,WUNNA,169812,
 2025-07-19T03:16:42Z,Too Many Nights (feat. Don Toliver & with Future),Metro Boomin,HEROES & VILLAINS,199882,
 2025-07-19T03:19:46Z,Flocky Flocky (feat. Travis Scott),Don Toliver,Life of a DON,183409,
@@ -41073,7 +41073,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-07-19T08:11:44Z,After Party,Don Toliver,Heaven Or Hell,117649,
 2025-07-19T17:46:08Z,After Party,Don Toliver,Heaven Or Hell,50259,
 2025-07-19T17:50:39Z,STARGAZING,Travis Scott,ASTROWORLD,270672,
-2025-07-19T17:52:10Z,DUMBO,Travis Scott,JACKBOYS 2,91273,
+2025-07-19T17:52:10Z,DUMBO,Travis Scott,JACKBOYS 2,91273,https://i.scdn.co/image/ab67616d00001e025d0f8a4c3623e02a79928288
 2025-07-19T17:52:41Z,JB2 RADIO,JACKBOYS,JACKBOYS 2,31415,
 2025-07-19T17:55:46Z,CHAMPAIN & VACAY,Travis Scott,JACKBOYS 2,184716,
 2025-07-19T17:59:04Z,2000 EXCURSION,Travis Scott,JACKBOYS 2,198315,
@@ -41082,7 +41082,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-07-19T18:10:28Z,Clint Eastwood,Gorillaz,Gorillaz,340705,
 2025-07-19T18:13:41Z,Safe and Sound,Capital Cities,In A Tidal Wave of Mystery,192765,
 2025-07-19T18:17:17Z,In the End,Linkin Park,Hybrid Theory,216197,
-2025-07-19T18:20:59Z,Feel Good Inc.,Gorillaz,Demon Days,221767,
+2025-07-19T18:20:59Z,Feel Good Inc.,Gorillaz,Demon Days,221767,https://i.scdn.co/image/ab67616d00001e02622aefd794f6fe4d8e714358
 2025-07-19T18:24:35Z,Scar Tissue,Red Hot Chili Peppers,Californication,215863,
 2025-07-19T18:27:50Z,Heathens,Twenty One Pilots,Heathens,195455,
 2025-07-19T18:31:47Z,Creep,Radiohead,Pablo Honey,236558,
@@ -41558,7 +41558,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-08-03T21:20:19Z,What Do You Mean?,Justin Bieber,Purpose,205556,
 2025-08-03T21:25:07Z,"I'm the One (feat. Justin Bieber, Quavo, Chance the Rapper & Lil Wayne)",DJ Khaled,Grateful,288292,
 2025-08-03T21:28:58Z,Last Friday Night (T.G.I.F.),Katy Perry,Teenage Dream,230729,
-2025-08-03T21:32:39Z,Feel Good Inc.,Gorillaz,Demon Days,221767,
+2025-08-03T21:32:39Z,Feel Good Inc.,Gorillaz,Demon Days,221767,https://i.scdn.co/image/ab67616d00001e02622aefd794f6fe4d8e714358
 2025-08-03T21:35:49Z,On Top Of The World,Imagine Dragons,Night Visions,189714,
 2025-08-03T21:40:07Z,Hymn for the Weekend,Coldplay,A Head Full of Dreams,258170,
 2025-08-03T21:44:06Z,Pumped Up Kicks,Foster The People,Torches,238793,
@@ -43761,7 +43761,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-10-05T23:20:44Z,See You Again (feat. Kali Uchis),"Tyler, The Creator",Flower Boy,180296,
 2025-10-05T23:27:55Z,Can't Stop,Red Hot Chili Peppers,By the Way,430944,
 2025-10-05T23:31:58Z,I Wonder,Kanye West,Graduation,243318,
-2025-10-05T23:35:40Z,Feel Good Inc.,Gorillaz,Demon Days,221767,
+2025-10-05T23:35:40Z,Feel Good Inc.,Gorillaz,Demon Days,221767,https://i.scdn.co/image/ab67616d00001e02622aefd794f6fe4d8e714358
 2025-10-06T00:00:57Z,Notion,The Rare Occasions,Notion,195058,
 2025-10-06T00:04:01Z,I Wanna Be Yours,Arctic Monkeys,AM,183828,
 2025-10-06T00:05:51Z,Stargirl Interlude,The Weeknd,Starboy,110642,
@@ -43773,7 +43773,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-10-06T00:28:12Z,The Less I Know The Better,Tame Impala,Currents,216298,
 2025-10-06T00:30:57Z,Shut up My Moms Calling,Hotel Ugly,Shut up My Moms Calling,164553,
 2025-10-06T00:35:22Z,ARE WE STILL FRIENDS?,"Tyler, The Creator",IGOR,265458,
-2025-10-06T00:56:54Z,Do I Wanna Know?,Arctic Monkeys,AM,272325,
+2025-10-06T00:56:54Z,Do I Wanna Know?,Arctic Monkeys,AM,272325,https://i.scdn.co/image/ab67616d00001e024ae1c4c5c45aabe565499163
 2025-10-06T01:00:46Z,Bad Habit,Steve Lacy,Gemini Rights,231931,
 2025-10-06T01:05:10Z,Adventure of a Lifetime,Coldplay,A Head Full of Dreams,263728,
 2025-10-06T01:09:45Z,PRIDE.,Kendrick Lamar,DAMN.,275236,
@@ -44279,7 +44279,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-10-13T21:45:10Z,See You Again (feat. Kali Uchis),"Tyler, The Creator",Flower Boy,180296,
 2025-10-13T21:49:10Z,Sweater Weather,The Neighbourhood,I Love You.,240012,
 2025-10-13T21:52:26Z,Falling Down - Bonus Track,Lil Peep,"Come Over When You're Sober, Pt. 2",196242,
-2025-10-13T22:02:39Z,Feel Good Inc.,Gorillaz,Demon Days,394453,
+2025-10-13T22:02:39Z,Feel Good Inc.,Gorillaz,Demon Days,394453,https://i.scdn.co/image/ab67616d00001e02622aefd794f6fe4d8e714358
 2025-10-13T22:04:45Z,"Canción del Mariachi (Ilia Topuria ""El Matador"" Anthem)",Antonio Banderas,Mexico and Mariachis,127105,
 2025-10-13T22:07:48Z,Fluorescent Adolescent,Arctic Monkeys,Favourite Worst Nightmare,182896,
 2025-10-13T22:11:27Z,Come As You Are,Nirvana,Nevermind,218908,
@@ -44691,7 +44691,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-10-22T20:47:19Z,Without Me,Eminem,The Eminem Show,290320,
 2025-10-22T20:50:37Z,Blinding Lights,The Weeknd,After Hours,200040,
 2025-10-22T20:54:02Z,Without You (feat. Usher),David Guetta,Nothing but the Beat,208133,
-2025-10-22T20:58:31Z,Do I Wanna Know?,Arctic Monkeys,AM,272394,
+2025-10-22T20:58:31Z,Do I Wanna Know?,Arctic Monkeys,AM,272394,https://i.scdn.co/image/ab67616d00001e024ae1c4c5c45aabe565499163
 2025-10-22T21:02:34Z,Am I Wrong,Nico & Vinz,Black Star Elephant,245867,
 2025-10-22T21:07:39Z,Clocks,Coldplay,A Rush of Blood to the Head,307880,
 2025-10-22T21:35:04Z,What I've Done,Linkin Park,Minutes to Midnight,205227,https://i.scdn.co/image/ab67616d00001e026e996745f2c7b8036abef213
@@ -47054,7 +47054,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-12-12T23:28:06Z,HAD ENOUGH (feat. Quavo & Offset),Don Toliver,JACKBOYS,157133,
 2025-12-12T23:31:46Z,GANG GANG,JACKBOYS,JACKBOYS,217913,
 2025-12-12T23:34:51Z,CHAMPAIN & VACAY,Travis Scott,JACKBOYS 2,184790,
-2025-12-12T23:38:49Z,DUMBO,Travis Scott,JACKBOYS 2,238249,
+2025-12-12T23:38:49Z,DUMBO,Travis Scott,JACKBOYS 2,238249,https://i.scdn.co/image/ab67616d00001e025d0f8a4c3623e02a79928288
 2025-12-12T23:41:09Z,Tiramisu,Don Toliver,Tiramisu,138947,
 2025-12-12T23:44:40Z,Pipe Down (feat. Travis Scott),Young Thug,Pipe Down (feat. Travis Scott),210600,
 2025-12-12T23:48:51Z,WHAT TO DO? (feat. Don Toliver),JACKBOYS,JACKBOYS,250142,
@@ -49461,7 +49461,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-04-04T19:45:26Z,Sweet Nothing (feat. Florence Welch),Calvin Harris,18 Months,212560,
 2026-04-04T19:49:16Z,Feel This Moment (feat. Christina Aguilera),Pitbull,Global Warming: Meltdown (Deluxe Version),229500,
 2026-04-04T19:52:15Z,Crazy,Gnarls Barkley,St. Elsewhere,177933,
-2026-04-04T19:55:58Z,Feel Good Inc.,Gorillaz,Demon Days,222640,
+2026-04-04T19:55:58Z,Feel Good Inc.,Gorillaz,Demon Days,222640,https://i.scdn.co/image/ab67616d00001e02622aefd794f6fe4d8e714358
 2026-04-04T19:59:13Z,Where Them Girls At (feat. Nicki Minaj & Flo Rida),David Guetta,Nothing but the Beat,194840,
 2026-04-04T21:08:29Z,Waves - Robin Schulz Radio Edit,Mr. Probz,Waves,207782,
 2026-04-04T21:13:06Z,Umbrella,Rihanna,Good Girl Gone Bad: Reloaded,275987,
@@ -50037,7 +50037,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-04-24T18:28:48Z,ME POSTOU NO DAILY - FESTA DO BIG G,MC GP,ME POSTOU NO DAILY - FESTA DO BIG G,282845,
 2026-04-24T22:25:12Z,ME POSTOU NO DAILY - FESTA DO BIG G,MC GP,ME POSTOU NO DAILY - FESTA DO BIG G,201728,
 2026-04-24T22:29:11Z,Tentei Te Esquecer,Matogrosso & Mathias,Mistério,239101,
-2026-04-24T22:32:54Z,Feel Good Inc.,Gorillaz,Demon Days,222640,
+2026-04-24T22:32:54Z,Feel Good Inc.,Gorillaz,Demon Days,222640,https://i.scdn.co/image/ab67616d00001e02622aefd794f6fe4d8e714358
 2026-04-24T22:40:09Z,Memories (feat. Kid Cudi),David Guetta,One More Love,306321,
 2026-04-24T23:13:14Z,Pensando na Gente,Yuri Redicopa,Svn,140308,
 2026-04-24T23:36:51Z,Gostava Tanto De Você,Tim Maia,Tim Maia 1973,260047,
@@ -50547,7 +50547,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-05-17T21:42:50Z,Flashing Lights,Kanye West,Graduation,237507,
 2026-05-17T21:47:35Z,American Boy,Estelle,Shine,284733,
 2026-05-17T21:52:24Z,Superstar (feat. Matthew Santos),Lupe Fiasco,Lupe Fiasco's The Cool,289000,
-2026-05-17T21:56:08Z,Feel Good Inc.,Gorillaz,Demon Days,222640,
+2026-05-17T21:56:08Z,Feel Good Inc.,Gorillaz,Demon Days,222640,https://i.scdn.co/image/ab67616d00001e02622aefd794f6fe4d8e714358
 2026-05-17T22:00:01Z,You Know How We Do It,Ice Cube,Lethal Injection,232773,
 2026-05-17T22:05:01Z,All Of The Lights,Kanye West,My Beautiful Dark Twisted Fantasy,299613,
 2026-05-17T22:56:46Z,Ms. Jackson,Outkast,Stankonia,270507,
@@ -50840,7 +50840,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-05-26T01:02:51Z,Love Me Again,John Newman,Tribute,232270,
 2026-05-26T01:05:59Z,Congratulations,Post Malone,Stoney,190688,
 2026-05-26T01:09:46Z,Work Out,J. Cole,Cole World: The Sideline Story,230109,
-2026-05-26T01:13:14Z,Feel Good Inc.,Gorillaz,Demon Days,211840,
+2026-05-26T01:13:14Z,Feel Good Inc.,Gorillaz,Demon Days,211840,https://i.scdn.co/image/ab67616d00001e02622aefd794f6fe4d8e714358
 2026-05-26T01:17:50Z,Fooled Around And Fell In Love,Elvin Bishop,Sure Feels Good: The Best Of Elvin Bishop,276933,
 2026-05-26T01:20:33Z,Hello,Martin Solveig,Smash,162280,
 2026-05-26T01:25:53Z,That's My Way,Edi Rock,Contra Nós Ninguém Será,313037,
@@ -51027,7 +51027,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-05-31T21:29:04Z,Hooked On A Feeling,Blue Swede,Hooked On A Feeling,166017,
 2026-05-31T21:31:52Z,BETRAYED,21 Savage,Gully,158218,
 2026-05-31T21:34:20Z,"Turntables (from the Amazon Original Movie ""All In: The Fight for Democracy"")",Janelle Monáe,"Turntables (from the Amazon Original Movie ""All In: The Fight for Democracy"")",154449,
-2026-05-31T21:37:48Z,Feel Good Inc.,Gorillaz,Demon Days,211994,
+2026-05-31T21:37:48Z,Feel Good Inc.,Gorillaz,Demon Days,211994,https://i.scdn.co/image/ab67616d00001e02622aefd794f6fe4d8e714358
 2026-05-31T21:40:17Z,SOS (feat. Aloe Blacc),Avicii,TIM,151447,
 2026-05-31T21:45:29Z,Stronger,Kanye West,Graduation,311867,
 2026-05-31T22:25:40Z,Lost,Frank Ocean,channel ORANGE,214457,
@@ -51165,7 +51165,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-06-04T21:34:58Z,Paradise City,Guns N' Roses,Appetite For Destruction,396792,
 2026-06-04T21:45:02Z,Work Out,J. Cole,Cole World: The Sideline Story,230733,
 2026-06-04T21:48:23Z,Play Hard (feat. Ne-Yo & Akon),David Guetta,Nothing but the Beat,201000,
-2026-06-04T21:51:58Z,Feel Good Inc.,Gorillaz,Demon Days,212606,
+2026-06-04T21:51:58Z,Feel Good Inc.,Gorillaz,Demon Days,212606,https://i.scdn.co/image/ab67616d00001e02622aefd794f6fe4d8e714358
 2026-06-04T21:54:08Z,Sundress,A$AP Rocky,Sundress,133245,
 2026-06-04T21:59:09Z,Thriller,Michael Jackson,Thriller,304727,
 2026-06-04T22:02:30Z,You Know How We Do It,Ice Cube,Lethal Injection,203412,
@@ -51230,7 +51230,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-06-05T04:15:23Z,Falling Down - Bonus Track,Lil Peep,"Come Over When You're Sober, Pt. 2",196400,
 2026-06-05T04:18:27Z,Superhero (Heroes & Villains) [with Future & Chris Brown],Metro Boomin,HEROES & VILLAINS,182667,
 2026-06-05T04:22:01Z,MIDDLE CHILD,J. Cole,MIDDLE CHILD,213594,
-2026-06-05T04:26:00Z,DUMBO,Travis Scott,JACKBOYS 2,238249,
+2026-06-05T04:26:00Z,DUMBO,Travis Scott,JACKBOYS 2,238249,https://i.scdn.co/image/ab67616d00001e025d0f8a4c3623e02a79928288
 2026-06-05T04:29:50Z,Take What You Want (feat. Ozzy Osbourne & Travis Scott),Post Malone,Hollywood's Bleeding,229573,
 2026-06-05T04:33:35Z,Broccoli (feat. Lil Yachty),DRAM,Big Baby DRAM,225205,
 2026-06-05T04:38:25Z,a lot,21 Savage,i am > i was,288624,
@@ -53885,7 +53885,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-08-14T21:33:59Z,Paranoid,Black Sabbath,The Ultimate Collection,168627,
 2026-08-14T21:36:50Z,Bad (feat. Vassy) - Radio Edit,David Guetta,Bad (feat. Vassy),170625,
 2026-08-14T21:40:50Z,"So Fresh, So Clean",Outkast,Stankonia,240027,
-2026-08-14T21:44:33Z,Feel Good Inc.,Gorillaz,Demon Days,222640,
+2026-08-14T21:44:33Z,Feel Good Inc.,Gorillaz,Demon Days,222640,https://i.scdn.co/image/ab67616d00001e02622aefd794f6fe4d8e714358
 2026-08-14T23:38:56Z,Deixa pra Lá,Bossacucanova,Nossa Onda É Essa!,226733,
 2026-08-14T23:39:58Z,Sexta Feira Hoje Tem,MC Ryan SP,Sexta Feira Hoje Tem,41480,
 2026-08-14T23:41:10Z,VAI PASSAR A NOITE ME COMENDO RJ,SHADOW,VAI PASSAR A NOITE ME COMENDO RJ,30358,
@@ -54121,7 +54121,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-08-17T23:54:47Z,Dancing in the Moonlight,Toploader,Onka's Big Moka,232693,
 2026-08-17T23:57:14Z,Não Precisa Negar,Ricardo Valente,Não Precisa Negar,146277,
 2026-08-18T00:01:11Z,After the Thrill Is Gone - 2013 Remaster,Eagles,One of These Nights,236664,
-2026-08-18T00:09:26Z,Feel Good Inc.,Gorillaz,Demon Days,222640,
+2026-08-18T00:09:26Z,Feel Good Inc.,Gorillaz,Demon Days,222640,https://i.scdn.co/image/ab67616d00001e02622aefd794f6fe4d8e714358
 2026-08-18T09:54:10Z,Deixe Me Ir (feat. Pablo Martins) - Acústico 1Kilo,1Kilo,Deixe Me Ir (feat. Pablo Martins),208832,
 2026-08-18T09:56:40Z,O Verão Está Chegando,Mc Davi,O Verão Está Chegando,149300,
 2026-08-18T09:59:20Z,Alô Virgínia - Ao Vivo,Grupo Chocolate,Alô Virgínia,159833,
@@ -54669,7 +54669,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-09-04T11:18:54Z,Lágrimas De Alegria,Maneva,Caleidoscópico,220187,
 2026-09-04T11:22:28Z,Malbec (Part. DENNIS) (feat. DENNIS) - Ao Vivo,Henrique & Diego,De Braços Abertos (Ao Vivo),213600,
 2026-09-04T11:26:44Z,WHAT TO DO? (feat. Don Toliver),JACKBOYS,JACKBOYS,250142,
-2026-09-04T11:31:52Z,Feel Good Inc.,Gorillaz,Demon Days,304346,
+2026-09-04T11:31:52Z,Feel Good Inc.,Gorillaz,Demon Days,304346,https://i.scdn.co/image/ab67616d00001e02622aefd794f6fe4d8e714358
 2026-09-04T11:35:00Z,Decide Aí - Na Praia / Ao Vivo,Matheus & Kauan,Na Praia,162960,
 2026-09-04T11:40:52Z,Postura de Bandido Mau,Mc Anjim,Tropa 7Lc,333038,
 2026-09-04T11:44:29Z,Chega de Tristeza Amor,DJ FAISCA,Chega de Tristeza Amor,188596,
@@ -55246,7 +55246,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-09-10T13:28:23Z,My Love (feat. T.I.),Justin Timberlake,FutureSex/LoveSounds Deluxe Edition,276160,
 2026-09-10T13:31:56Z,Take It Easy - 2013 Remaster,Eagles,Eagles,211577,
 2026-09-10T13:36:54Z,Deixa pra Lá,Bossacucanova,Nossa Onda É Essa!,226733,
-2026-09-10T13:40:38Z,Feel Good Inc.,Gorillaz,Demon Days,222640,
+2026-09-10T13:40:38Z,Feel Good Inc.,Gorillaz,Demon Days,222640,https://i.scdn.co/image/ab67616d00001e02622aefd794f6fe4d8e714358
 2026-09-10T13:44:16Z,Deslocado,NAPA,Deslocado,179996,
 2026-09-10T13:50:25Z,Lancei Meu Foguetão,MC Vinny,Lancei Meu Foguetão,173363,
 2026-09-10T13:54:44Z,Burguesinha,Seu Jorge,America Brasil,258186,
@@ -56279,7 +56279,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-09-22T16:30:58Z,"Moves Like Jagger - Studio Recording From ""The Voice"" Performance",Maroon 5,Hands All Over,201493,
 2026-09-22T16:37:00Z,Clint Eastwood,Gorillaz,Gorillaz,340920,
 2026-09-22T16:40:34Z,DARE,Gorillaz,The Singles Collection 2001-2011,213600,
-2026-09-22T16:45:42Z,Feel Good Inc.,Gorillaz,Demon Days,252496,
+2026-09-22T16:45:42Z,Feel Good Inc.,Gorillaz,Demon Days,252496,https://i.scdn.co/image/ab67616d00001e02622aefd794f6fe4d8e714358
 2026-09-22T16:50:36Z,Billie Jean,Michael Jackson,Thriller,293802,
 2026-09-22T16:53:44Z,Numb,Linkin Park,Meteora,187520,
 2026-09-22T16:59:26Z,Virtual Insanity - Remastered 2013,Jamiroquai,Travelling Without Moving,340907,
@@ -58639,7 +58639,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-10-31T18:45:52Z,Flashing Lights,Kanye West,Graduation,237507,
 2026-10-31T18:49:43Z,Up Down (Do This All Day) (feat. B.o.B),T-Pain,Happy Hour: The Greatest Hits,231093,
 2026-10-31T18:53:39Z,Hey Ya!,Outkast,Speakerboxxx/The Love Below,235213,
-2026-10-31T18:57:22Z,Feel Good Inc.,Gorillaz,Demon Days,222640,
+2026-10-31T18:57:22Z,Feel Good Inc.,Gorillaz,Demon Days,222640,https://i.scdn.co/image/ab67616d00001e02622aefd794f6fe4d8e714358
 2026-10-31T19:01:07Z,21 Questions,50 Cent,Get Rich Or Die Tryin',224440,
 2026-10-31T19:05:12Z,Cupid's Chokehold / Breakfast in America,Gym Class Heroes,The Papercut Chronicles,243773,
 2026-10-31T19:07:50Z,Sundress,A$AP Rocky,Sundress,158206,
@@ -59641,7 +59641,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-11-14T02:42:06Z,Gold - 2003 Remaster,Spandau Ballet,True,290720,
 2026-11-14T02:46:30Z,I Shot The Sheriff,Eric Clapton,461 Ocean Boulevard,263573,
 2026-11-14T02:50:58Z,Englishman In New York,Sting,...Nothing Like The Sun,267266,
-2026-11-14T02:55:47Z,Kiss from a Rose,Seal,Seal,288426,
+2026-11-14T02:55:47Z,Kiss from a Rose,Seal,Seal,288426,https://i.scdn.co/image/ab67616d00001e0233d4866ed921300e8ef50808
 2026-11-14T03:00:51Z,Careless Whisper - Remastered,George Michael,Careless Whisper EP,303494,
 2026-11-14T03:06:40Z,Sultans Of Swing,Dire Straits,Dire Straits,348400,
 2026-11-14T03:10:43Z,Lola (2020 Stereo Remaster),The Kinks,"Lola Versus Powerman and the Moneygoround, Pt. 1",241991,
@@ -60382,7 +60382,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-11-25T13:00:11Z,Time to Pretend,MGMT,Oracular Spectacular,261000,
 2026-11-25T13:12:48Z,Get Lucky (feat. Pharrell Williams and Nile Rodgers),Daft Punk,Random Access Memories,369614,
 2026-11-25T13:16:22Z,Are You Gonna Be My Girl,Jet,Get Born,213800,
-2026-11-25T13:19:16Z,Left Hand Free,alt-J,This Is All Yours,173630,
+2026-11-25T13:19:16Z,Left Hand Free,alt-J,This Is All Yours,173630,https://i.scdn.co/image/ab67616d00001e0260863211a34118f09d8f6434
 2026-11-25T13:25:45Z,Midnight City,M83,"Hurry up, We're Dreaming",243960,
 2026-11-25T13:30:48Z,Dark Necessities,Red Hot Chili Peppers,The Getaway,302000,
 2026-11-25T13:33:56Z,Last Nite,The Strokes,Is This It,188353,
@@ -60395,7 +60395,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-11-25T14:05:32Z,CHAMPAIN & VACAY,Travis Scott,JACKBOYS 2,184789,
 2026-11-25T14:09:14Z,2000 EXCURSION,Travis Scott,JACKBOYS 2,222986,
 2026-11-25T14:12:05Z,KICK OUT,Travis Scott,JACKBOYS 2,170498,
-2026-11-25T14:17:18Z,DUMBO,Travis Scott,JACKBOYS 2,238249,
+2026-11-25T14:17:18Z,DUMBO,Travis Scott,JACKBOYS 2,238249,https://i.scdn.co/image/ab67616d00001e025d0f8a4c3623e02a79928288
 2026-11-25T14:21:43Z,Walk Of Life - Remastered 1996,Dire Straits,Brothers In Arms,248893,
 2026-11-25T14:25:51Z,Money For Nothing - Edit,Dire Straits,Sultans Of Swing - The Very Best Of Dire Straits,246840,https://i.scdn.co/image/ab67616d00001e0233cbcc2fff864ab53ea02292
 2026-11-25T14:30:57Z,Easy Lover,Philip Bailey,Chinese Wall (Expanded Edition),305866,https://i.scdn.co/image/ab67616d00001e02c61fd7cba6914924fea49ea9
@@ -60442,7 +60442,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-11-25T21:08:17Z,The Promise,When In Rome,When In Rome,220960,
 2026-11-25T21:49:01Z,Wanna Be Startin' Somethin',Michael Jackson,Thriller,363400,
 2026-11-25T21:54:38Z,In the Air Tonight - 2015 Remaster,Phil Collins,Face Value (Deluxe Editon),336453,
-2026-11-25T21:55:32Z,Kiss from a Rose,Seal,Seal,53334,
+2026-11-25T21:55:32Z,Kiss from a Rose,Seal,Seal,53334,https://i.scdn.co/image/ab67616d00001e0233d4866ed921300e8ef50808
 2026-11-25T22:00:16Z,Don't Cry (Original),Guns N' Roses,Use Your Illusion I,283733,https://i.scdn.co/image/ab67616d00001e02e44963b8bb127552ac761873
 2026-11-25T22:09:12Z,November Rain - 2022 Version,Guns N' Roses,Use Your Illusion I,535733,
 2026-11-25T22:16:37Z,No More Tears,Ozzy Osbourne,No More Tears (Expanded Edition),444983,
@@ -60460,7 +60460,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-11-26T00:08:43Z,Break on Through (To the Other Side),The Doors,The Doors,145866,
 2026-11-26T02:30:01Z,Money,Pink Floyd,The Dark Side of the Moon,152326,
 2026-11-26T10:33:28Z,"Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",Justice,"Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",224877,https://i.scdn.co/image/ab67616d00001e024c4af9f49f2c276dca687ced
-2026-11-26T10:36:22Z,Left Hand Free,alt-J,This Is All Yours,173630,
+2026-11-26T10:36:22Z,Left Hand Free,alt-J,This Is All Yours,173630,https://i.scdn.co/image/ab67616d00001e0260863211a34118f09d8f6434
 2026-11-26T10:40:48Z,Beast Of Burden - Remastered 1994,The Rolling Stones,Some Girls,265173,
 2026-11-26T10:44:42Z,The Power Of Love,Huey Lewis & The News,Greatest Hits: Huey Lewis And The News,234333,
 2026-11-26T10:47:39Z,I Want You Back,The Jackson 5,Diana Ross Presents The Jackson 5,176333,
@@ -60473,7 +60473,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-11-26T11:31:43Z,Fortunate Son,Creedence Clearwater Revival,Willy And The Poor Boys,140773,
 2026-11-26T11:35:52Z,Posso Até Não Te Dar Flores,DJ Japa NK,Posso Até Não Te Dar Flores,162461,
 2026-11-26T11:42:57Z,Boy Besta,MC Joãozinho VT,Boy Besta,424615,
-2026-11-26T11:47:46Z,Kiss from a Rose,Seal,Seal,288426,
+2026-11-26T11:47:46Z,Kiss from a Rose,Seal,Seal,288426,https://i.scdn.co/image/ab67616d00001e0233d4866ed921300e8ef50808
 2026-11-26T11:52:35Z,Samurai (feat. Stevie Wonder),Djavan,Luz,288426,
 2026-11-26T11:55:28Z,2025,MC Tuto,2025,172820,
 2026-11-26T11:58:24Z,Balmain,THS,Balmain,175728,
@@ -60823,7 +60823,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-11-29T19:13:56Z,Maria Vaqueiro,Felipe Amorim,Maria Vaqueiro,92606,
 2026-11-29T19:20:28Z,Hotel California - 2013 Remaster,Eagles,Hotel California,391376,
 2026-11-29T19:24:38Z,Out of Touch,Daryl Hall & John Oates,The Very Best Of,249040,https://i.scdn.co/image/ab67616d00001e020320feb23e4090969b931fac
-2026-11-29T19:27:32Z,Soldier of Love,Pearl Jam,Last Kiss + Soldier of Love,174173,
+2026-11-29T19:27:32Z,Soldier of Love,Pearl Jam,Last Kiss + Soldier of Love,174173,https://i.scdn.co/image/ab67616d00001e02d7db5abcbc899f3994c66fc6
 2026-11-29T19:30:23Z,Day Tripper (2023 Mix),The Beatles,Rubber Soul,170120,
 2026-11-29T19:34:31Z,Love Is A Long Road,Tom Petty,Full Moon Fever,247600,https://i.scdn.co/image/ab67616d00001e0236572e6726714544f5bed456
 2026-11-29T19:39:47Z,Rocky Mountain Way,Joe Walsh,"The Smoker You Drink, The Player You Get",315400,https://i.scdn.co/image/ab67616d00001e022df4d3c8c429700194bc0dfe
@@ -61075,3 +61075,15 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-12-02T18:11:03.987Z,Tunnel Of Love,Dire Straits,Making Movies,489506,https://i.scdn.co/image/ab67616d00001e0289ac804ee51f66fe370c4577
 2026-12-02T18:16:59.389Z,Patience,Guns N' Roses,Appetite For Destruction (Super Deluxe Edition),354880,https://i.scdn.co/image/ab67616d00001e02275b7ffe49eb84ab13a71980
 2026-12-03T03:43:02.634Z,One,Metallica,…And Justice for All (Remastered),446145,https://i.scdn.co/image/ab67616d00001e02fe896727e3db1027ed72d885
+2026-12-03T11:26:34.483Z,Single Handed Sailor,Dire Straits,Communiqué,282800,https://i.scdn.co/image/ab67616d00001e02b1f7f1d5898b28c1ce3f4947
+2026-12-03T11:30:42.522Z,Love Is A Long Road,Tom Petty,Full Moon Fever,247600,https://i.scdn.co/image/ab67616d00001e0236572e6726714544f5bed456
+2026-12-03T11:33:37.273Z,Soldier of Love,Pearl Jam,Last Kiss + Soldier of Love,174173,https://i.scdn.co/image/ab67616d00001e02d7db5abcbc899f3994c66fc6
+2026-12-03T11:38:26.172Z,Kiss from a Rose,Seal,Seal,288426,https://i.scdn.co/image/ab67616d00001e0233d4866ed921300e8ef50808
+2026-12-03T11:42:24.867Z,DUMBO,Travis Scott,JACKBOYS 2,238249,https://i.scdn.co/image/ab67616d00001e025d0f8a4c3623e02a79928288
+2026-12-03T12:27:10.859Z,Left Hand Free,alt-J,This Is All Yours,173630,https://i.scdn.co/image/ab67616d00001e0260863211a34118f09d8f6434
+2026-12-03T12:30:37.788Z,My Type,Saint Motel,My Type,206393,https://i.scdn.co/image/ab67616d00001e024c8d86fcf617d28a7c55818b
+2026-12-03T12:34:20.900Z,Feel Good Inc.,"Gorillaz, De La Soul",Demon Days,222640,https://i.scdn.co/image/ab67616d00001e02622aefd794f6fe4d8e714358
+2026-12-03T12:38:05.896Z,Gold on the Ceiling - 2021 Remaster,The Black Keys,El Camino (2021 Remaster),224490,https://i.scdn.co/image/ab67616d00001e021984ae05d586371351e056d7
+2026-12-03T12:42:33.787Z,We Are The People,Empire Of The Sun,Walking On A Dream (10th Anniversary Edition),267373,https://i.scdn.co/image/ab67616d00001e02f3aa0e6ca22a382007f61e4d
+2026-12-03T12:47:06.642Z,Do I Wanna Know?,Arctic Monkeys,AM,272394,https://i.scdn.co/image/ab67616d00001e024ae1c4c5c45aabe565499163
+2026-12-03T12:50:54.242Z,Breezeblocks,alt-J,An Awesome Wave,227080,https://i.scdn.co/image/ab67616d00001e021e1ca90cd8fdbb0ac890a926
