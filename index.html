@@ -121,6 +121,7 @@
 
   <script>
     let todosDados = [];
+    let fotosArtistas = {};
     let periodoAtual = 'all';
     let abaAtual = 'musicas';
     let chartHoras = null;
@@ -146,11 +147,39 @@
       `;
     }
 
+    function renderizarFotoArtista(url, alt) {
+      if (url && url.startsWith('http')) {
+        return `<img src="${escaparHtml(url)}" alt="${escaparHtml(alt)}" loading="lazy" class="w-11 h-11 rounded-full object-cover shrink-0 bg-[#282828]" />`;
+      }
+      return `
+        <div class="w-11 h-11 rounded-full bg-[#282828] flex items-center justify-center shrink-0 text-neutral-500">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+          </svg>
+        </div>
+      `;
+    }
+
     async function carregarDados() {
       try {
-        const res = await fetch('https://raw.githubusercontent.com/eduardocoppolaro-stack/spotify-scrobbler/main/historico_spotify.csv?t=' + Date.now());
-        if (!res.ok) throw new Error('Arquivo CSV não encontrado');
-        const texto = await res.text();
+        const ts = Date.now();
+        const base = 'https://raw.githubusercontent.com/eduardocoppolaro-stack/spotify-scrobbler/main/';
+
+        const [resCsv, resArt] = await Promise.all([
+          fetch(`${base}historico_spotify.csv?t=${ts}`),
+          fetch(`${base}artistas.json?t=${ts}`).catch(() => null)
+        ]);
+
+        if (!resCsv.ok) throw new Error('Arquivo CSV não encontrado');
+        const texto = await resCsv.text();
+
+        if (resArt && resArt.ok) {
+          try {
+            fotosArtistas = await resArt.json();
+          } catch (_) {
+            fotosArtistas = {};
+          }
+        }
 
         const parsed = Papa.parse(texto, { header: true, skipEmptyLines: true });
         todosDados = parsed.data
@@ -329,8 +358,7 @@
         const mapa = {};
         dados.forEach(d => {
           d.artista.split(',').map(a => a.trim()).forEach(art => {
-            if (!mapa[art]) mapa[art] = { artista: art, capa: d.capa_url, plays: 0, ms: 0, musicas: {} };
-            if (!mapa[art].capa && d.capa_url) mapa[art].capa = d.capa_url;
+            if (!mapa[art]) mapa[art] = { artista: art, plays: 0, ms: 0, musicas: {} };
             mapa[art].plays++;
             mapa[art].ms += d.duracao;
             if (!mapa[art].musicas[d.musica]) mapa[art].musicas[d.musica] = 0;
@@ -341,12 +369,13 @@
         container.innerHTML = top.map((item, i) => {
           const listaMusicas = Object.entries(item.musicas).sort((a, b) => b[1] - a[1]);
           const qtdUnicas = listaMusicas.length;
+          const fotoUrl = fotosArtistas[item.artista] || '';
           return `
             <div>
               <div onclick="toggleExpandir('artista', ${i})" class="flex items-center justify-between px-5 py-3 hover:bg-[#222222] transition cursor-pointer select-none">
                 <div class="flex items-center gap-3.5 min-w-0">
                   <span class="text-xs font-bold w-6 text-center shrink-0 ${i < 3 ? 'spotify-green' : 'text-neutral-500'}">${i + 1}</span>
-                  ${renderizarCapa(item.capa, item.artista)}
+                  ${renderizarFotoArtista(fotoUrl, item.artista)}
                   <div class="min-w-0">
                     <p class="text-sm font-medium truncate">${escaparHtml(item.artista)}</p>
                     <p class="text-xs text-neutral-400">${qtdUnicas} ${qtdUnicas === 1 ? 'música diferente' : 'músicas diferentes'}</p>
