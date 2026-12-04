@@ -27,6 +27,24 @@
     .tab-inactive { background-color: #282828; color: #b3b3b3; }
     .tab-inactive:hover { background-color: #333333; color: #ffffff; }
     input[type="date"] { color-scheme: dark; }
+
+    /* Heatmap estilo GitHub */
+    .heatmap-cell {
+      width: 12px;
+      height: 12px;
+      border-radius: 2px;
+      transition: transform 0.1s ease, outline 0.1s ease;
+    }
+    .heatmap-cell:hover {
+      transform: scale(1.25);
+      outline: 1px solid #ffffff;
+      z-index: 10;
+    }
+    .hm-0 { background-color: #222222; }
+    .hm-1 { background-color: #0e4429; }
+    .hm-2 { background-color: #006d32; }
+    .hm-3 { background-color: #159743; }
+    .hm-4 { background-color: #1DB954; }
   </style>
 </head>
 <body class="min-h-screen pb-14">
@@ -70,23 +88,44 @@
 
   <main class="max-w-5xl mx-auto px-6 mt-6 space-y-6">
 
-    <!-- Cards de Resumo -->
-    <section class="grid grid-cols-2 md:grid-cols-4 gap-4">
-      <div class="card rounded-2xl p-5">
-        <p class="text-xs text-neutral-400 uppercase tracking-wider">Plays</p>
-        <p id="stat-plays" class="text-3xl font-bold mt-1 text-white">-</p>
+    <!-- Cards de Resumo (6 métricas) -->
+    <section class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3.5">
+      <div class="card rounded-2xl p-4">
+        <div class="flex items-center justify-between gap-1">
+          <p class="text-[11px] text-neutral-400 uppercase tracking-wider">Plays</p>
+          <span id="delta-plays" class="hidden text-[10px] font-semibold px-1.5 py-0.5 rounded-md"></span>
+        </div>
+        <p id="stat-plays" class="text-2xl font-bold mt-1.5 text-white">-</p>
       </div>
-      <div class="card rounded-2xl p-5">
-        <p class="text-xs text-neutral-400 uppercase tracking-wider">Minutos</p>
-        <p id="stat-minutos" class="text-3xl font-bold mt-1 text-white">-</p>
+
+      <div class="card rounded-2xl p-4">
+        <div class="flex items-center justify-between gap-1">
+          <p class="text-[11px] text-neutral-400 uppercase tracking-wider">Minutos</p>
+          <span id="delta-minutos" class="hidden text-[10px] font-semibold px-1.5 py-0.5 rounded-md"></span>
+        </div>
+        <p id="stat-minutos" class="text-2xl font-bold mt-1.5 text-white">-</p>
       </div>
-      <div class="card rounded-2xl p-5">
-        <p class="text-xs text-neutral-400 uppercase tracking-wider">Artistas</p>
-        <p id="stat-artistas" class="text-3xl font-bold mt-1 text-white">-</p>
+
+      <div class="card rounded-2xl p-4">
+        <p class="text-[11px] text-neutral-400 uppercase tracking-wider">Artistas</p>
+        <p id="stat-artistas" class="text-2xl font-bold mt-1.5 text-white">-</p>
       </div>
-      <div class="card rounded-2xl p-5">
-        <p class="text-xs text-neutral-400 uppercase tracking-wider">Músicas</p>
-        <p id="stat-musicas" class="text-3xl font-bold mt-1 text-white">-</p>
+
+      <div class="card rounded-2xl p-4">
+        <p class="text-[11px] text-neutral-400 uppercase tracking-wider">Músicas</p>
+        <p id="stat-musicas" class="text-2xl font-bold mt-1.5 text-white">-</p>
+      </div>
+
+      <div class="card rounded-2xl p-4">
+        <p class="text-[11px] text-neutral-400 uppercase tracking-wider">Média diária</p>
+        <p id="stat-media" class="text-2xl font-bold mt-1.5 text-white">-</p>
+        <p class="text-[10px] text-neutral-500 mt-0.5">min / dia</p>
+      </div>
+
+      <div class="card rounded-2xl p-4">
+        <p class="text-[11px] text-neutral-400 uppercase tracking-wider">Maior streak</p>
+        <p id="stat-streak" class="text-2xl font-bold mt-1.5 text-white">-</p>
+        <p class="text-[10px] text-neutral-500 mt-0.5">dias seguidos</p>
       </div>
     </section>
 
@@ -126,25 +165,77 @@
       </div>
     </section>
 
-    <!-- Gráfico de Horários (Secundário / Recolhível) -->
+    <!-- Seção Colapsável de Gráficos e Heatmap -->
     <section class="card rounded-2xl">
-      <details id="detalhes-grafico" ontoggle="if(this.open) renderizarGraficoHoras(filtrarDados())">
+      <details id="detalhes-grafico" ontoggle="if(this.open) renderizarTodosGraficos(filtrarDados())">
         <summary class="px-5 py-4 text-sm font-medium text-neutral-300 cursor-pointer hover:text-white select-none flex items-center justify-between">
-          <span>Ver gráfico de horários</span>
+          <span>Gráficos e atividade (Heatmap, Evolução, Dia da semana e Horários)</span>
           <span class="text-xs text-neutral-500">Clique para expandir</span>
         </summary>
-        <div class="px-5 pb-5 pt-1 h-52">
-          <canvas id="graficoHoras"></canvas>
+
+        <div class="px-5 pb-6 pt-2 space-y-6 border-t border-[#242424]">
+
+          <!-- Heatmap estilo GitHub -->
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <div>
+                <h3 class="text-xs font-semibold text-neutral-200 uppercase tracking-wider">Calendário de atividade</h3>
+                <p id="heatmap-subtitulo" class="text-[11px] text-neutral-500 mt-0.5">Minutos ouvidos por dia</p>
+              </div>
+              <div class="flex items-center gap-1.5 text-[10px] text-neutral-400">
+                <span>Menos</span>
+                <span class="w-2.5 h-2.5 rounded-sm hm-0 inline-block"></span>
+                <span class="w-2.5 h-2.5 rounded-sm hm-1 inline-block"></span>
+                <span class="w-2.5 h-2.5 rounded-sm hm-2 inline-block"></span>
+                <span class="w-2.5 h-2.5 rounded-sm hm-3 inline-block"></span>
+                <span class="w-2.5 h-2.5 rounded-sm hm-4 inline-block"></span>
+                <span>Mais</span>
+              </div>
+            </div>
+            <div class="overflow-x-auto pb-2">
+              <div id="heatmap-container" class="inline-block min-w-max"></div>
+            </div>
+          </div>
+
+          <!-- Gráfico de Evolução no Tempo -->
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <h3 class="text-xs font-semibold text-neutral-200 uppercase tracking-wider">Evolução no tempo (minutos)</h3>
+              <span id="evolucao-subtitulo" class="text-[11px] text-neutral-500"></span>
+            </div>
+            <div class="h-52">
+              <canvas id="graficoEvolucao"></canvas>
+            </div>
+          </div>
+
+          <!-- Dia da Semana + Horários lado a lado no PC -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div>
+              <h3 class="text-xs font-semibold text-neutral-200 uppercase tracking-wider mb-2">Por dia da semana (minutos)</h3>
+              <div class="h-48">
+                <canvas id="graficoSemana"></canvas>
+              </div>
+            </div>
+            <div>
+              <h3 class="text-xs font-semibold text-neutral-200 uppercase tracking-wider mb-2">Por horário do dia (plays)</h3>
+              <div class="h-48">
+                <canvas id="graficoHoras"></canvas>
+              </div>
+            </div>
+          </div>
+
         </div>
       </details>
     </section>
 
   </main>
 
+  <!-- Tooltip flutuante do Heatmap -->
+  <div id="heatmap-tooltip" class="hidden fixed z-50 pointer-events-none bg-[#242424] border border-[#3a3a3a] text-white text-[11px] px-2.5 py-1.5 rounded-lg shadow-xl whitespace-nowrap"></div>
+
   <!-- Modal de Detalhes (Artista / Álbum) -->
   <div id="modal-detalhes" onclick="fecharModal(event)" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
     <div onclick="event.stopPropagation()" class="card rounded-2xl w-full max-w-lg max-h-[85vh] flex flex-col overflow-hidden shadow-2xl">
-      <!-- Cabeçalho do Modal -->
       <div class="p-5 border-b border-[#282828] flex items-center justify-between gap-4">
         <div class="flex items-center gap-3.5 min-w-0">
           <div id="modal-imagem"></div>
@@ -167,7 +258,6 @@
         </div>
       </div>
 
-      <!-- Resumo do Modal -->
       <div class="grid grid-cols-3 gap-2 p-4 bg-[#141414] border-b border-[#282828] text-center">
         <div>
           <p class="text-[11px] text-neutral-400">Plays</p>
@@ -183,7 +273,6 @@
         </div>
       </div>
 
-      <!-- Lista de Músicas no Modal -->
       <div id="modal-lista" class="overflow-y-auto divide-y divide-[#242424] flex-1"></div>
     </div>
   </div>
@@ -193,10 +282,29 @@
     let fotosArtistas = {};
     let periodoAtual = 'all';
     let abaAtual = 'musicas';
-    let ordenacaoAtual = 'plays'; // 'plays' ou 'minutos'
+    let ordenacaoAtual = 'plays';
     let termoBusca = '';
     let chartHoras = null;
+    let chartSemana = null;
+    let chartEvolucao = null;
     let itensModalAtuais = [];
+
+    const MS_DIA = 24 * 60 * 60 * 1000;
+    const MESES_CURTOS = ['Jan', 'Fev', 'Mar', 'Abr', 'Mai', 'Jun', 'Jul', 'Ago', 'Set', 'Out', 'Nov', 'Dez'];
+
+    // Sempre usa fuso horário LOCAL (YYYY-MM-DD)
+    function chaveDataLocal(dateObj) {
+      const y = dateObj.getFullYear();
+      const m = String(dateObj.getMonth() + 1).padStart(2, '0');
+      const d = String(dateObj.getDate()).padStart(2, '0');
+      return `${y}-${m}-${d}`;
+    }
+
+    function chaveMesLocal(dateObj) {
+      const y = dateObj.getFullYear();
+      const m = String(dateObj.getMonth() + 1).padStart(2, '0');
+      return `${y}-${m}`;
+    }
 
     function escaparHtml(str) {
       return String(str || '')
@@ -284,12 +392,17 @@
         const parsed = Papa.parse(texto, { header: true, skipEmptyLines: true });
         todosDados = parsed.data
           .filter(r => r.played_at && r.musica)
-          .map(r => ({
-            ...r,
-            capa_url: (r.capa_url || '').trim(),
-            dataObj: new Date(r.played_at),
-            duracao: parseInt(r.duracao_ms, 10) || 0
-          }))
+          .map(r => {
+            const dataObj = new Date(r.played_at);
+            return {
+              ...r,
+              capa_url: (r.capa_url || '').trim(),
+              dataObj,
+              diaLocal: chaveDataLocal(dataObj),
+              mesLocal: chaveMesLocal(dataObj),
+              duracao: parseInt(r.duracao_ms, 10) || 0
+            };
+          })
           .sort((a, b) => b.dataObj - a.dataObj);
 
         if (todosDados.length > 0) {
@@ -300,8 +413,8 @@
 
           const inputInicio = document.getElementById('data-inicio');
           const inputFim = document.getElementById('data-fim');
-          if (!inputInicio.value) inputInicio.value = todosDados[todosDados.length - 1].dataObj.toISOString().split('T')[0];
-          if (!inputFim.value) inputFim.value = todosDados[0].dataObj.toISOString().split('T')[0];
+          if (!inputInicio.value) inputInicio.value = chaveDataLocal(todosDados[todosDados.length - 1].dataObj);
+          if (!inputFim.value) inputFim.value = chaveDataLocal(todosDados[0].dataObj);
         } else {
           document.getElementById('ultima-atualizacao').textContent = 'Nenhum dado ainda';
         }
@@ -313,20 +426,88 @@
       }
     }
 
-    function filtrarDados() {
-      if (periodoAtual === 'all') return todosDados;
+    // Retorna o intervalo atual [inicio, fim] e o período anterior equivalente
+    function obterIntervalos() {
+      const agora = new Date();
+      if (periodoAtual === 'all') {
+        if (todosDados.length === 0) return { inicio: agora, fim: agora, prevInicio: null, prevFim: null };
+        const inicio = new Date(todosDados[todosDados.length - 1].dataObj);
+        inicio.setHours(0, 0, 0, 0);
+        const fim = new Date(todosDados[0].dataObj);
+        fim.setHours(23, 59, 59, 999);
+        return { inicio, fim, prevInicio: null, prevFim: null };
+      }
 
       if (periodoAtual === 'custom') {
         const inicioVal = document.getElementById('data-inicio').value;
         const fimVal = document.getElementById('data-fim').value;
         const inicio = inicioVal ? new Date(inicioVal + 'T00:00:00') : new Date(0);
-        const fim = fimVal ? new Date(fimVal + 'T23:59:59.999') : new Date(8640000000000000);
-        return todosDados.filter(d => d.dataObj >= inicio && d.dataObj <= fim);
+        const fim = fimVal ? new Date(fimVal + 'T23:59:59.999') : new Date(agora);
+        const duracao = Math.max(MS_DIA, fim.getTime() - inicio.getTime() + 1);
+        const prevFim = new Date(inicio.getTime() - 1);
+        const prevInicio = new Date(prevFim.getTime() - duracao + 1);
+        return { inicio, fim, prevInicio, prevFim };
       }
 
       const dias = parseInt(periodoAtual, 10);
-      const limite = new Date(Date.now() - dias * 24 * 60 * 60 * 1000);
-      return todosDados.filter(d => d.dataObj >= limite);
+      const fim = agora;
+      const inicio = new Date(fim.getTime() - dias * MS_DIA);
+      const prevFim = new Date(inicio.getTime() - 1);
+      const prevInicio = new Date(prevFim.getTime() - dias * MS_DIA);
+      return { inicio, fim, prevInicio, prevFim };
+    }
+
+    function filtrarDados() {
+      if (periodoAtual === 'all') return todosDados;
+      const { inicio, fim } = obterIntervalos();
+      return todosDados.filter(d => d.dataObj >= inicio && d.dataObj <= fim);
+    }
+
+    function filtrarDadosAnteriores() {
+      const { prevInicio, prevFim } = obterIntervalos();
+      if (!prevInicio || !prevFim) return null;
+      return todosDados.filter(d => d.dataObj >= prevInicio && d.dataObj <= prevFim);
+    }
+
+    function renderizarDelta(elementId, atual, anterior) {
+      const el = document.getElementById(elementId);
+      if (periodoAtual === 'all' || anterior === null || anterior === 0) {
+        el.classList.add('hidden');
+        return;
+      }
+      const pct = Math.round(((atual - anterior) / anterior) * 100);
+      el.classList.remove('hidden', 'bg-emerald-500/15', 'text-emerald-400', 'bg-red-500/15', 'text-red-400', 'bg-neutral-700/40', 'text-neutral-400');
+
+      if (pct > 0) {
+        el.textContent = `▲ +${pct}%`;
+        el.classList.add('bg-emerald-500/15', 'text-emerald-400');
+      } else if (pct < 0) {
+        el.textContent = `▼ ${pct}%`;
+        el.classList.add('bg-red-500/15', 'text-red-400');
+      } else {
+        el.textContent = '0%';
+        el.classList.add('bg-neutral-700/40', 'text-neutral-400');
+      }
+    }
+
+    function calcularMaiorStreak(dados) {
+      if (dados.length === 0) return 0;
+      const diasUnicos = Array.from(new Set(dados.map(d => d.diaLocal))).sort();
+      let maior = 1;
+      let atual = 1;
+
+      for (let i = 1; i < diasUnicos.length; i++) {
+        const d1 = new Date(diasUnicos[i - 1] + 'T12:00:00');
+        const d2 = new Date(diasUnicos[i] + 'T12:00:00');
+        const diffDias = Math.round((d2 - d1) / MS_DIA);
+        if (diffDias === 1) {
+          atual++;
+          if (atual > maior) maior = atual;
+        } else {
+          atual = 1;
+        }
+      }
+      return maior;
     }
 
     function mudarPeriodo(periodo) {
@@ -339,8 +520,7 @@
       ativo.classList.remove('tab-inactive');
       ativo.classList.add('tab-active');
 
-      const boxCustom = document.getElementById('box-personalizado');
-      boxCustom.classList.toggle('hidden', periodo !== 'custom');
+      document.getElementById('box-personalizado').classList.toggle('hidden', periodo !== 'custom');
       renderizar();
     }
 
@@ -354,7 +534,6 @@
       ativa.classList.remove('tab-inactive');
       ativa.classList.add('tab-active');
 
-      // Esconde toggle de ordenação na aba Recentes (sempre cronológica)
       document.getElementById('box-ordenacao').classList.toggle('hidden', aba === 'recentes');
       renderizarLista(filtrarDados());
     }
@@ -454,23 +633,298 @@
 
     function renderizar() {
       const dados = filtrarDados();
+      const dadosAnteriores = filtrarDadosAnteriores();
+      const { inicio, fim } = obterIntervalos();
 
       const totalMs = dados.reduce((acc, d) => acc + d.duracao, 0);
       const minutos = Math.round(totalMs / 60000);
       const artistasUnicos = new Set(dados.flatMap(d => d.artista.split(',').map(a => a.trim())));
       const musicasUnicas = new Set(dados.map(d => `${d.musica} - ${d.artista}`));
 
+      // Média diária (minutos / total de dias no período)
+      const diasPeriodo = Math.max(1, Math.round((fim - inicio) / MS_DIA) + (periodoAtual === 'custom' || periodoAtual === 'all' ? 1 : 0));
+      const mediaDiaria = dados.length > 0 ? Math.round(minutos / diasPeriodo) : 0;
+
+      // Maior sequência (Streak) no período
+      const streak = calcularMaiorStreak(dados);
+
       document.getElementById('stat-plays').textContent = dados.length.toLocaleString('pt-BR');
       document.getElementById('stat-minutos').textContent = minutos.toLocaleString('pt-BR');
       document.getElementById('stat-artistas').textContent = artistasUnicos.size.toLocaleString('pt-BR');
       document.getElementById('stat-musicas').textContent = musicasUnicas.size.toLocaleString('pt-BR');
+      document.getElementById('stat-media').textContent = mediaDiaria.toLocaleString('pt-BR');
+      document.getElementById('stat-streak').textContent = streak.toLocaleString('pt-BR');
+
+      // Deltas comparativos
+      if (dadosAnteriores) {
+        const prevPlays = dadosAnteriores.length;
+        const prevMinutos = Math.round(dadosAnteriores.reduce((acc, d) => acc + d.duracao, 0) / 60000);
+        renderizarDelta('delta-plays', dados.length, prevPlays);
+        renderizarDelta('delta-minutos', minutos, prevMinutos);
+      } else {
+        renderizarDelta('delta-plays', 0, null);
+        renderizarDelta('delta-minutos', 0, null);
+      }
 
       if (document.getElementById('detalhes-grafico').open) {
-        renderizarGraficoHoras(dados);
+        renderizarTodosGraficos(dados);
       }
       renderizarLista(dados);
     }
 
+    function renderizarTodosGraficos(dados) {
+      renderizarHeatmap(dados);
+      renderizarGraficoEvolucao(dados);
+      renderizarGraficoSemana(dados);
+      renderizarGraficoHoras(dados);
+    }
+
+    // 1. Heatmap estilo GitHub (fuso local)
+    function renderizarHeatmap(dados) {
+      const container = document.getElementById('heatmap-container');
+      const subtitulo = document.getElementById('heatmap-subtitulo');
+      const { inicio, fim } = obterIntervalos();
+
+      // Agrupa minutos e plays por dia local
+      const porDia = {};
+      dados.forEach(d => {
+        if (!porDia[d.diaLocal]) porDia[d.diaLocal] = { plays: 0, ms: 0 };
+        porDia[d.diaLocal].plays++;
+        porDia[d.diaLocal].ms += d.duracao;
+      });
+
+      // Janela do heatmap: até 365 dias terminando no fim do período
+      const fimDia = new Date(fim.getFullYear(), fim.getMonth(), fim.getDate());
+      const inicioMax = new Date(fimDia.getTime() - 364 * MS_DIA);
+      let inicioDia = (periodoAtual === 'all' || periodoAtual === '365')
+        ? inicioMax
+        : new Date(Math.max(inicioMax.getTime(), new Date(inicio.getFullYear(), inicio.getMonth(), inicio.getDate()).getTime()));
+
+      // Alinha o início para o domingo anterior (padrão GitHub)
+      const startGrid = new Date(inicioDia);
+      startGrid.setDate(startGrid.getDate() - startGrid.getDay());
+
+      subtitulo.textContent = `${inicioDia.toLocaleDateString('pt-BR')} até ${fimDia.toLocaleDateString('pt-BR')}`;
+
+      // Calcula o máximo de minutos para escalar as cores
+      let maxMin = 0;
+      Object.values(porDia).forEach(v => {
+        const m = v.ms / 60000;
+        if (m > maxMin) maxMin = m;
+      });
+
+      function nivelCor(min) {
+        if (min <= 0) return 'hm-0';
+        const ratio = maxMin > 0 ? min / maxMin : 0;
+        if (ratio <= 0.25) return 'hm-1';
+        if (ratio <= 0.5) return 'hm-2';
+        if (ratio <= 0.75) return 'hm-3';
+        return 'hm-4';
+      }
+
+      const semanas = [];
+      const cursor = new Date(startGrid);
+      while (cursor <= fimDia) {
+        const semana = [];
+        for (let d = 0; d < 7; d++) {
+          const dataAtual = new Date(cursor);
+          const chave = chaveDataLocal(dataAtual);
+          const fora = dataAtual < inicioDia || dataAtual > fimDia;
+          const info = porDia[chave] || { plays: 0, ms: 0 };
+          semana.push({
+            data: dataAtual,
+            chave,
+            fora,
+            plays: info.plays,
+            min: Math.round(info.ms / 60000)
+          });
+          cursor.setDate(cursor.getDate() + 1);
+        }
+        semanas.push(semana);
+      }
+
+      // Cabeçalho de meses
+      let ultimoMes = -1;
+      const labelsMeses = semanas.map(sem => {
+        const primeiroValido = sem.find(c => !c.fora) || sem[0];
+        const mes = primeiroValido.data.getMonth();
+        if (mes !== ultimoMes) {
+          ultimoMes = mes;
+          return `<span class="text-[10px] text-neutral-500 w-[12px] inline-block overflow-visible whitespace-nowrap">${MESES_CURTOS[mes]}</span>`;
+        }
+        return `<span class="w-[12px] inline-block"></span>`;
+      }).join('');
+
+      const colunasHtml = semanas.map(sem => `
+        <div class="flex flex-col gap-[3px]">
+          ${sem.map(c => {
+            if (c.fora) return `<div class="w-[12px] h-[12px]"></div>`;
+            const dataFmt = c.data.toLocaleDateString('pt-BR', { day: '2-digit', month: 'short', year: 'numeric' });
+            const textoTip = `${dataFmt} • ${c.min} min (${c.plays} ${c.plays === 1 ? 'play' : 'plays'})`;
+            return `<div class="heatmap-cell ${nivelCor(c.min)}" data-tip="${escaparHtml(textoTip)}"></div>`;
+          }).join('')}
+        </div>
+      `).join('');
+
+      container.innerHTML = `
+        <div class="flex items-start gap-2">
+          <div class="flex flex-col gap-[3px] pt-[18px] text-[9px] text-neutral-500 leading-[12px] select-none">
+            <span class="h-[12px]"></span>
+            <span class="h-[12px]">Seg</span>
+            <span class="h-[12px]"></span>
+            <span class="h-[12px]">Qua</span>
+            <span class="h-[12px]"></span>
+            <span class="h-[12px]">Sex</span>
+            <span class="h-[12px]"></span>
+          </div>
+          <div>
+            <div class="flex gap-[3px] mb-1 h-[14px]">${labelsMeses}</div>
+            <div class="flex gap-[3px]">${colunasHtml}</div>
+          </div>
+        </div>
+      `;
+
+      // Eventos do tooltip
+      const tooltip = document.getElementById('heatmap-tooltip');
+      container.querySelectorAll('.heatmap-cell').forEach(cell => {
+        cell.addEventListener('mouseenter', (e) => {
+          tooltip.textContent = cell.dataset.tip;
+          tooltip.classList.remove('hidden');
+          posicionarTooltip(e);
+        });
+        cell.addEventListener('mousemove', posicionarTooltip);
+        cell.addEventListener('mouseleave', () => tooltip.classList.add('hidden'));
+      });
+    }
+
+    function posicionarTooltip(e) {
+      const tooltip = document.getElementById('heatmap-tooltip');
+      const offset = 12;
+      let x = e.clientX + offset;
+      let y = e.clientY - 34;
+      if (x + tooltip.offsetWidth > window.innerWidth - 10) {
+        x = e.clientX - tooltip.offsetWidth - offset;
+      }
+      if (y < 10) y = e.clientY + offset;
+      tooltip.style.left = `${x}px`;
+      tooltip.style.top = `${y}px`;
+    }
+
+    // 2. Gráfico de Evolução no Tempo (Dia vs Mês)
+    function renderizarGraficoEvolucao(dados) {
+      const { inicio, fim } = obterIntervalos();
+      const totalDias = Math.max(1, Math.round((fim - inicio) / MS_DIA));
+      const agruparPorMes = totalDias > 90;
+
+      document.getElementById('evolucao-subtitulo').textContent = agruparPorMes ? 'Agrupado por mês' : 'Agrupado por dia';
+
+      const mapa = {};
+      if (agruparPorMes) {
+        const cur = new Date(inicio.getFullYear(), inicio.getMonth(), 1);
+        const end = new Date(fim.getFullYear(), fim.getMonth(), 1);
+        while (cur <= end) {
+          mapa[chaveMesLocal(cur)] = 0;
+          cur.setMonth(cur.getMonth() + 1);
+        }
+        dados.forEach(d => {
+          if (mapa[d.mesLocal] !== undefined) mapa[d.mesLocal] += d.duracao / 60000;
+        });
+      } else {
+        const cur = new Date(inicio.getFullYear(), inicio.getMonth(), inicio.getDate());
+        const end = new Date(fim.getFullYear(), fim.getMonth(), fim.getDate());
+        while (cur <= end) {
+          mapa[chaveDataLocal(cur)] = 0;
+          cur.setDate(cur.getDate() + 1);
+        }
+        dados.forEach(d => {
+          if (mapa[d.diaLocal] !== undefined) mapa[d.diaLocal] += d.duracao / 60000;
+        });
+      }
+
+      const chaves = Object.keys(mapa).sort();
+      const labels = chaves.map(k => {
+        if (agruparPorMes) {
+          const [y, m] = k.split('-');
+          return `${MESES_CURTOS[parseInt(m, 10) - 1]}/${y.slice(2)}`;
+        }
+        const [, m, d] = k.split('-');
+        return `${d}/${m}`;
+      });
+      const valores = chaves.map(k => Math.round(mapa[k]));
+
+      const ctx = document.getElementById('graficoEvolucao').getContext('2d');
+      if (chartEvolucao) chartEvolucao.destroy();
+
+      chartEvolucao = new Chart(ctx, {
+        type: 'line',
+        data: {
+          labels,
+          datasets: [{
+            data: valores,
+            borderColor: '#1DB954',
+            backgroundColor: 'rgba(29, 185, 84, 0.14)',
+            borderWidth: 2,
+            fill: true,
+            tension: 0.3,
+            pointRadius: chaves.length > 40 ? 0 : 2.5,
+            pointHoverRadius: 5,
+            pointBackgroundColor: '#1DB954'
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { display: false },
+            tooltip: { callbacks: { label: (ctx) => `${ctx.parsed.y} min` } }
+          },
+          scales: {
+            x: { grid: { display: false }, ticks: { color: '#9ca3af', font: { size: 10 }, maxTicksLimit: 12 } },
+            y: { grid: { color: '#282828' }, ticks: { color: '#9ca3af', precision: 0, font: { size: 10 } } }
+          }
+        }
+      });
+    }
+
+    // 3. Gráfico por Dia da Semana (Seg a Dom)
+    function renderizarGraficoSemana(dados) {
+      // Índice 0 = Seg ... 6 = Dom
+      const minutosSemana = Array(7).fill(0);
+      dados.forEach(d => {
+        const jsDay = d.dataObj.getDay(); // 0=Dom, 1=Seg...
+        const idx = (jsDay + 6) % 7;
+        minutosSemana[idx] += d.duracao / 60000;
+      });
+
+      const ctx = document.getElementById('graficoSemana').getContext('2d');
+      if (chartSemana) chartSemana.destroy();
+
+      chartSemana = new Chart(ctx, {
+        type: 'bar',
+        data: {
+          labels: ['Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb', 'Dom'],
+          datasets: [{
+            data: minutosSemana.map(m => Math.round(m)),
+            backgroundColor: '#1DB954',
+            borderRadius: 4
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { display: false },
+            tooltip: { callbacks: { label: (ctx) => `${ctx.parsed.y} min` } }
+          },
+          scales: {
+            x: { grid: { display: false }, ticks: { color: '#9ca3af', font: { size: 11 } } },
+            y: { grid: { color: '#282828' }, ticks: { color: '#9ca3af', precision: 0, font: { size: 10 } } }
+          }
+        }
+      });
+    }
+
+    // 4. Gráfico de Horários (0h a 23h)
     function renderizarGraficoHoras(dados) {
       const contagemHoras = Array(24).fill(0);
       dados.forEach(d => contagemHoras[d.dataObj.getHours()]++);
@@ -491,10 +945,13 @@
         options: {
           responsive: true,
           maintainAspectRatio: false,
-          plugins: { legend: { display: false } },
+          plugins: {
+            legend: { display: false },
+            tooltip: { callbacks: { label: (ctx) => `${ctx.parsed.y} plays` } }
+          },
           scales: {
-            x: { grid: { display: false }, ticks: { color: '#9ca3af', font: { size: 11 } } },
-            y: { grid: { color: '#282828' }, ticks: { color: '#9ca3af', precision: 0, font: { size: 11 } } }
+            x: { grid: { display: false }, ticks: { color: '#9ca3af', font: { size: 10 } } },
+            y: { grid: { color: '#282828' }, ticks: { color: '#9ca3af', precision: 0, font: { size: 10 } } }
           }
         }
       });
