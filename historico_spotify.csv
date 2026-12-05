@@ -1096,7 +1096,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2020-11-28T01:14:33Z,Livin' On A Prayer,Bon Jovi,Slippery When Wet,249293,
 2020-11-28T01:18:05Z,Are You Gonna Go My Way,Lenny Kravitz,Are You Gonna Go My Way,211933,
 2020-11-28T01:21:41Z,Butterfly,Crazy Town,The Gift Of Game,216733,
-2020-11-28T01:26:04Z,Ruby,Kaiser Chiefs,"Yours Truly, Angry Mob",202800,
+2020-11-28T01:26:04Z,Ruby,Kaiser Chiefs,"Yours Truly, Angry Mob",202800,https://i.scdn.co/image/ab67616d00001e022f8974892b3dcc162d1a3686
 2020-11-28T01:33:32Z,One,Metallica,...And Justice For All,447440,
 2020-11-28T01:38:05Z,My Way,Limp Bizkit,Chocolate Starfish And The Hot Dog Flavored Water,272973,
 2020-11-28T01:43:43Z,Down with the Sickness,Disturbed,The Sickness,278707,
@@ -5412,7 +5412,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2022-12-18T04:13:00Z,Vem Chapar,Matuê,Máquina do Tempo,165633,
 2022-12-18T04:15:22Z,Ak do Flamengo,Borges,Ak do Flamengo,141618,
 2022-12-18T04:17:55Z,Efeito Borboleta,Aimar,Superficial,152953,
-2022-12-18T04:20:43Z,Dois Lados,Tivityn,Dois Lados,168069,
+2022-12-18T04:20:43Z,Dois Lados,Tivityn,Dois Lados,168069,https://i.scdn.co/image/ab67616d00001e02c14bc38793e9d6899af9ceba
 2022-12-18T04:23:46Z,Mustang Preto,Teto,Mustang Preto,182959,
 2022-12-18T04:26:29Z,Tapa,Jovem Dex,ÉTPM?!,158919,
 2022-12-18T04:29:34Z,777-666,Matuê,Máquina do Tempo,163903,
@@ -51579,7 +51579,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-06-12T22:08:21Z,O Que É o Amor,Arlindo Cruz,Sambista Perfeito,212453,
 2026-06-12T22:11:22Z,Flor de Tangerina,Alceu Valença,Flor de Tangerina - Single,180480,
 2026-06-12T22:16:24Z,Meet Me Halfway,Black Eyed Peas,THE E.N.D. (THE ENERGY NEVER DIES),302096,
-2026-06-12T22:20:06Z,Fly Away,Lenny Kravitz,5,221333,
+2026-06-12T22:20:06Z,Fly Away,Lenny Kravitz,5,221333,https://i.scdn.co/image/ab67616d00001e02f1157b7dcd21bae0c2c75d89
 2026-06-12T22:24:16Z,"Baby, I Love Your Way",Big Mountain,Unity,249520,
 2026-06-12T23:32:47Z,The Spins,Mac Miller,K.I.D.S. (Deluxe),195873,
 2026-06-12T23:37:20Z,Where Is The Love?,Black Eyed Peas,Elephunk,272533,
@@ -61220,3 +61220,15 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-12-04T21:24:41.442Z,Young Turks,Rod Stewart,Young Turks / Sonny,278546,https://i.scdn.co/image/ab67616d00001e0221bda07449e57839132ca448
 2026-12-04T23:04:48.028Z,Young Turks,Rod Stewart,Young Turks / Sonny,278546,https://i.scdn.co/image/ab67616d00001e0221bda07449e57839132ca448
 2026-12-04T23:09:10.413Z,Love Is A Long Road,Tom Petty,Full Moon Fever,247600,https://i.scdn.co/image/ab67616d00001e0236572e6726714544f5bed456
+2026-12-04T23:12:10.110Z,Southbound Again,Dire Straits,Dire Straits,179200,https://i.scdn.co/image/ab67616d00001e02b49d49cc95564aede7998bb8
+2026-12-04T23:20:17.648Z,Eyes Without A Face,Billy Idol,Rebel Yell,299240,https://i.scdn.co/image/ab67616d00001e02ea07dca8b4ca808c1e5b17fb
+2026-12-04T23:31:19.251Z,Ruby,Kaiser Chiefs,"Yours Truly, Angry Mob",204200,https://i.scdn.co/image/ab67616d00001e022f8974892b3dcc162d1a3686
+2026-12-04T23:35:12.844Z,The Walker,Fitz and The Tantrums,More Than Just a Dream (Deluxe Edition),233133,https://i.scdn.co/image/ab67616d00001e025e145eb24e282b9554501a27
+2026-12-04T23:38:01.144Z,Undercover Martyn,Two Door Cinema Club,Tourist History,167773,https://i.scdn.co/image/ab67616d00001e02852930b799f484bf60faacb2
+2026-12-04T23:41:42.941Z,Fly Away,Lenny Kravitz,5,221332,https://i.scdn.co/image/ab67616d00001e02f1157b7dcd21bae0c2c75d89
+2026-12-04T23:47:13.435Z,Resenha dos Amigos 2.0 ( Especial ),"DG e Batidão Stronda, Iguzin, DLIMA7, Bernardo Gomes, Ana Liz, Sofia Reis, Davi Motta, Camila Miranda",Resenha dos Amigos 2.0 ( Especial ),255758,https://i.scdn.co/image/ab67616d00001e02f04526c92d302b99bfeca3df
+2026-12-04T23:55:58.914Z,Resenha 011,"DG e Batidão Stronda, Mc Livinho, MC Jvila, Mc Don Juan, DLIMA7, Davi Motta, Iguzin, Mc Davi, Gaab, MC Dricka, MC Mari, Mc Lele JP",Resenha 011,489489,https://i.scdn.co/image/ab67616d00001e022ba20763e95a33563befa3ea
+2026-12-04T23:58:28.590Z,Boa Noite Vida Arrocha - Resenha dos Amigos Vol 2,Arapuca Hits,Boa Noite Vida Arrocha (Resenha dos Amigos Vol 2),149137,https://i.scdn.co/image/ab67616d00001e0221df2d24e9023ab872a72b67
+2026-12-05T00:00:44.792Z,Oh Galega da Porra | Meu Vício é Galega,"Iguzin, DLIMA7",Oh Galega da Porra | Meu Vício é Galega,135724,https://i.scdn.co/image/ab67616d00001e027d15bb3c44dcdb8ee83da779
+2026-12-05T00:03:26.783Z,Dois Lados,"Davi Motta, DLIMA7",Dois Lados,161508,https://i.scdn.co/image/ab67616d00001e02c14bc38793e9d6899af9ceba
+2026-12-05T00:05:38.876Z,Flash - Ao Vivo,Hugo & Guilherme,Flash (Ao Vivo),131564,https://i.scdn.co/image/ab67616d00001e02cd2004e8b5648236665ffca1
