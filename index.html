@@ -298,6 +298,12 @@ const ARTISTAS_COM_VIRGULA = [
   'Earth, Wind & Fire'
 ];
 
+// Esquerda: nome antigo/errado no CSV | Direita: nome oficial no Spotify
+const RENOMEAR_ARTISTAS = {
+  'MC Kako': 'Kako',
+  'Mc Kako': 'Kako'
+};
+
 function extrairArtistas(str) {
   let texto = String(str || '');
   ARTISTAS_COM_VIRGULA.forEach((nome, i) => {
@@ -310,11 +316,10 @@ function extrairArtistas(str) {
       ARTISTAS_COM_VIRGULA.forEach((nome, i) => {
         limpo = limpo.replaceAll(`__ARTISTA_${i}__`, nome);
       });
-      return limpo;
+      return RENOMEAR_ARTISTAS[limpo] || limpo;
     })
     .filter(Boolean);
-}
-    
+}    
     // Sempre usa fuso horário LOCAL (YYYY-MM-DD)
     function chaveDataLocal(dateObj) {
       const y = dateObj.getFullYear();
