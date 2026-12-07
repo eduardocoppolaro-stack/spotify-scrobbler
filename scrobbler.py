@@ -98,11 +98,17 @@ if os.path.isfile(ARQUIVO_ARTISTAS):
         fotos_artistas = json.load(f)
 
 # Conta artistas mais ouvidos e guarda uma música de referência de cada um
+# 6b. Conta os artistas mais ouvidos no histórico inteiro
 ARTISTAS_COM_VIRGULA = [
     "Ryu, The Runner",
     "Tyler, The Creator",
     "Earth, Wind & Fire",
 ]
+
+RENOMEAR_ARTISTAS = {
+    "MC Kako": "Kako",
+    "Mc Kako": "Kako",
+}
 
 contagem_artistas = Counter()
 for linha in linhas_existentes:
@@ -113,9 +119,9 @@ for linha in linhas_existentes:
         nome = art.strip()
         for i, orig in enumerate(ARTISTAS_COM_VIRGULA):
             nome = nome.replace(f"__ARTISTA_{i}__", orig)
+        nome = RENOMEAR_ARTISTAS.get(nome, nome)  # <-- entra exatamente aqui
         if nome and nome != "Desconhecido":
             contagem_artistas[nome] += 1
-
 
 def buscar_foto_por_id(artist_id):
     r = requests.get(f"https://api.spotify.com/v1/artists/{artist_id}", headers=headers)
