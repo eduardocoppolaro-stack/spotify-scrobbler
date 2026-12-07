@@ -292,6 +292,29 @@
     const MS_DIA = 24 * 60 * 60 * 1000;
     const MESES_CURTOS = ['Jan', 'Fev', 'Mar', 'Abr', 'Mai', 'Jun', 'Jul', 'Ago', 'Set', 'Out', 'Nov', 'Dez'];
 
+const ARTISTAS_COM_VIRGULA = [
+  'Ryu, The Runner',
+  'Tyler, The Creator',
+  'Earth, Wind & Fire'
+];
+
+function extrairArtistas(str) {
+  let texto = String(str || '');
+  ARTISTAS_COM_VIRGULA.forEach((nome, i) => {
+    texto = texto.replaceAll(nome, `__ARTISTA_${i}__`);
+  });
+  return texto
+    .split(',')
+    .map(a => {
+      let limpo = a.trim();
+      ARTISTAS_COM_VIRGULA.forEach((nome, i) => {
+        limpo = limpo.replaceAll(`__ARTISTA_${i}__`, nome);
+      });
+      return limpo;
+    })
+    .filter(Boolean);
+}
+    
     // Sempre usa fuso horário LOCAL (YYYY-MM-DD)
     function chaveDataLocal(dateObj) {
       const y = dateObj.getFullYear();
@@ -568,7 +591,7 @@
       for (let i = todosDados.length - 1; i >= 0; i--) {
         const d = todosDados[i];
         if (tipo === 'artista') {
-          const arts = d.artista.split(',').map(a => a.trim());
+          const arts = extrairArtistas(d.artista);
           if (arts.includes(item.artista)) { maisAntiga = d.dataObj; break; }
         } else {
           if (d.album === item.album && d.artista === item.artista) { maisAntiga = d.dataObj; break; }
@@ -638,7 +661,7 @@
 
       const totalMs = dados.reduce((acc, d) => acc + d.duracao, 0);
       const minutos = Math.round(totalMs / 60000);
-      const artistasUnicos = new Set(dados.flatMap(d => d.artista.split(',').map(a => a.trim())));
+      const artistasUnicos = new Set(dados.flatMap(d => extrairArtistas(d.artista)));
       const musicasUnicas = new Set(dados.map(d => `${d.musica} - ${d.artista}`));
 
       // Média diária (minutos / total de dias no período)
@@ -1008,7 +1031,7 @@
       } else if (abaAtual === 'artistas') {
         const mapa = {};
         dados.forEach(d => {
-          d.artista.split(',').map(a => a.trim()).forEach(art => {
+          extrairArtistas(d.artista).forEach(art => {
             if (!mapa[art]) mapa[art] = { artista: art, plays: 0, ms: 0, musicas: {} };
             mapa[art].plays++;
             mapa[art].ms += d.duracao;
