@@ -98,16 +98,23 @@ if os.path.isfile(ARQUIVO_ARTISTAS):
         fotos_artistas = json.load(f)
 
 # Conta artistas mais ouvidos e guarda uma música de referência de cada um
+ARTISTAS_COM_VIRGULA = [
+    "Ryu, The Runner",
+    "Tyler, The Creator",
+    "Earth, Wind & Fire",
+]
+
 contagem_artistas = Counter()
-musica_exemplo_artista = {}
 for linha in linhas_existentes:
-    musica_nome = linha[1].strip()
-    for art in linha[2].split(","):
+    texto = linha[2]
+    for i, nome in enumerate(ARTISTAS_COM_VIRGULA):
+        texto = texto.replace(nome, f"__ARTISTA_{i}__")
+    for art in texto.split(","):
         nome = art.strip()
+        for i, orig in enumerate(ARTISTAS_COM_VIRGULA):
+            nome = nome.replace(f"__ARTISTA_{i}__", orig)
         if nome and nome != "Desconhecido":
             contagem_artistas[nome] += 1
-            if nome not in musica_exemplo_artista and musica_nome:
-                musica_exemplo_artista[nome] = musica_nome
 
 
 def buscar_foto_por_id(artist_id):
