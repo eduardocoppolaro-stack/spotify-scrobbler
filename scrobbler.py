@@ -97,13 +97,26 @@ if os.path.isfile(ARQUIVO_ARTISTAS):
     with open(ARQUIVO_ARTISTAS, mode="r", encoding="utf-8") as f:
         fotos_artistas = json.load(f)
 
-# Conta os artistas mais ouvidos no histórico inteiro
+# Conta artistas mais ouvidos e guarda uma música de referência de cada um
 contagem_artistas = Counter()
+musica_exemplo_artista = {}
 for linha in linhas_existentes:
+    musica_nome = linha[1].strip()
     for art in linha[2].split(","):
         nome = art.strip()
         if nome and nome != "Desconhecido":
             contagem_artistas[nome] += 1
+            if nome not in musica_exemplo_artista and musica_nome:
+                musica_exemplo_artista[nome] = musica_nome
+
+
+def buscar_foto_por_id(artist_id):
+    r = requests.get(f"https://api.spotify.com/v1/artists/{artist_id}", headers=headers)
+    if r.ok:
+        imgs = r.json().get("images", [])
+        return imgs[1]["url"] if len(imgs) > 1 else (imgs[0]["url"] if imgs else "")
+    return ""
+
 
 # Pega até 40 artistas mais ouvidos que ainda não têm foto salva
 faltando = [nome for nome, _ in contagem_artistas.most_common() if nome not in fotos_artistas][:40]
@@ -112,22 +125,44 @@ fotos_novas = 0
 for nome in faltando:
     foto_url = ""
     try:
+        # Tentativa 1: ID direto das músicas recentes
         if nome in ids_artistas_recentes:
-            r = requests.get(f"https://api.spotify.com/v1/artists/{ids_artistas_recentes[nome]}", headers=headers)
-            if r.ok:
-                imgs = r.json().get("images", [])
-                foto_url = imgs[1]["url"] if len(imgs) > 1 else (imgs[0]["url"] if imgs else "")
-        else:
+            foto_url = buscar_foto_por_id(ids_artistas_recentes[nome])
+
+        # Tentativa 2: Busca uma música do artista no histórico para achar o ID exato dele
+        if not foto_url and nome in musica_exemplo_artista:
+            musica_ref = musica_exemplo_artista[nome].replace('"', "")
+            nome_limpo = nome.replace('"', "")
             r = requests.get(
                 "https://api.spotify.com/v1/search",
-                params={"q": nome, "type": "artist", "limit": 1},
+                params={"q": f'track:"{musica_ref}" artist:"{nome_limpo}"', "type": "track", "limit": 5},
+                headers=headers,
+            )
+            if r.ok:
+                tracks = r.json().get("tracks", {}).get("items", [])
+                for t in tracks:
+                    for art in t.get("artists", []):
+                        if art["name"].strip().lower() == nome.lower():
+                            foto_url = buscar_foto_por_id(art["id"])
+                            break
+                    if foto_url:
+                        break
+
+        # Tentativa 3: Busca por nome exigindo correspondência exata
+        if not foto_url:
+            nome_limpo = nome.replace('"', "")
+            r = requests.get(
+                "https://api.spotify.com/v1/search",
+                params={"q": f'artist:"{nome_limpo}"', "type": "artist", "limit": 5},
                 headers=headers,
             )
             if r.ok:
                 resultados = r.json().get("artists", {}).get("items", [])
-                if resultados:
-                    imgs = resultados[0].get("images", [])
-                    foto_url = imgs[1]["url"] if len(imgs) > 1 else (imgs[0]["url"] if imgs else "")
+                for item in resultados:
+                    if item["name"].strip().lower() == nome.lower():
+                        imgs = item.get("images", [])
+                        foto_url = imgs[1]["url"] if len(imgs) > 1 else (imgs[0]["url"] if imgs else "")
+                        break
     except Exception:
         pass
 
