@@ -1022,7 +1022,7 @@ function extrairArtistas(str) {
         container.innerHTML = top.map((item, i) => `
           <div class="flex items-center justify-between px-5 py-3 hover:bg-[#222222] transition">
             <div class="flex items-center gap-3.5 min-w-0">
-              <span class="text-xs font-bold w-6 text-center shrink-0 ${i < 3 && !termoBusca ? 'spotify-green' : 'text-neutral-500'}">${i + 1}</span>
+              <span class="text-xs font-bold w-8 text-center shrink-0 ${item.posicao <= 3 ? 'spotify-green' : 'text-neutral-500'}">${item.posicao}</span>
               ${renderizarCapa(item.capa, item.musica)}
               <div class="min-w-0">
                 <p class="text-sm font-medium truncate">${escaparHtml(item.musica)}</p>
@@ -1070,7 +1070,7 @@ function extrairArtistas(str) {
           return `
             <div onclick="abrirModal('artista', ${i})" class="flex items-center justify-between px-5 py-3 hover:bg-[#222222] transition cursor-pointer select-none">
               <div class="flex items-center gap-3.5 min-w-0">
-                <span class="text-xs font-bold w-6 text-center shrink-0 ${i < 3 && !termoBusca ? 'spotify-green' : 'text-neutral-500'}">${i + 1}</span>
+                <span class="text-xs font-bold w-8 text-center shrink-0 ${item.posicao <= 3 ? 'spotify-green' : 'text-neutral-500'}">${item.posicao}</span>
                 ${renderizarFotoArtista(fotoUrl, item.artista)}
                 <div class="min-w-0">
                   <p class="text-sm font-medium truncate">${escaparHtml(item.artista)}</p>
@@ -1121,7 +1121,7 @@ function extrairArtistas(str) {
           return `
             <div onclick="abrirModal('album', ${i})" class="flex items-center justify-between px-5 py-3 hover:bg-[#222222] transition cursor-pointer select-none">
               <div class="flex items-center gap-3.5 min-w-0">
-                <span class="text-xs font-bold w-6 text-center shrink-0 ${i < 3 && !termoBusca ? 'spotify-green' : 'text-neutral-500'}">${i + 1}</span>
+                <span class="text-xs font-bold w-8 text-center shrink-0 ${item.posicao <= 3 ? 'spotify-green' : 'text-neutral-500'}">${item.posicao}</span>
                 ${renderizarCapa(item.capa, item.album)}
                 <div class="min-w-0">
                   <p class="text-sm font-medium truncate">${escaparHtml(item.album)}</p>
