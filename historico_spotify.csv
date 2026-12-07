@@ -77,7 +77,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2019-04-09T17:31:47Z,Animal,Jon Vlogs,Animal,199548,
 2019-04-09T17:47:38Z,Red Room,Offset,Red Room,692427,
 2019-04-09T20:09:35Z,Animal,Jon Vlogs,Animal,381094,
-2019-04-09T20:12:46Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,
+2019-04-09T20:12:46Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2019-04-09T20:16:19Z,Violet City,Mansionair,Shadowboxer,213516,
 2019-04-09T20:19:09Z,Armed And Dangerous,Juice WRLD,Goodbye & Good Riddance,169999,
 2019-04-09T20:22:32Z,Without Me,Halsey,Without Me,201661,
@@ -87,7 +87,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2019-04-09T20:33:47Z,Wow.,Post Malone,Wow.,149520,
 2019-04-09T20:37:49Z,Red Room,Offset,Red Room,241440,
 2019-04-09T20:41:33Z,Animal,Jon Vlogs,Animal,224026,
-2019-04-09T20:44:43Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,
+2019-04-09T20:44:43Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2019-04-09T20:48:17Z,Violet City,Mansionair,Shadowboxer,213516,
 2019-04-09T20:51:07Z,Armed And Dangerous,Juice WRLD,Goodbye & Good Riddance,169999,
 2019-04-09T20:54:29Z,Without Me,Halsey,Without Me,201661,
@@ -2143,7 +2143,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2021-01-15T01:56:12Z,Fine China,Future,Future & Juice WRLD Present... WRLD ON DRUGS,141587,
 2021-01-15T01:59:32Z,Too Blessed,Rich The Kid,Too Blessed,200000,
 2021-01-15T02:02:14Z,Con Altura,ROSALÍA,Con Altura,161627,
-2021-01-15T02:05:11Z,WHO? WHAT!,Travis Scott,ASTROWORLD,176720,
+2021-01-15T02:05:11Z,WHO? WHAT!,Travis Scott,ASTROWORLD,176720,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2021-01-15T02:09:51Z,20 Min,Lil Uzi Vert,Luv Is Rage 2 - Deluxe,220587,
 2021-01-15T02:12:01Z,TKN (feat. Travis Scott),ROSALÍA,TKN (feat. Travis Scott),129371,
 2021-01-15T02:15:01Z,CAROUSEL,Travis Scott,ASTROWORLD,180183,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
@@ -3003,7 +3003,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2021-03-31T00:29:25Z,BILLBOARD BABY,DaBaby,BLAME IT ON BABY,81200,
 2021-03-31T00:32:17Z,Jumpin Out The Face,Lil Mosey,Jumpin Out The Face,170809,
 2021-03-31T00:35:35Z,Money Longer,Lil Uzi Vert,Lil Uzi Vert vs. The World,198944,
-2021-03-31T00:39:59Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,
+2021-03-31T00:39:59Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2021-03-31T00:43:11Z,Real As It Gets (feat. EST Gee),Lil Baby,Real As It Gets (feat. EST Gee),192804,
 2021-03-31T00:46:42Z,Errbody,Lil Baby,Errbody,210699,
 2021-03-31T00:48:49Z,To The Max,Lil Loaded,To The Max,126991,
@@ -5533,7 +5533,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2022-12-20T18:50:23Z,SAD!,XXXTENTACION,?,166563,
 2022-12-20T18:54:20Z,EVERY CHANCE I GET (feat. Lil Baby & Lil Durk),DJ Khaled,KHALED KHALED,236293,
 2022-12-20T18:57:49Z,10 Freaky Girls (with 21 Savage),Metro Boomin,NOT ALL HEROES WEAR CAPES,208130,
-2022-12-20T19:00:59Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,189793,
+2022-12-20T19:00:59Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,189793,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2022-12-20T19:04:12Z,One Right Now (with The Weeknd),Post Malone,Twelve Carat Toothache,192701,
 2022-12-20T19:08:19Z,Life Goes On,Lil Baby,Harder Than Ever,246832,
 2022-12-20T19:11:32Z,I Like You (A Happier Song) (with Doja Cat),Post Malone,Twelve Carat Toothache,192702,
@@ -5547,7 +5547,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2022-12-20T19:59:53Z,MIDDLE CHILD,J. Cole,MIDDLE CHILD,213571,
 2022-12-20T20:02:44Z,TOP FLOOR (feat. Travis Scott),Gunna,WUNNA,169770,
 2022-12-20T20:07:07Z,Love The Way You Lie,Eminem,Recovery,263138,
-2022-12-20T20:10:45Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217790,
+2022-12-20T20:10:45Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217790,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2022-12-20T20:13:38Z,Live Off My Closet (feat. Future),Lil Baby,My Turn,173018,
 2022-12-20T20:17:03Z,Mob Ties,Drake,Scorpion,205121,
 2022-12-20T20:20:57Z,Unforgettable,French Montana,Jungle Rules,233902,
@@ -5686,7 +5686,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2022-12-23T01:26:09Z,For The Night (feat. Lil Baby & DaBaby),Pop Smoke,Shoot For The Stars Aim For The Moon,189786,
 2022-12-23T03:24:18Z,Slippery (feat. Gucci Mane),Migos,Culture,300311,
 2022-12-23T03:28:04Z,Broke Boys,Drake,Her Loss,225324,
-2022-12-23T03:31:42Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217648,
+2022-12-23T03:31:42Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217648,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2022-12-23T03:34:22Z,What You Know Bout Love,Pop Smoke,Shoot For The Stars Aim For The Moon,159870,
 2022-12-23T06:32:55Z,Mood Swings (feat. Lil Tjay),Pop Smoke,Shoot For The Stars Aim For The Moon,105711,
 2022-12-23T16:52:50Z,Mood Swings (feat. Lil Tjay),Pop Smoke,Shoot For The Stars Aim For The Moon,107391,
@@ -5719,7 +5719,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2022-12-24T03:26:54Z,Calling My Phone,Lil Tjay,Destined 2 Win,205293,
 2022-12-24T03:30:36Z,Vaccine,Migos,Culture III,221729,
 2022-12-24T03:33:49Z,Fukk Sleep (feat. FKA twigs),A$AP Rocky,TESTING,192766,
-2022-12-24T03:37:07Z,CAN'T SAY,Travis Scott,ASTROWORLD,198240,
+2022-12-24T03:37:07Z,CAN'T SAY,Travis Scott,ASTROWORLD,198240,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2022-12-24T03:46:10Z,Jocelyn Flores,XXXTENTACION,17,119017,
 2022-12-24T05:08:41Z,Broke Boys,Drake,Her Loss,72666,
 2022-12-24T19:56:25Z,Broke Boys,Drake,Her Loss,152566,
@@ -5771,7 +5771,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2022-12-26T23:22:41Z,Type Shit (feat. Cardi B),Migos,Culture III,189345,
 2022-12-26T23:25:34Z,Ric Flair Drip (with Metro Boomin),Offset,Without Warning,172725,
 2022-12-26T23:29:44Z,1-800-273-8255,Logic,Everybody,249824,
-2022-12-26T23:40:06Z,CAN'T SAY,Travis Scott,ASTROWORLD,198222,
+2022-12-26T23:40:06Z,CAN'T SAY,Travis Scott,ASTROWORLD,198222,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2022-12-27T00:22:11Z,Know Yourself,Drake,If You're Reading This It's Too Late,275797,
 2022-12-27T00:24:53Z,Antisocial (with Travis Scott),Ed Sheeran,No.6 Collaborations Project,161617,
 2022-12-27T00:28:13Z,Wolves (feat. Post Malone),Big Sean,Detroit 2,199705,
@@ -5784,11 +5784,11 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2022-12-27T01:12:41Z,Too Hotty,Quality Control,Quality Control: Control The Streets Volume 1,295996,
 2022-12-27T01:17:04Z,Love The Way You Lie,Eminem,Recovery,263298,
 2022-12-27T01:21:41Z,Walk It Talk It,Migos,Culture II,276048,
-2022-12-28T22:17:35Z,CAN'T SAY,Travis Scott,ASTROWORLD,126293,
-2022-12-28T22:18:53Z,CAN'T SAY,Travis Scott,ASTROWORLD,71935,
+2022-12-28T22:17:35Z,CAN'T SAY,Travis Scott,ASTROWORLD,126293,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
+2022-12-28T22:18:53Z,CAN'T SAY,Travis Scott,ASTROWORLD,71935,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2022-12-28T22:23:18Z,"No More (feat. Travis Scott, Kodak Black & 21 Savage)",Metro Boomin,NOT ALL HEROES WEAR CAPES,264911,
 2022-12-28T22:25:54Z,Hollywood's Bleeding,Post Malone,Hollywood's Bleeding,156056,
-2022-12-28T22:29:04Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,189885,
+2022-12-28T22:29:04Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,189885,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2022-12-28T22:33:07Z,Knife Talk (with 21 Savage ft. Project Pat),Drake,Certified Lover Boy,242932,
 2022-12-28T22:36:24Z,Enemies (feat. DaBaby),Post Malone,Hollywood's Bleeding,196704,
 2022-12-28T22:38:40Z,Moonlight,XXXTENTACION,?,135047,
@@ -5797,7 +5797,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2022-12-30T04:57:18Z,Tyler Herro,Jack Harlow,Tyler Herro,156303,
 2022-12-30T05:01:25Z,Toosie Slide,Drake,Toosie Slide,246981,
 2022-12-30T05:03:48Z,Yes Indeed,Lil Baby,Harder Than Ever,142224,
-2022-12-30T05:06:18Z,YOSEMITE,Travis Scott,ASTROWORLD,149772,
+2022-12-30T05:06:18Z,YOSEMITE,Travis Scott,ASTROWORLD,149772,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2022-12-30T05:10:07Z,Love All (with JAY-Z),Drake,Certified Lover Boy,228356,
 2022-12-30T05:13:31Z,Stay,Post Malone,beerbongs & bentleys,204367,
 2022-12-30T05:15:46Z,Moonlight,XXXTENTACION,?,135073,
@@ -5825,7 +5825,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2023-01-07T03:47:18Z,Many Men,21 Savage,SAVAGE MODE II,201848,
 2023-01-07T03:50:04Z,bulletproof,bbno$,bb steps,165377,
 2023-01-07T03:54:33Z,Ghostface Killers (feat. Travis Scott),21 Savage,Without Warning,268750,
-2023-01-07T03:57:51Z,CAN'T SAY,Travis Scott,ASTROWORLD,198405,
+2023-01-07T03:57:51Z,CAN'T SAY,Travis Scott,ASTROWORLD,198405,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2023-01-07T04:02:01Z,1-800-273-8255,Logic,Everybody,249836,
 2023-01-07T04:06:26Z,"No More (feat. Travis Scott, Kodak Black & 21 Savage)",Metro Boomin,NOT ALL HEROES WEAR CAPES,264984,
 2023-01-07T04:10:26Z,Papi’s Home,Drake,Certified Lover Boy,178395,
@@ -5877,7 +5877,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2023-01-17T00:44:33Z,Over The Top (feat. Drake),Smiley,Buy or Bye 2,62454,
 2023-01-17T00:46:10Z,Over The Top (feat. Drake),Smiley,Buy or Bye 2,90718,
 2023-01-17T00:49:27Z,The Box,Roddy Ricch,Please Excuse Me for Being Antisocial,196602,
-2023-01-17T00:53:05Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217760,
+2023-01-17T00:53:05Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217760,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2023-01-17T00:56:43Z,p r i d e . i s . t h e . d e v i l (with Lil Baby),J. Cole,The Off-Season,218121,
 2023-01-17T01:04:28Z,Wanted You (feat. Lil Uzi Vert),NAV,RECKLESS,228283,
 2023-01-17T01:09:31Z,Modern Day,Migos,Culture III,241791,
@@ -6064,7 +6064,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2023-02-22T01:49:55Z,WHAT TO DO? (feat. Don Toliver),JACKBOYS,JACKBOYS,256501,
 2023-02-22T01:55:12Z,White Iverson,Post Malone,Stoney - Deluxe,263465,
 2023-02-22T01:58:50Z,p r i d e . i s . t h e . d e v i l (with Lil Baby),J. Cole,The Off-Season,223343,
-2023-02-22T02:02:01Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,194619,
+2023-02-22T02:02:01Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,194619,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2023-02-22T02:06:08Z,Life Goes On,Lil Baby,Harder Than Ever,251724,
 2023-02-22T02:10:08Z,Go Flex,Post Malone,Stoney - Deluxe,184169,
 2023-02-22T02:13:27Z,Wolves (feat. Post Malone),Big Sean,Detroit 2,204130,
@@ -14236,7 +14236,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2023-11-16T23:16:36Z,Reminder,The Weeknd,Starboy,218880,
 2023-11-16T23:19:03Z,Wow.,Post Malone,Hollywood's Bleeding,149546,
 2023-11-16T23:22:49Z,Taste (feat. Offset),Tyga,Legendary,229210,
-2023-11-16T23:25:58Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,
+2023-11-16T23:25:58Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2023-11-16T23:29:49Z,Unforgettable,French Montana,Jungle Rules,233901,
 2023-11-16T23:32:02Z,Moonlight,XXXTENTACION,?,135090,
 2023-11-16T23:36:01Z,The Hills,The Weeknd,Beauty Behind The Madness,242252,
@@ -14453,7 +14453,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2023-11-23T23:03:13Z,What You Know Bout Love,Pop Smoke,Shoot For The Stars Aim For The Moon,159996,
 2023-11-23T23:05:59Z,Overdue (with Travis Scott),Metro Boomin,NOT ALL HEROES WEAR CAPES,166093,
 2023-11-23T23:09:08Z,Bandit (with YoungBoy Never Broke Again),Juice WRLD,Death Race For Love,189160,
-2023-11-23T23:12:18Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190539,
+2023-11-23T23:12:18Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190539,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2023-11-23T23:15:44Z,Money In The Grave (Drake ft. Rick Ross),Drake,The Best In The World Pack,205225,
 2023-11-23T23:16:31Z,NO SECRET (feat. Drake),DJ Khaled,GOD DID,47257,
 2023-11-23T23:20:24Z,Unforgettable,French Montana,Jungle Rules,233330,
@@ -14550,21 +14550,21 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2023-11-27T03:51:36Z,Overdue (with Travis Scott),Metro Boomin,NOT ALL HEROES WEAR CAPES,166093,
 2023-11-27T03:53:31Z,Panini,Lil Nas X,Panini,114769,
 2023-11-27T03:54:28Z,Look At Me!,XXXTENTACION,Look At Me!,56833,
-2023-11-27T03:57:38Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190539,
+2023-11-27T03:57:38Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190539,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2023-11-27T04:01:23Z,Money In The Grave (Drake ft. Rick Ross),Drake,The Best In The World Pack,205225,
 2023-11-27T04:04:20Z,Go Crazy,Chris Brown,Slime & B,176151,
 2023-11-27T04:08:19Z,Lucid Dreams,Juice WRLD,Goodbye & Good Riddance,239762,
 2023-11-27T04:11:06Z,SAD!,XXXTENTACION,?,166213,
 2023-11-27T04:14:30Z,Mask Off,Future,FUTURE,204447,
 2023-11-27T04:18:21Z,Better Now,Post Malone,beerbongs & bentleys,231194,
-2023-11-27T04:20:51Z,YOSEMITE,Travis Scott,ASTROWORLD,149944,
+2023-11-27T04:20:51Z,YOSEMITE,Travis Scott,ASTROWORLD,149944,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2023-11-27T04:23:37Z,THE SCOTTS,THE SCOTTS,THE SCOTTS,165864,
 2023-11-27T04:26:52Z,Wishing Well,Juice WRLD,Legends Never Die,194573,
 2023-11-27T04:29:07Z,Moonlight,XXXTENTACION,?,134904,
 2023-11-27T04:55:29Z,Niagara Falls (Foot or 2) [with Travis Scott & 21 Savage],Metro Boomin,HEROES & VILLAINS,207225,
 2023-11-27T04:58:06Z,Sunflower - Spider-Man: Into the Spider-Verse,Post Malone,Hollywood's Bleeding,157424,
 2023-11-27T16:07:08Z,Jimmy Cooks (feat. 21 Savage),Drake,"Honestly, Nevermind",30007,
-2023-11-27T16:09:39Z,YOSEMITE,Travis Scott,ASTROWORLD,149944,
+2023-11-27T16:09:39Z,YOSEMITE,Travis Scott,ASTROWORLD,149944,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2023-11-27T16:13:30Z,Racks in the Middle (feat. Roddy Ricch and Hit-Boy),Nipsey Hussle,Racks in the Middle (feat. Roddy Ricch and Hit-Boy),231176,
 2023-11-27T16:17:08Z,p r i d e . i s . t h e . d e v i l (with Lil Baby),J. Cole,The Off-Season,218086,
 2023-11-27T16:20:58Z,Back Where It Begins (feat. Future and Takeoff),Quavo,Rocket Power,229896,
@@ -14625,7 +14625,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2023-11-29T17:27:13Z,Reminder,The Weeknd,Starboy,218880,
 2023-11-29T17:29:40Z,Wow.,Post Malone,Hollywood's Bleeding,149546,
 2023-11-29T17:33:26Z,Taste (feat. Offset),Tyga,Legendary,229210,
-2023-11-29T17:36:35Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,
+2023-11-29T17:36:35Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2023-11-30T02:28:00Z,Luz do Luar,Mc Tato,Luz do Luar,184513,https://i.scdn.co/image/ab67616d00001e020e8f3c84f173589c31a3dd61
 2023-11-30T02:30:22Z,Pedreiro,Mc IG,Meu Nome Não é Igor %,136665,
 2023-11-30T02:35:46Z,Quem Manda É a 30,Matuê,Quem Manda É a 30,256942,
@@ -14682,7 +14682,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2023-11-30T19:09:13Z,Wishing Well,Juice WRLD,Legends Never Die,194573,
 2023-11-30T19:13:03Z,Starboy,The Weeknd,Starboy,229708,
 2023-11-30T19:15:58Z,Goodbyes (feat. Young Thug),Post Malone,Hollywood's Bleeding,174694,
-2023-11-30T19:19:08Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190539,
+2023-11-30T19:19:08Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190539,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2023-11-30T19:22:02Z,One Dance,Drake,Views,173820,
 2023-11-30T19:24:48Z,SAD!,XXXTENTACION,?,166213,
 2023-11-30T19:28:08Z,Too Many Nights (feat. Don Toliver & with Future),Metro Boomin,HEROES & VILLAINS,199882,
@@ -15640,7 +15640,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-02-07T17:57:55Z,God's Plan,Drake,Scorpion,198973,
 2024-02-07T17:59:46Z,Hope,XXXTENTACION,?,110886,
 2024-02-07T18:03:13Z,Praise The Lord (Da Shine) (feat. Skepta),A$AP Rocky,TESTING,205040,
-2024-02-07T18:07:40Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,173453,
+2024-02-07T18:07:40Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,173453,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-02-07T18:10:48Z,"Só Era Pix, Não Era Amor",Mc IG,O Que O Igor Guilherme Anda Pensando ?,182334,https://i.scdn.co/image/ab67616d00001e0264edffc1d6b3c59761f87963
 2024-02-07T18:14:18Z,Festa No Gueto,Mc IG,Festa No Gueto,140877,
 2024-02-07T18:18:59Z,O Menino Encantou a Quebrada,Mc Kevin,O Menino Encantou a Quebrada,237348,
@@ -16150,7 +16150,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-02-29T14:08:04Z,Ambition For Cash,Key Glock,Yellow Tape 2,143480,
 2024-02-29T14:11:45Z,Bandit (with YoungBoy Never Broke Again),Juice WRLD,Death Race For Love,189322,
 2024-02-29T14:13:57Z,Ransom,Lil Tecca,We Love You Tecca,131240,
-2024-02-29T14:31:29Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,74968,
+2024-02-29T14:31:29Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,74968,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-02-29T17:36:40Z,Another Day in Paradise - 2016 Remaster,Phil Collins,...But Seriously,592764,
 2024-02-29T17:37:16Z,Lambada - Original Radio Edit,Kaoma,World Beat,35343,
 2024-02-29T17:45:30Z,"Burning Heart - From ""Rocky IV"" Soundtrack",Survivor,Rocky IV,358567,
@@ -16605,13 +16605,13 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-03-12T14:06:06Z,One Dance,Drake,Views,173986,
 2024-03-12T14:09:06Z,Under The Influence,Chris Brown,Indigo (Extended),180186,
 2024-03-12T14:17:19Z,Foto do Corte,Veigh,Foto do Corte,174934,
-2024-03-12T14:20:36Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,
+2024-03-12T14:20:36Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-03-12T14:22:25Z,Wow.,Post Malone,Hollywood's Bleeding,110431,
 2024-03-12T14:25:00Z,Calling My Phone,Lil Tjay,Destined 2 Win,137400,
 2024-03-12T14:27:33Z,ZEZE (feat. Travis Scott & Offset),Kodak Black,Dying to Live,90490,
 2024-03-12T14:28:33Z,MIDDLE CHILD,J. Cole,MIDDLE CHILD,34990,
 2024-03-12T14:29:19Z,Drowning (feat. Kodak Black),A Boogie Wit da Hoodie,The Bigger Artist,31080,
-2024-03-12T14:31:43Z,YOSEMITE,Travis Scott,ASTROWORLD,116087,
+2024-03-12T14:31:43Z,YOSEMITE,Travis Scott,ASTROWORLD,116087,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-03-12T14:32:30Z,This Could Be Us,Rae Sremmurd,SremmLife,41960,
 2024-03-12T14:33:15Z,Come Get Her,Rae Sremmurd,SremmLife,43450,
 2024-03-12T14:36:53Z,GATTI,JACKBOYS,JACKBOYS,175230,
@@ -16629,8 +16629,8 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-03-12T15:46:43Z,Lean Wit Me,Juice WRLD,Goodbye & Good Riddance,175755,
 2024-03-12T15:49:55Z,Hide (feat. Seezyn),Juice WRLD,Spider-Man: Into the Spider-Verse,190878,
 2024-03-12T15:53:11Z,5% TINT,Travis Scott,ASTROWORLD,196138,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
-2024-03-12T15:56:33Z,CAN'T SAY,Travis Scott,ASTROWORLD,110838,
-2024-03-12T22:02:01Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,
+2024-03-12T15:56:33Z,CAN'T SAY,Travis Scott,ASTROWORLD,110838,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
+2024-03-12T22:02:01Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-03-12T22:05:45Z,Reminder,The Weeknd,Starboy,218880,
 2024-03-12T22:09:18Z,I KNOW ?,Travis Scott,UTOPIA,211582,
 2024-03-12T22:14:09Z,Fair Trade (with Travis Scott),Drake,Certified Lover Boy,291175,
@@ -16763,7 +16763,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-03-15T12:24:50Z,Bandit (with YoungBoy Never Broke Again),Juice WRLD,Death Race For Love,189322,
 2024-03-15T12:31:53Z,Blinding Lights,The Weeknd,After Hours,200040,
 2024-03-15T12:45:16Z,This Could Be Us,Rae Sremmurd,SremmLife,151754,
-2024-03-15T14:01:34Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,59380,
+2024-03-15T14:01:34Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,59380,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-03-15T14:02:28Z,ASTROTHUNDER,Travis Scott,ASTROWORLD,53620,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-03-15T14:03:39Z,SKELETONS,Travis Scott,ASTROWORLD,68910,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-03-15T14:04:28Z,WAKE UP,Travis Scott,ASTROWORLD,49080,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
@@ -16777,7 +16777,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-03-15T14:14:40Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,54640,
 2024-03-15T14:16:10Z,wonderful,Travis Scott,Birds In The Trap Sing McKnight,42900,
 2024-03-15T14:17:05Z,"Go Off (with Lil Uzi Vert, Quavo & Travis Scott)",Lil Uzi Vert,Go Off,54530,
-2024-03-15T14:18:48Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,72700,
+2024-03-15T14:18:48Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,72700,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-03-15T14:20:17Z,NO BYSTANDERS,Travis Scott,ASTROWORLD,77470,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-03-15T14:20:55Z,The London (feat. J. Cole & Travis Scott),Young Thug,The London (feat. J. Cole & Travis Scott),36500,
 2024-03-15T14:21:34Z,Antisocial (with Travis Scott),Ed Sheeran,Antisocial (with Travis Scott),37460,
@@ -16787,7 +16787,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-03-15T14:26:29Z,TELEKINESIS (feat. SZA & Future),Travis Scott,UTOPIA,60720,
 2024-03-15T14:28:31Z,All Girls Are The Same,Juice WRLD,Goodbye & Good Riddance,136152,
 2024-03-15T14:30:09Z,née-nah,21 Savage,née-nah,220584,
-2024-03-15T14:33:45Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217828,
+2024-03-15T14:33:45Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217828,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-03-15T14:35:39Z,HIGHEST IN THE ROOM,Travis Scott,HIGHEST IN THE ROOM,115214,
 2024-03-15T14:36:45Z,Wishing Well,Juice WRLD,Legends Never Die,66320,
 2024-03-15T14:37:37Z,Scared of the Dark (feat. XXXTENTACION),Lil Wayne,Spider-Man: Into the Spider-Verse,49410,
@@ -16938,9 +16938,9 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-03-17T21:13:48Z,1400 / 999 Freestyle (feat. Juice WRLD),Trippie Redd,A Love Letter To You 3,33230,
 2024-03-17T22:34:59Z,NO BYSTANDERS,Travis Scott,ASTROWORLD,182674,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-03-17T22:36:53Z,ASTROTHUNDER,Travis Scott,ASTROWORLD,113493,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
-2024-03-17T22:40:30Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217828,
-2024-03-17T22:43:49Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,
-2024-03-17T22:46:19Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,
+2024-03-17T22:40:30Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217828,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
+2024-03-17T22:43:49Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
+2024-03-17T22:46:19Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-03-17T22:54:50Z,5% TINT,Travis Scott,ASTROWORLD,230983,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-03-17T22:56:58Z,Can't Feel My Face,The Weeknd,Beauty Behind The Madness,126616,
 2024-03-17T23:00:54Z,Portland,Drake,More Life,236614,
@@ -17031,7 +17031,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-03-20T21:45:46Z,Neon Guts (feat. Pharrell Williams),Lil Uzi Vert,Luv Is Rage 2,145610,
 2024-03-21T08:37:18Z,Neon Guts (feat. Pharrell Williams),Lil Uzi Vert,Luv Is Rage 2,113177,
 2024-03-21T08:40:59Z,Bank Account,21 Savage,Issa Album,220306,
-2024-03-21T08:43:29Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,
+2024-03-21T08:43:29Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-03-21T09:13:01Z,ESCAPE PLAN,Travis Scott,ESCAPE PLAN / MAFIA,84358,
 2024-03-21T11:27:21Z,ESCAPE PLAN,Travis Scott,ESCAPE PLAN / MAFIA,66262,
 2024-03-21T11:30:43Z,Spin Bout U,Drake,Her Loss,197174,
@@ -17058,7 +17058,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-03-21T13:15:43Z,Peta (feat. Meek Mill),Roddy Ricch,Please Excuse Me for Being Antisocial,198848,
 2024-03-21T13:17:26Z,Start Wit Me (feat. Gunna),Roddy Ricch,Please Excuse Me for Being Antisocial,100897,
 2024-03-21T13:18:31Z,Peta (feat. Meek Mill),Roddy Ricch,Please Excuse Me for Being Antisocial,65149,
-2024-03-21T13:21:41Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,
+2024-03-21T13:21:41Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-03-21T13:34:35Z,What’s Next,Drake,Scary Hours 2,145900,
 2024-03-21T14:29:04Z,What’s Next,Drake,Scary Hours 2,32829,
 2024-03-21T14:32:29Z,No Friends In The Industry,Drake,Certified Lover Boy,204346,
@@ -17388,7 +17388,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-03-29T03:04:19Z,Better Now,Post Malone,beerbongs & bentleys,155318,
 2024-03-29T03:09:04Z,Better Now,Post Malone,beerbongs & bentleys,76934,
 2024-03-29T03:13:26Z,Laugh Now Cry Later (feat. Lil Durk),Drake,Laugh Now Cry Later (feat. Lil Durk),261492,
-2024-03-29T03:17:09Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217828,
+2024-03-29T03:17:09Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217828,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-03-29T03:39:18Z,Like That,Future,WE DON'T TRUST YOU,77946,
 2024-03-29T07:54:06Z,Despertador de Nóia,MC VN Cria,Despertador de Nóia,180203,
 2024-03-29T07:57:04Z,Faixa Pink,MC Tuto,Faixa Pink,177882,
@@ -17734,10 +17734,10 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-04-07T01:40:44Z,Hurt You,The Weeknd,"My Dear Melancholy,",74304,
 2024-04-07T01:43:47Z,Can't Die,Juice WRLD,Legends Never Die,182827,
 2024-04-07T01:44:55Z,all my friends,21 Savage,i am > i was,57191,
-2024-04-07T01:48:33Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217767,
+2024-04-07T01:48:33Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217767,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-04-07T01:52:37Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243814,
 2024-04-07T01:56:44Z,Rich MF (feat. Lil Durk),Trippie Redd,Trip At Knight,247651,
-2024-04-07T05:23:16Z,CAN'T SAY,Travis Scott,ASTROWORLD,198306,
+2024-04-07T05:23:16Z,CAN'T SAY,Travis Scott,ASTROWORLD,198306,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-04-07T05:26:24Z,Raindrops (Insane) [with Travis Scott],Metro Boomin,HEROES & VILLAINS,188475,
 2024-04-07T05:31:13Z,a lot,21 Savage,i am > i was,288489,
 2024-04-07T05:34:01Z,Don't Come Out The House (with 21 Savage),Metro Boomin,NOT ALL HEROES WEAR CAPES,168265,
@@ -17852,8 +17852,8 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-04-08T09:42:02Z,Portland,Drake,More Life,236614,
 2024-04-08T09:52:24Z,All Girls Are The Same,Juice WRLD,Goodbye & Good Riddance,264141,
 2024-04-08T09:56:03Z,Flaws And Sins,Juice WRLD,Death Race For Love,218348,
-2024-04-08T13:31:52Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,109847,
-2024-04-08T17:24:43Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,108988,
+2024-04-08T13:31:52Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,109847,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
+2024-04-08T17:24:43Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,108988,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-04-08T17:27:46Z,Ain't No Love,Future,WE DON'T TRUST YOU,182840,
 2024-04-08T17:30:46Z,Seen it All,Future,WE DON'T TRUST YOU,179440,
 2024-04-08T17:33:46Z,VALENTINO,24kGoldn,DROPPED OUTTA COLLEGE,179133,
@@ -17976,7 +17976,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-04-09T20:30:10Z,Love Me More,Trippie Redd,A Love Letter To You 4,143712,
 2024-04-09T20:32:19Z,Ransom,Lil Tecca,We Love You Tecca,131240,
 2024-04-09T20:36:10Z,Scared of the Dark (feat. XXXTENTACION),Lil Wayne,Spider-Man: Into the Spider-Verse,233000,
-2024-04-09T20:39:18Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,
+2024-04-09T20:39:18Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-04-09T20:42:33Z,Peta (feat. Meek Mill),Roddy Ricch,Please Excuse Me for Being Antisocial,198848,
 2024-04-09T20:44:02Z,Formula,Labrinth,Euphoria (Original Score from the HBO Series),91869,
 2024-04-09T20:46:23Z,ASTROTHUNDER,Travis Scott,ASTROWORLD,142969,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
@@ -18412,7 +18412,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-04-13T01:04:03Z,Looking For You,Lil Peep,HATE ME,198053,
 2024-04-13T01:06:56Z,Go Crazy,Chris Brown,Slime & B,176960,
 2024-04-13T01:12:31Z,Champagne Poetry,Drake,Certified Lover Boy,336511,
-2024-04-13T01:15:47Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,
+2024-04-13T01:15:47Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-04-13T01:19:27Z,Roses (with Juice WRLD feat. Brendon Urie),benny blanco,Roses (with Juice WRLD feat. Brendon Urie),223542,
 2024-04-13T01:22:13Z,After Party,Don Toliver,Heaven Or Hell,167915,
 2024-04-13T01:28:59Z,Rich And Blind,Juice WRLD,Rich And Blind,407780,
@@ -18497,7 +18497,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-04-14T19:33:01Z,Gudang e Erva Boa,Mc Paiva ZS,Gudang e Erva Boa,213562,
 2024-04-14T19:34:49Z,Fluxão,Mc Paiva ZS,Fluxão,106246,
 2024-04-14T19:38:28Z,née-nah,21 Savage,american dream,220584,
-2024-04-14T19:40:56Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,
+2024-04-14T19:40:56Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-04-14T19:44:00Z,Bad Energy,Juice WRLD,Legends Never Die,186749,
 2024-04-14T19:47:41Z,Roses (with Juice WRLD feat. Brendon Urie),benny blanco,Roses (with Juice WRLD feat. Brendon Urie),223542,
 2024-04-14T19:52:22Z,Excitement,Trippie Redd,Pegasus: Neon Shark vs Pegasus Presented By Travis Barker,283285,
@@ -18527,7 +18527,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-04-14T21:18:00Z,Mixed Personalities (feat. Kanye West),YNW Melly,We All Shine,230400,
 2024-04-14T21:21:32Z,Can't Feel My Face,The Weeknd,Beauty Behind The Madness,213520,
 2024-04-14T21:24:05Z,Tyler Herro,Jack Harlow,Thats What They All Say,156578,
-2024-04-14T21:27:22Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,
+2024-04-14T21:27:22Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-04-14T21:30:57Z,Watch (feat. Lil Uzi Vert & Kanye West),Travis Scott,Watch (feat. Lil Uzi Vert & Kanye West),217405,
 2024-04-14T21:35:12Z,Wasted (feat. Lil Uzi Vert),Juice WRLD,Goodbye & Good Riddance,258475,
 2024-04-14T21:38:55Z,Hard Work Pays Off,Future,Future & Juice WRLD Present... WRLD ON DRUGS,224506,
@@ -18933,7 +18933,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-04-21T00:39:49Z,Call Me,NAV,Perfect Timing,215066,
 2024-04-21T00:43:02Z,Wishing Well,Juice WRLD,Legends Never Die,194621,
 2024-04-21T00:46:19Z,6 Kiss (feat. Juice WRLD & YNW Melly),Trippie Redd,A Love Letter To You 4,199436,
-2024-04-21T00:49:34Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,
+2024-04-21T00:49:34Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-04-21T00:53:22Z,Mixed Personalities (feat. Kanye West),YNW Melly,We All Shine,230400,
 2024-04-21T00:55:38Z,Lovin On Me,Jack Harlow,Lovin On Me,138411,
 2024-04-21T00:58:42Z,Black & White,Juice WRLD,Goodbye & Good Riddance,186945,
@@ -18942,7 +18942,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-04-21T01:09:01Z,Ric Flair Drip (with Metro Boomin),Offset,Without Warning,172800,
 2024-04-21T01:12:48Z,Hurt You,The Weeknd,"My Dear Melancholy,",230026,
 2024-04-21T01:16:28Z,Umbrella (with 21 Savage & Young Nudy),Metro Boomin,HEROES & VILLAINS,221999,
-2024-04-21T01:18:56Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,
+2024-04-21T01:18:56Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-04-21T01:22:20Z,Niagara Falls (Foot or 2) [with Travis Scott & 21 Savage],Metro Boomin,HEROES & VILLAINS,207306,
 2024-04-21T01:24:09Z,Hope,XXXTENTACION,?,110886,
 2024-04-21T01:28:13Z,Toosie Slide,Drake,Dark Lane Demo Tapes,247058,
@@ -19209,7 +19209,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-04-22T00:06:38Z,Lean Wit Me,Juice WRLD,Goodbye & Good Riddance,175655,
 2024-04-22T00:09:26Z,Don't Come Out The House (with 21 Savage),Metro Boomin,NOT ALL HEROES WEAR CAPES,168265,
 2024-04-22T00:12:45Z,all of me,21 Savage,american dream,198259,
-2024-04-22T00:15:55Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190539,
+2024-04-22T00:15:55Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190539,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-04-22T00:19:20Z,Young Metro,Future,WE DON'T TRUST YOU,205341,
 2024-04-22T00:22:40Z,6 Kiss (feat. Juice WRLD & YNW Melly),Trippie Redd,A Love Letter To You 4,199368,
 2024-04-22T00:26:18Z,Jimmy Cooks (feat. 21 Savage),Drake,"Honestly, Nevermind",217680,
@@ -20054,7 +20054,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-05-01T19:08:49Z,Martin & Gina,Polo G,THE GOAT,132808,
 2024-05-01T19:12:12Z,Space Cadet (feat. Gunna),Metro Boomin,NOT ALL HEROES WEAR CAPES,203173,
 2024-05-01T19:15:45Z,You (feat. Travis Scott),Don Toliver,Life of a DON,213584,
-2024-05-01T19:18:56Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190539,
+2024-05-01T19:18:56Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190539,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-05-01T19:22:44Z,Type Shit,Future,WE DON'T TRUST YOU,228140,
 2024-05-01T19:25:59Z,ball w/o you,21 Savage,i am > i was,194985,
 2024-05-01T19:28:54Z,Lock On Me (with Travis Scott & Future),Metro Boomin,HEROES & VILLAINS,174586,
@@ -20796,13 +20796,13 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-05-08T21:18:46Z,Pitbull,WIU,Pitbull,44052,
 2024-05-08T21:20:53Z,Drip or Drown,Gunna,Drip or Drown,126168,
 2024-05-08T22:10:51Z,Search & Rescue,Drake,Search & Rescue,272112,
-2024-05-08T22:14:02Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,
+2024-05-08T22:14:02Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-05-08T22:15:54Z,Hope,XXXTENTACION,?,110886,
 2024-05-08T22:19:32Z,Jimmy Cooks (feat. 21 Savage),Drake,"Honestly, Nevermind",218364,
 2024-05-08T22:22:55Z,Lost in the Fire (feat. The Weeknd),Gesaffelstein,Hyperion,202093,
 2024-05-08T22:38:54Z,I'll Be Fine,Juice WRLD,Goodbye & Good Riddance,240299,
 2024-05-08T23:14:44Z,Hot (Remix) [feat. Gunna and Travis Scott],Young Thug,Hot (Remix) [feat. Gunna and Travis Scott],279906,
-2024-05-08T23:18:00Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,
+2024-05-08T23:18:00Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-05-08T23:20:25Z,Party Girl,StaySolidRocky,Fallin',147800,
 2024-05-08T23:23:39Z,Smile (with The Weeknd),Juice WRLD,Legends Never Die,196180,
 2024-05-08T23:25:37Z,Shorty,Future,Future & Juice WRLD Present... WRLD ON DRUGS,121000,
@@ -21008,7 +21008,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-05-11T14:00:07Z,IDGAF (feat. Yeat),Drake,For All The Dogs,260111,
 2024-05-11T14:04:45Z,Bandit (with YoungBoy Never Broke Again),Juice WRLD,Death Race For Love,189322,
 2024-05-11T14:07:48Z,XO Tour Llif3,Lil Uzi Vert,Luv Is Rage 2,182706,
-2024-05-11T14:10:19Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,
+2024-05-11T14:10:19Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-05-11T14:14:10Z,Ain't Livin Right (feat. Gunna),Future,Future & Juice WRLD Present... WRLD ON DRUGS,230533,
 2024-05-11T14:16:13Z,Where My Twin @ - Bonus,Future,WE DON'T TRUST YOU,122786,
 2024-05-11T14:26:33Z,rockstar (feat. 21 Savage),Post Malone,beerbongs & bentleys,218146,
@@ -21407,7 +21407,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-05-16T21:05:54Z,Rich And Blind,Juice WRLD,Rich And Blind,228720,
 2024-05-16T21:08:25Z,Blood On My Jeans,Juice WRLD,Legends Never Die,154767,
 2024-05-16T21:12:48Z,CARNIVAL,¥$,VULTURES 1,264324,
-2024-05-16T21:16:04Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,
+2024-05-16T21:16:04Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-05-16T21:16:44Z,Hurricane,Kanye West,Hurricane,41445,
 2024-05-16T21:21:36Z,WTFYM,Future,WE DON'T TRUST YOU,292600,
 2024-05-16T21:27:10Z,Champagne Poetry,Drake,Certified Lover Boy,336511,
@@ -21534,7 +21534,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-05-19T19:38:03Z,Better Now,Post Malone,beerbongs & bentleys,231194,
 2024-05-19T19:41:41Z,rockstar (feat. 21 Savage),Post Malone,beerbongs & bentleys,218063,
 2024-05-19T19:45:00Z,The London (feat. J. Cole & Travis Scott),Young Thug,The London (feat. J. Cole & Travis Scott),199188,
-2024-05-19T19:48:11Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190539,
+2024-05-19T19:48:11Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190539,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-05-19T19:51:25Z,Trance (with Travis Scott & Young Thug),Metro Boomin,HEROES & VILLAINS,194666,
 2024-05-19T19:56:41Z,WTFYM,Future,WE DON'T TRUST YOU,292584,
 2024-05-19T20:00:41Z,wonderful,Travis Scott,Birds In The Trap Sing McKnight,216931,
@@ -21698,7 +21698,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-05-20T23:24:04Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243836,
 2024-05-20T23:27:10Z,Raindrops (Insane) [with Travis Scott],Metro Boomin,HEROES & VILLAINS,188586,
 2024-05-20T23:29:30Z,ASTROTHUNDER,Travis Scott,ASTROWORLD,142969,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
-2024-05-20T23:32:39Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,
+2024-05-20T23:32:39Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-05-20T23:36:21Z,Hard Work Pays Off,Future,Future & Juice WRLD Present... WRLD ON DRUGS,224506,
 2024-05-20T23:39:30Z,Time Flies,Drake,Dark Lane Demo Tapes,192931,
 2024-05-20T23:43:33Z,I'll Be Fine,Juice WRLD,Goodbye & Good Riddance,244193,
@@ -21842,7 +21842,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-05-23T22:27:41Z,Scared of the Dark (feat. XXXTENTACION),Lil Wayne,Spider-Man: Into the Spider-Verse,233000,
 2024-05-23T22:30:34Z,Metro Spider (with Young Thug),Metro Boomin,HEROES & VILLAINS,174560,
 2024-05-23T22:32:53Z,Fine China,Future,Future & Juice WRLD Present... WRLD ON DRUGS,141586,
-2024-05-23T22:36:28Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217828,
+2024-05-23T22:36:28Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217828,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-05-23T22:39:20Z,Lean Wit Me,Juice WRLD,Goodbye & Good Riddance,175755,
 2024-05-23T22:42:56Z,Flaws And Sins,Juice WRLD,Death Race For Love,218348,
 2024-05-23T22:47:20Z,No Complaints (feat. Offset & Drake) (Bonus),Metro Boomin,NOT ALL HEROES WEAR CAPES,265480,
@@ -22131,14 +22131,14 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-05-25T21:54:07Z,The Grinch,Trippie Redd,A Love Letter To You 4,91204,
 2024-05-25T21:58:06Z,Rich Flex,Drake,Her Loss,239318,
 2024-05-25T22:01:32Z,Sum 2 Prove,Lil Baby,My Turn,205701,
-2024-05-25T22:04:02Z,YOSEMITE,Travis Scott,ASTROWORLD,149944,
+2024-05-25T22:04:02Z,YOSEMITE,Travis Scott,ASTROWORLD,149944,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-05-25T22:06:23Z,Fine China,Future,Future & Juice WRLD Present... WRLD ON DRUGS,141562,
 2024-05-25T22:09:49Z,Nail Tech,Jack Harlow,Nail Tech,205800,
 2024-05-25T22:12:33Z,Shut up My Moms Calling,Hotel Ugly,Shut up My Moms Calling (Sped up),164497,
 2024-05-25T22:15:53Z,The London (feat. J. Cole & Travis Scott),Young Thug,The London (feat. J. Cole & Travis Scott),199188,
 2024-05-25T22:18:58Z,Cooped Up (with Roddy Ricch),Post Malone,Twelve Carat Toothache,185813,
 2024-05-25T22:21:49Z,Walk Em Down (feat. Roddy Ricch),NLE Choppa,Top Shotta,170407,
-2024-05-25T22:25:27Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217767,
+2024-05-25T22:25:27Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217767,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-05-25T22:28:21Z,Goodbyes (feat. Young Thug),Post Malone,Hollywood's Bleeding,174694,
 2024-05-25T22:32:05Z,I Fall Apart,Post Malone,Stoney - Deluxe,223279,
 2024-05-25T22:36:12Z,Toosie Slide,Drake,Dark Lane Demo Tapes,246983,
@@ -23299,7 +23299,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-06-12T14:12:20Z,Save Your Tears,The Weeknd,After Hours,215626,
 2024-06-12T14:15:47Z,Sauce It Up,Lil Uzi Vert,Luv Is Rage 2,207038,
 2024-06-12T14:19:05Z,Already Best Friends (feat. Chris Brown),Jack Harlow,Thats What They All Say,197031,
-2024-06-12T14:22:16Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,
+2024-06-12T14:22:16Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-06-12T14:26:15Z,Nonstop,Drake,Scorpion,238614,
 2024-06-12T14:38:07Z,The Motto,Drake,Take Care,79906,
 2024-06-13T05:39:08Z,The Motto,Drake,Take Care,101688,
@@ -23842,7 +23842,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-06-19T21:37:32Z,Champagne Poetry,Drake,Certified Lover Boy,336511,
 2024-06-19T21:41:59Z,I Feel It Coming,The Weeknd,Starboy,269186,
 2024-06-19T21:45:38Z,Girls Want Girls (with Lil Baby),Drake,Certified Lover Boy,221979,
-2024-06-19T21:48:05Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,
+2024-06-19T21:48:05Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-06-19T21:50:58Z,1400 / 999 Freestyle (feat. Juice WRLD),Trippie Redd,A Love Letter To You 3,175954,
 2024-06-19T21:53:41Z,Overdue (with Travis Scott),Metro Boomin,NOT ALL HEROES WEAR CAPES,166093,
 2024-06-19T21:57:03Z,No Friends In The Industry,Drake,Certified Lover Boy,204346,
@@ -25665,7 +25665,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-07-30T12:56:47Z,"No More (feat. Travis Scott, Kodak Black & 21 Savage)",Metro Boomin,NOT ALL HEROES WEAR CAPES,74461,
 2024-07-30T20:37:40Z,"No More (feat. Travis Scott, Kodak Black & 21 Savage)",Metro Boomin,NOT ALL HEROES WEAR CAPES,265120,
 2024-07-30T20:41:05Z,Mask Off,Future,FUTURE,204600,
-2024-07-30T20:44:16Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,
+2024-07-30T20:44:16Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-07-30T20:47:32Z,Champion (feat. Travis Scott),NAV,RECKLESS,195053,
 2024-07-30T20:52:02Z,Minute,NAV,Perfect Timing,265373,
 2024-07-30T22:10:52Z,Life Is Good (feat. Drake),Future,High Off Life,236546,
@@ -26208,8 +26208,8 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-08-10T07:45:03Z,Mask Off,Future,FUTURE,204447,
 2024-08-10T14:44:37Z,Caçador de Tesouro,Mc Kevin,Caçador de Tesouro,100644,https://i.scdn.co/image/ab67616d00001e021281bfac728057b565d24bb6
 2024-08-10T14:47:13Z,Superhero (Heroes & Villains) [with Future & Chris Brown],Metro Boomin,HEROES & VILLAINS,155517,
-2024-08-10T14:50:53Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217828,
-2024-08-10T14:54:25Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,
+2024-08-10T14:50:53Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217828,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
+2024-08-10T14:54:25Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-08-10T14:58:34Z,Empty,Juice WRLD,Death Race For Love,248431,
 2024-08-10T15:02:46Z,Sneakin’,Drake,Sneakin’,251333,
 2024-08-10T15:06:37Z,Starboy,The Weeknd,Starboy,230453,
@@ -26251,7 +26251,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-08-11T04:15:58Z,In Your Eyes,The Weeknd,After Hours,237405,
 2024-08-11T04:19:50Z,WAKE UP,Travis Scott,ASTROWORLD,231960,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-08-11T04:25:26Z,Champagne Poetry,Drake,Certified Lover Boy,336232,
-2024-08-11T04:28:44Z,CAN'T SAY,Travis Scott,ASTROWORLD,198306,
+2024-08-11T04:28:44Z,CAN'T SAY,Travis Scott,ASTROWORLD,198306,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-08-11T04:31:52Z,Matt Hardy 999,Trippie Redd,Trip At Knight,187897,
 2024-08-11T04:35:33Z,Psycho (feat. Ty Dolla $ign),Post Malone,beerbongs & bentleys,221288,
 2024-08-11T04:38:01Z,Party Girl,StaySolidRocky,Fallin',147704,
@@ -26349,7 +26349,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-08-12T22:32:33Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243814,
 2024-08-12T22:38:15Z,Falling Down - Bonus Track,Lil Peep,"Come Over When You're Sober, Pt. 2",203852,
 2024-08-12T22:41:07Z,Ric Flair Drip (with Metro Boomin),Offset,Without Warning,172743,
-2024-08-12T22:44:18Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190539,
+2024-08-12T22:44:18Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190539,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-08-12T22:47:43Z,Sauce It Up,Lil Uzi Vert,Luv Is Rage 2,205311,
 2024-08-12T22:51:14Z,Heartless,Kanye West,808s & Heartbreak,210987,
 2024-08-12T22:53:53Z,Start Wit Me (feat. Gunna),Roddy Ricch,Please Excuse Me for Being Antisocial,158579,
@@ -26508,7 +26508,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-08-14T21:39:46Z,Armed And Dangerous,Juice WRLD,Goodbye & Good Riddance,169999,
 2024-08-14T21:57:31Z,20 Min,Lil Uzi Vert,Luv Is Rage 2,168999,
 2024-08-14T22:02:16Z,Big Rocks (Offset feat. Young Thug),Quality Control,Quality Control: Control The Streets Volume 2,128718,
-2024-08-14T22:03:17Z,CAN'T SAY,Travis Scott,ASTROWORLD,60030,
+2024-08-14T22:03:17Z,CAN'T SAY,Travis Scott,ASTROWORLD,60030,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-08-15T00:22:00Z,Molly My Bean,MA Beats,Molly My Bean,148221,
 2024-08-15T00:24:35Z,Bad Boy (with Young Thug),Juice WRLD,Bad Boy (with Young Thug),157355,
 2024-08-15T00:26:30Z,Taste (feat. Offset),Tyga,Legendary,114243,
@@ -26668,9 +26668,9 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-08-18T18:08:54Z,Wolves (feat. Post Malone),Big Sean,Detroit 2,199758,
 2024-08-18T18:16:09Z,5% TINT,Travis Scott,ASTROWORLD,85267,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-08-18T18:32:06Z,5% TINT,Travis Scott,ASTROWORLD,196138,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
-2024-08-18T18:37:19Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,33603,
-2024-08-18T19:02:29Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,204428,
-2024-08-18T19:06:07Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217828,
+2024-08-18T18:37:19Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,33603,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
+2024-08-18T19:02:29Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,204428,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
+2024-08-18T19:06:07Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217828,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-08-18T19:09:44Z,I KNOW ?,Travis Scott,UTOPIA,211582,
 2024-08-18T19:11:40Z,Panini,Lil Nas X,Panini,114893,
 2024-08-18T19:31:06Z,Ice Attack,Future,WE DON'T TRUST YOU,189149,
@@ -26683,7 +26683,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-08-18T19:55:16Z,Hold That Heat (feat. Travis Scott),Southside,Hold That Heat (feat. Travis Scott),200770,
 2024-08-18T19:59:49Z,Mamacita (feat. Rich Homie Quan & Young Thug),Travis Scott,Mamacita (feat. Rich Homie Quan & Young Thug),274320,
 2024-08-18T20:03:50Z,Upper Echelon (feat. T.I. & 2 Chainz),Travis Scott,Upper Echelon (feat. T.I. & 2 Chainz),243800,
-2024-08-18T20:04:42Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,53449,
+2024-08-18T20:04:42Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,53449,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-08-18T20:07:46Z,THANK GOD,Travis Scott,UTOPIA,184888,
 2024-08-18T20:11:01Z,THANK GOD,Travis Scott,UTOPIA,184888,
 2024-08-18T20:13:35Z,sdp interlude,Travis Scott,Birds In The Trap Sing McKnight,146370,
@@ -26743,7 +26743,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-08-19T00:17:09Z,CAROUSEL,Travis Scott,ASTROWORLD,155850,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-08-19T00:19:09Z,R.I.P. SCREW,Travis Scott,ASTROWORLD,119360,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-08-19T00:21:18Z,STOP TRYING TO BE GOD,Travis Scott,ASTROWORLD,128360,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
-2024-08-19T00:24:18Z,COFFEE BEAN,Travis Scott,ASTROWORLD,143477,
+2024-08-19T00:24:18Z,COFFEE BEAN,Travis Scott,ASTROWORLD,143477,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-08-19T00:26:44Z,Drip Too Hard (Lil Baby & Gunna),Lil Baby,Drip Harder,145542,
 2024-08-19T00:27:49Z,FIELD TRIP,¥$,VULTURES 2,66560,
 2024-08-19T00:29:51Z,SIRENS,Travis Scott,UTOPIA,121990,
@@ -27095,14 +27095,14 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-08-25T04:28:25Z,Follow God,Kanye West,JESUS IS KING,104517,
 2024-08-25T04:31:02Z,NC-17,Travis Scott,ASTROWORLD,156806,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-08-25T04:33:25Z,ASTROTHUNDER,Travis Scott,ASTROWORLD,142938,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
-2024-08-25T04:34:32Z,YOSEMITE,Travis Scott,ASTROWORLD,67102,
+2024-08-25T04:34:32Z,YOSEMITE,Travis Scott,ASTROWORLD,67102,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-08-25T04:35:29Z,The City,The 1975,The 1975,56930,
 2024-08-25T04:36:19Z,ASTROTHUNDER,Travis Scott,ASTROWORLD,32448,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
-2024-08-25T04:39:37Z,CAN'T SAY,Travis Scott,ASTROWORLD,198306,
-2024-08-25T04:42:34Z,WHO? WHAT!,Travis Scott,ASTROWORLD,176668,
-2024-08-25T04:45:44Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190539,
-2024-08-25T04:47:40Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,115438,
-2024-08-25T04:51:08Z,COFFEE BEAN,Travis Scott,ASTROWORLD,209036,
+2024-08-25T04:39:37Z,CAN'T SAY,Travis Scott,ASTROWORLD,198306,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
+2024-08-25T04:42:34Z,WHO? WHAT!,Travis Scott,ASTROWORLD,176668,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
+2024-08-25T04:45:44Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190539,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
+2024-08-25T04:47:40Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,115438,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
+2024-08-25T04:51:08Z,COFFEE BEAN,Travis Scott,ASTROWORLD,209036,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-08-25T04:53:14Z,Every Breath You Take,The Police,Synchronicity - Remastered 2003,110855,
 2024-08-25T04:54:26Z,Kenny G,Matuê,Kenny G,72307,
 2024-08-25T04:58:33Z,Sauce It Up,Lil Uzi Vert,Luv Is Rage 2,205305,
@@ -27208,7 +27208,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-08-26T08:44:11Z,ESCAPE PLAN,Travis Scott,ESCAPE PLAN / MAFIA,149610,
 2024-08-26T10:05:28Z,I KNOW ?,Travis Scott,UTOPIA,211582,
 2024-08-26T10:09:33Z,GOD'S COUNTRY,Travis Scott,UTOPIA,244766,
-2024-08-26T10:12:44Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,
+2024-08-26T10:12:44Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-08-26T10:16:25Z,née-nah,21 Savage,american dream,220584,
 2024-08-26T10:27:25Z,Reminder,The Weeknd,Starboy,92145,
 2024-08-26T16:00:38Z,Reminder,The Weeknd,Starboy,218880,
@@ -27224,8 +27224,8 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-08-26T20:10:00Z,MIDDLE CHILD,J. Cole,MIDDLE CHILD,213593,
 2024-08-26T20:12:30Z,ESCAPE PLAN,Travis Scott,ESCAPE PLAN / MAFIA,149610,
 2024-08-26T20:15:41Z,UnFazed (feat. The Weeknd),Lil Uzi Vert,Luv Is Rage 2,190355,
-2024-08-26T20:18:57Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,116103,
-2024-08-26T20:22:21Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,74455,
+2024-08-26T20:18:57Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,116103,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
+2024-08-26T20:22:21Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,74455,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-08-26T20:26:05Z,Roses (with Juice WRLD feat. Brendon Urie),benny blanco,Roses (with Juice WRLD feat. Brendon Urie),223542,
 2024-08-26T20:36:06Z,Riot,XXXTENTACION,Riot,78680,
 2024-08-27T08:41:12Z,No Guidance (feat. Drake),Chris Brown,Indigo,258916,
@@ -27284,7 +27284,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-08-28T19:39:44Z,TELESCOPE,TWXN,Project YVL,106734,
 2024-08-28T19:44:06Z,5% TINT,Travis Scott,ASTROWORLD,262788,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-08-28T19:47:45Z,NO BYSTANDERS,Travis Scott,ASTROWORLD,218283,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
-2024-08-28T19:56:30Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,
+2024-08-28T19:56:30Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-08-28T19:58:56Z,Drip Too Hard (Lil Baby & Gunna),Lil Baby,Drip Harder,145542,
 2024-08-28T20:05:33Z,Rich MF (feat. Lil Durk),Trippie Redd,Trip At Knight,145303,
 2024-08-28T20:13:38Z,Rich MF (feat. Lil Durk),Trippie Redd,Trip At Knight,103529,
@@ -27392,8 +27392,8 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-08-29T19:48:55Z,90210 (feat. Kacy Hill),Travis Scott,Rodeo,339066,
 2024-08-29T19:53:19Z,Antidote,Travis Scott,Rodeo,262693,
 2024-08-29T19:55:27Z,GOD'S COUNTRY,Travis Scott,UTOPIA,127991,
-2024-08-29T20:00:05Z,YOSEMITE,Travis Scott,ASTROWORLD,118850,
-2024-08-29T20:16:49Z,YOSEMITE,Travis Scott,ASTROWORLD,30269,
+2024-08-29T20:00:05Z,YOSEMITE,Travis Scott,ASTROWORLD,118850,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
+2024-08-29T20:16:49Z,YOSEMITE,Travis Scott,ASTROWORLD,30269,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-08-29T20:20:49Z,Pussy & Millions (feat. Travis Scott),Drake,Her Loss,242026,
 2024-08-29T20:26:25Z,Off The Grid,Kanye West,Donda,339249,
 2024-08-29T20:30:51Z,Ghostface Killers (feat. Travis Scott),21 Savage,Without Warning,268932,
@@ -27404,7 +27404,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-08-29T20:47:33Z,Shorty,Future,Future & Juice WRLD Present... WRLD ON DRUGS,121000,
 2024-08-29T20:50:22Z,Bacc Seat (feat. Ty Dolla $ign),Roddy Ricch,Please Excuse Me for Being Antisocial,172320,
 2024-08-29T20:52:10Z,Hope,XXXTENTACION,?,110886,
-2024-08-29T20:55:45Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217828,
+2024-08-29T20:55:45Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217828,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-08-29T20:59:31Z,Wanted You (feat. Lil Uzi Vert),NAV,RECKLESS,228386,
 2024-08-29T21:03:06Z,rockstar (feat. 21 Savage),Post Malone,beerbongs & bentleys,218146,
 2024-08-29T21:05:16Z,Martin & Gina,Polo G,THE GOAT,132832,
@@ -27413,7 +27413,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-08-29T21:15:25Z,Portland,Drake,More Life,236614,
 2024-08-29T21:19:02Z,Teenage Fever,Drake,More Life,219692,
 2024-08-29T21:23:10Z,Sneakin’,Drake,Sneakin’,251333,
-2024-08-29T21:26:18Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,
+2024-08-29T21:26:18Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-08-29T21:28:56Z,Turks (with Gunna & ft. Travis Scott),NAV,Good Intentions,161319,
 2024-08-29T21:32:42Z,ZEZE (feat. Travis Scott & Offset),Kodak Black,Dying to Live,228759,
 2024-08-29T21:35:26Z,Uh Uh (feat. Playboi Carti),Chief Keef,Mansion Musick,166855,
@@ -27446,11 +27446,11 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-08-29T23:14:12Z,Circo Loco,Drake,Her Loss,236502,
 2024-08-29T23:16:49Z,Old Town Road - Remix,Lil Nas X,7 EP,157038,
 2024-08-29T23:20:35Z,Suicidal (feat. Juice WRLD) - Remix,YNW Melly,Suicidal (Remix) [feat. Juice WRLD],225769,
-2024-08-29T23:23:05Z,YOSEMITE,Travis Scott,ASTROWORLD,149944,
+2024-08-29T23:23:05Z,YOSEMITE,Travis Scott,ASTROWORLD,149944,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-08-29T23:26:48Z,No Guidance (feat. Drake),Chris Brown,Indigo,223307,
 2024-08-29T23:27:24Z,No Guidance (feat. Drake),Chris Brown,Indigo,39078,
-2024-08-29T23:28:04Z,WHO? WHAT!,Travis Scott,ASTROWORLD,38358,
-2024-08-29T23:30:22Z,WHO? WHAT!,Travis Scott,ASTROWORLD,138761,
+2024-08-29T23:28:04Z,WHO? WHAT!,Travis Scott,ASTROWORLD,38358,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
+2024-08-29T23:30:22Z,WHO? WHAT!,Travis Scott,ASTROWORLD,138761,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-08-29T23:34:29Z,WHAT TO DO? (feat. Don Toliver),JACKBOYS,JACKBOYS,250141,
 2024-08-29T23:38:30Z,I'll Be Fine,Juice WRLD,Goodbye & Good Riddance,244193,
 2024-08-29T23:41:53Z,Hide (feat. Seezyn),Juice WRLD,Spider-Man: Into the Spider-Verse,205800,
@@ -27517,7 +27517,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-08-30T03:16:25Z,Nail Tech,Jack Harlow,Come Home The Kids Miss You,205800,
 2024-08-30T03:19:57Z,Life Is Good (feat. Drake),Future,High Off Life,212576,
 2024-08-30T04:50:28Z,ESCAPE PLAN,Travis Scott,ESCAPE PLAN / MAFIA,149610,
-2024-08-30T04:52:55Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,
+2024-08-30T04:52:55Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-08-30T04:57:23Z,STARGAZING,Travis Scott,ASTROWORLD,270714,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-08-30T05:02:33Z,SICKO MODE,Travis Scott,ASTROWORLD,312820,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-08-30T05:04:53Z,ASTROTHUNDER,Travis Scott,ASTROWORLD,142969,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
@@ -27537,14 +27537,14 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-08-30T05:57:40Z,I KNOW ?,Travis Scott,UTOPIA,211582,
 2024-08-30T06:00:01Z,ASTROTHUNDER,Travis Scott,ASTROWORLD,142969,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-08-30T06:04:28Z,STARGAZING,Travis Scott,ASTROWORLD,270714,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
-2024-08-30T06:06:56Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,
+2024-08-30T06:06:56Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-08-30T06:10:18Z,can't leave without it,21 Savage,i am > i was,205351,
 2024-08-30T06:13:16Z,GATTI,JACKBOYS,JACKBOYS,181144,
 2024-08-30T06:16:05Z,should've wore a bonnet,21 Savage,american dream,170867,
 2024-08-30T08:41:05Z,UnFazed (feat. The Weeknd),Lil Uzi Vert,Luv Is Rage 2,190355,
 2024-08-30T08:44:51Z,Chicago Freestyle (feat. Giveon),Drake,Dark Lane Demo Tapes,220487,
 2024-08-30T08:48:22Z,"Never Recover (Lil Baby & Gunna, Drake)",Lil Baby,Drip Harder,194732,
-2024-08-30T08:50:53Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,
+2024-08-30T08:50:53Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-08-30T10:50:04Z,Watch (feat. Lil Uzi Vert & Kanye West),Travis Scott,Watch (feat. Lil Uzi Vert & Kanye West),235175,
 2024-08-30T10:53:21Z,5% TINT,Travis Scott,ASTROWORLD,196138,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-08-30T10:55:44Z,ASTROTHUNDER,Travis Scott,ASTROWORLD,142969,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
@@ -27682,7 +27682,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-08-31T06:18:52Z,Wasted (feat. Lil Uzi Vert),Juice WRLD,Goodbye & Good Riddance,258469,
 2024-08-31T06:21:09Z,Os Menino da Nova,Supernova Ent,Os Menino da Nova,137545,
 2024-08-31T06:24:40Z,Heartless,Kanye West,808s & Heartbreak,210987,
-2024-08-31T06:27:10Z,YOSEMITE,Travis Scott,ASTROWORLD,149944,
+2024-08-31T06:27:10Z,YOSEMITE,Travis Scott,ASTROWORLD,149944,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-08-31T06:30:24Z,Want Me Dead (feat. 21 Savage),Young Thug,BUSINESS IS BUSINESS,194036,
 2024-08-31T06:33:27Z,XO Tour Llif3,Lil Uzi Vert,Luv Is Rage 2,182650,
 2024-08-31T06:37:05Z,Flaws And Sins,Juice WRLD,Death Race For Love,218301,
@@ -27889,7 +27889,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-09-01T20:45:43Z,Type Shit,Future,WE DON'T TRUST YOU,228266,
 2024-09-01T20:49:00Z,Runnin,21 Savage,SAVAGE MODE II,195906,
 2024-09-01T20:51:23Z,Drip Too Hard (Lil Baby & Gunna),Lil Baby,Drip Harder,145542,
-2024-09-01T20:54:38Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,
+2024-09-01T20:54:38Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-01T20:57:21Z,Overdue (with Travis Scott),Metro Boomin,NOT ALL HEROES WEAR CAPES,166093,
 2024-09-01T21:01:21Z,20 Min,Lil Uzi Vert,Luv Is Rage 2 - Deluxe,220586,
 2024-09-01T21:04:31Z,Glock In My Lap,21 Savage,SAVAGE MODE II,193591,
@@ -27903,7 +27903,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-09-01T22:11:35Z,RAPSTAR,Polo G,Hall of Fame,165925,
 2024-09-01T22:14:26Z,Metro Spider (with Young Thug),Metro Boomin,HEROES & VILLAINS,174560,
 2024-09-01T22:19:15Z,Fair Trade (with Travis Scott),Drake,Certified Lover Boy,291175,
-2024-09-01T22:22:22Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,
+2024-09-01T22:22:22Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-01T22:24:26Z,Lord Pretty Flacko Jodye 2 (LPFJ2),A$AP Rocky,AT.LONG.LAST.A$AP,126960,
 2024-09-01T22:27:43Z,Erase Your Social,Lil Uzi Vert,The Perfect LUV Tape,199993,
 2024-09-01T22:30:31Z,Armed And Dangerous,Juice WRLD,Goodbye & Good Riddance,169999,
@@ -27936,7 +27936,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-09-01T23:54:04Z,Party Girl,StaySolidRocky,Fallin',147704,
 2024-09-01T23:58:34Z,Ghostface Killers (feat. Travis Scott),21 Savage,Without Warning,268804,
 2024-09-02T00:02:54Z,Laugh Now Cry Later (feat. Lil Durk),Drake,Laugh Now Cry Later (feat. Lil Durk),261423,
-2024-09-02T00:05:24Z,YOSEMITE,Travis Scott,ASTROWORLD,149944,
+2024-09-02T00:05:24Z,YOSEMITE,Travis Scott,ASTROWORLD,149944,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-02T00:08:18Z,"Baguettes in the Face (feat. NAV, Playboi Carti & A Boogie Wit da Hoodie)",Mustard,Perfect Ten,174099,
 2024-09-02T00:10:17Z,Jocelyn Flores,XXXTENTACION,17,119079,
 2024-09-02T00:13:32Z,"Never Recover (Lil Baby & Gunna, Drake)",Lil Baby,Drip Harder,194637,
@@ -28012,7 +28012,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-09-02T04:13:59Z,wonderful,Travis Scott,Birds In The Trap Sing McKnight,95917,
 2024-09-02T08:41:28Z,Sky,Playboi Carti,Whole Lotta Red,193234,
 2024-09-02T08:43:51Z,ASTROTHUNDER,Travis Scott,ASTROWORLD,142969,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
-2024-09-02T08:46:27Z,YOSEMITE,Travis Scott,ASTROWORLD,136301,
+2024-09-02T08:46:27Z,YOSEMITE,Travis Scott,ASTROWORLD,136301,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-02T11:02:04Z,NO BYSTANDERS,Travis Scott,ASTROWORLD,218283,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-02T11:06:35Z,STARGAZING,Travis Scott,ASTROWORLD,270714,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-02T11:16:37Z,TOPIA TWINS (feat. Rob49 & 21 Savage),Travis Scott,UTOPIA,105328,
@@ -28081,7 +28081,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-09-02T21:37:51Z,Scared Of Love (with instrumental by Ghost Loft),Juice WRLD,Goodbye & Good Riddance,170538,
 2024-09-02T21:40:48Z,Scared Of Love (with instrumental by Ghost Loft),Juice WRLD,Goodbye & Good Riddance,170538,
 2024-09-02T21:42:50Z,Hurt Me,Juice WRLD,Goodbye & Good Riddance,122285,
-2024-09-02T21:45:17Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,
+2024-09-02T21:45:17Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-02T21:48:27Z,I'm Still,Juice WRLD,Goodbye & Good Riddance,192859,
 2024-09-02T21:51:10Z,End Of The Road,Juice WRLD,Goodbye & Good Riddance,162981,
 2024-09-02T21:54:20Z,I'm Still,Juice WRLD,Goodbye & Good Riddance,192859,
@@ -28220,7 +28220,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-09-04T00:18:52Z,late at night,Roddy Ricch,LIVE LIFE FAST,174549,
 2024-09-04T00:22:07Z,DOLLAZ ON MY HEAD (feat. Young Thug),Gunna,WUNNA,197760,
 2024-09-04T00:28:15Z,Murder on My Mind,YNW Melly,I AM YOU,370810,
-2024-09-04T00:31:09Z,WHO? WHAT!,Travis Scott,ASTROWORLD,176720,
+2024-09-04T00:31:09Z,WHO? WHAT!,Travis Scott,ASTROWORLD,176720,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-04T00:35:13Z,Toosie Slide,Drake,Dark Lane Demo Tapes,247058,
 2024-09-04T00:38:34Z,Close Friends (Lil Baby & Gunna),Lil Baby,Drip Harder,203881,
 2024-09-04T00:42:55Z,CARNIVAL,¥$,VULTURES 1,264324,
@@ -28262,7 +28262,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-09-04T19:39:17Z,Minute,NAV,Perfect Timing,31781,
 2024-09-04T19:43:47Z,STARGAZING,Travis Scott,ASTROWORLD,270714,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-04T19:46:10Z,ASTROTHUNDER,Travis Scott,ASTROWORLD,142969,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
-2024-09-04T19:48:41Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,
+2024-09-04T19:48:41Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-04T19:51:34Z,Bacc Seat (feat. Ty Dolla $ign),Roddy Ricch,Please Excuse Me for Being Antisocial,172320,
 2024-09-04T19:59:52Z,Circo Loco,Drake,Her Loss,86722,
 2024-09-04T20:57:25Z,Hear Me Calling,Juice WRLD,Death Race For Love,189977,
@@ -28288,7 +28288,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-09-04T22:28:30Z,Make Believe,Juice WRLD,Death Race For Love,142025,
 2024-09-04T22:30:54Z,Maze,Juice WRLD,Death Race For Love,144090,
 2024-09-04T22:34:14Z,Life's A Mess (feat. Halsey),Juice WRLD,Legends Never Die,202193,
-2024-09-04T22:37:29Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,
+2024-09-04T22:37:29Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-04T22:40:21Z,Goodbyes (feat. Young Thug),Post Malone,Hollywood's Bleeding,174853,
 2024-09-04T22:43:05Z,SAD!,XXXTENTACION,?,166605,
 2024-09-04T22:45:57Z,Blastoff (feat. Juice WRLD),Internet Money,B4 The Storm,174729,
@@ -28333,8 +28333,8 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-09-05T14:12:43Z,SICKO MODE,Travis Scott,ASTROWORLD,312820,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-05T14:16:00Z,5% TINT,Travis Scott,ASTROWORLD,196138,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-05T14:18:23Z,ASTROTHUNDER,Travis Scott,ASTROWORLD,142969,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
-2024-09-05T14:20:54Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,
-2024-09-05T14:24:05Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,
+2024-09-05T14:20:54Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
+2024-09-05T14:24:05Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-05T14:26:42Z,Had Enough (feat. Quavo & Offset),Don Toliver,Heaven Or Hell,157133,
 2024-09-05T14:29:42Z,Go Flex,Post Malone,Stoney - Deluxe,179613,
 2024-09-05T14:32:40Z,Go Crazy,Chris Brown,Slime & B,176960,
@@ -28354,7 +28354,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-09-05T19:33:33Z,SKELETONS,Travis Scott,ASTROWORLD,145588,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-05T19:36:38Z,THANK GOD,Travis Scott,UTOPIA,184888,
 2024-09-05T19:42:32Z,TELEKINESIS (feat. SZA & Future),Travis Scott,UTOPIA,353754,
-2024-09-05T19:45:44Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,
+2024-09-05T19:45:44Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-05T19:49:59Z,MODERN JAM (feat. Teezo Touchdown),Travis Scott,UTOPIA,255412,
 2024-09-05T19:54:31Z,STARGAZING,Travis Scott,ASTROWORLD,270714,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-05T19:57:01Z,ESCAPE PLAN,Travis Scott,ESCAPE PLAN / MAFIA,149610,
@@ -28367,7 +28367,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-09-05T20:27:46Z,TOPIA TWINS (feat. Rob49 & 21 Savage),Travis Scott,UTOPIA,223173,
 2024-09-05T20:32:52Z,Hold That Heat (feat. Travis Scott),Southside,Hold That Heat (feat. Travis Scott),221538,
 2024-09-05T20:35:01Z,GOD'S COUNTRY,Travis Scott,UTOPIA,127991,
-2024-09-05T20:37:31Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,
+2024-09-05T20:37:31Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-05T20:39:08Z,Days Before Rodeo: The Prayer,Travis Scott,DAYS BEFORE RODEO,95770,
 2024-09-05T20:42:55Z,Praise God,Kanye West,Donda,226652,
 2024-09-05T20:46:24Z,Drugs You Should Try It,Travis Scott,DAYS BEFORE RODEO,208487,
@@ -28452,7 +28452,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-09-06T17:17:53Z,All Girls Are The Same,Juice WRLD,Goodbye & Good Riddance,215999,
 2024-09-06T17:20:41Z,Realer N Realer,Future,Future & Juice WRLD Present... WRLD ON DRUGS,170920,
 2024-09-06T17:23:46Z,Matt Hardy 999,Trippie Redd,Matt Hardy 999,188025,
-2024-09-06T17:26:54Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,
+2024-09-06T17:26:54Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-06T17:31:07Z,MODERN JAM (feat. Teezo Touchdown),Travis Scott,UTOPIA,255412,
 2024-09-06T18:01:26Z,STARGAZING,Travis Scott,ASTROWORLD,270714,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-06T18:05:27Z,MAFIA,Travis Scott,ESCAPE PLAN / MAFIA,240000,
@@ -28468,7 +28468,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-09-06T22:43:41Z,TOPIA TWINS (feat. Rob49 & 21 Savage),Travis Scott,UTOPIA,223173,
 2024-09-06T22:47:20Z,Hold That Heat (feat. Travis Scott),Southside,Hold That Heat (feat. Travis Scott),221538,
 2024-09-06T22:49:25Z,GOD'S COUNTRY,Travis Scott,UTOPIA,127991,
-2024-09-06T22:51:52Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,
+2024-09-06T22:51:52Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-06T22:52:29Z,Days Before Rodeo: The Prayer,Travis Scott,DAYS BEFORE RODEO,39211,
 2024-09-06T22:56:15Z,Praise God,Kanye West,Donda,226652,
 2024-09-06T22:59:41Z,Drugs You Should Try It,Travis Scott,DAYS BEFORE RODEO,208487,
@@ -28489,7 +28489,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-09-07T00:00:14Z,No Face,Drake,No Face,137142,
 2024-09-07T00:02:57Z,Overdue (with Travis Scott),Metro Boomin,NOT ALL HEROES WEAR CAPES,166093,
 2024-09-07T00:06:35Z,20 Min,Lil Uzi Vert,Luv Is Rage 2 - Deluxe,220586,
-2024-09-07T00:09:50Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,
+2024-09-07T00:09:50Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-07T00:12:12Z,one of wun,Gunna,One of Wun,144000,
 2024-09-07T00:15:22Z,Glock In My Lap,21 Savage,SAVAGE MODE II,193591,
 2024-09-07T00:17:49Z,Pain 1993 (with Playboi Carti),Drake,Dark Lane Demo Tapes,149077,
@@ -28503,7 +28503,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-09-07T00:47:46Z,Portland,Drake,More Life,255204,
 2024-09-07T00:51:54Z,Passionfruit,Drake,More Life,250296,
 2024-09-07T00:53:42Z,Hope,XXXTENTACION,?,110886,
-2024-09-07T00:56:50Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,
+2024-09-07T00:56:50Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-07T00:59:44Z,Lean Wit Me,Juice WRLD,Goodbye & Good Riddance,175755,
 2024-09-07T01:02:44Z,Superhero (Heroes & Villains) [with Future & Chris Brown],Metro Boomin,HEROES & VILLAINS,182666,
 2024-09-07T01:06:01Z,Erase Your Social,Lil Uzi Vert,The Perfect LUV Tape,199993,
@@ -28541,7 +28541,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-09-07T03:05:40Z,Who You Foolin,Gunna,Drip or Drown 2,153378,
 2024-09-07T03:08:59Z,God's Plan,Drake,Scorpion,198741,
 2024-09-07T03:12:20Z,sneaky,21 Savage,american dream,201632,
-2024-09-07T03:15:17Z,WHO? WHAT!,Travis Scott,ASTROWORLD,176668,
+2024-09-07T03:15:17Z,WHO? WHAT!,Travis Scott,ASTROWORLD,176668,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-07T03:18:42Z,Mask Off,Future,FUTURE,204447,
 2024-09-07T03:22:15Z,Praise The Lord (Da Shine) (feat. Skepta),A$AP Rocky,TESTING,204941,
 2024-09-07T03:24:52Z,Had Enough (feat. Quavo & Offset),Don Toliver,Heaven Or Hell,157038,
@@ -28574,7 +28574,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-09-07T05:04:03Z,MY EYES,Travis Scott,UTOPIA,251250,
 2024-09-07T05:06:11Z,GOD'S COUNTRY,Travis Scott,UTOPIA,127952,
 2024-09-07T05:10:12Z,Praise God,Kanye West,Donda,226576,
-2024-09-07T05:12:42Z,YOSEMITE,Travis Scott,ASTROWORLD,149944,
+2024-09-07T05:12:42Z,YOSEMITE,Travis Scott,ASTROWORLD,149944,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-07T05:16:10Z,Drugs You Should Try It,Travis Scott,DAYS BEFORE RODEO,208412,
 2024-09-07T05:19:38Z,Aye (feat. Travis Scott),Lil Uzi Vert,Pink Tape,207678,
 2024-09-07T05:25:00Z,Nightcrawler (feat. Swae Lee & Chief Keef),Travis Scott,Rodeo,321490,
@@ -28611,7 +28611,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-09-07T07:14:51Z,Desejos,KayBlack,Contradições,127972,
 2024-09-07T16:08:47Z,Tá Rocheda,Os Barões Da Pisadinha,As Melhores 2018,190000,
 2024-09-07T16:09:27Z,Flooded The Face,Lil Uzi Vert,Pink Tape,37890,
-2024-09-07T16:11:56Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,
+2024-09-07T16:11:56Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-07T16:14:22Z,Drip Too Hard (Lil Baby & Gunna),Lil Baby,Drip Harder,145542,
 2024-09-07T16:17:09Z,Armed And Dangerous,Juice WRLD,Goodbye & Good Riddance,169999,
 2024-09-07T16:19:52Z,Overdue (with Travis Scott),Metro Boomin,NOT ALL HEROES WEAR CAPES,166093,
@@ -28622,14 +28622,14 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-09-07T16:37:45Z,No Face,Drake,No Face,137142,
 2024-09-07T16:40:19Z,Bad Boy (with Young Thug),Juice WRLD,Bad Boy (with Young Thug),157355,
 2024-09-07T16:42:40Z,one of wun,Gunna,One of Wun,144000,
-2024-09-07T16:45:56Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,
+2024-09-07T16:45:56Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-07T16:48:56Z,XO Tour Llif3,Lil Uzi Vert,Luv Is Rage 2,182706,
 2024-09-07T16:51:45Z,Bacc Seat (feat. Ty Dolla $ign),Roddy Ricch,Please Excuse Me for Being Antisocial,172320,
 2024-09-07T16:54:41Z,What’s Next,Drake,Scary Hours 2,178153,
 2024-09-07T16:57:02Z,Maze,Juice WRLD,Death Race For Love,144090,
 2024-09-07T17:00:13Z,Glock In My Lap,21 Savage,SAVAGE MODE II,193591,
 2024-09-07T17:03:11Z,Conversations,Juice WRLD,Legends Never Die,181661,
-2024-09-07T17:06:19Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,
+2024-09-07T17:06:19Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-07T17:09:11Z,Blastoff (feat. Juice WRLD),Internet Money,B4 The Storm,174729,
 2024-09-07T17:12:23Z,"Never Recover (Lil Baby & Gunna, Drake)",Lil Baby,Drip Harder,194732,
 2024-09-07T17:16:24Z,Hotline Bling,Drake,Views,78404,
@@ -28737,7 +28737,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-09-07T23:52:36Z,Knife Talk (with 21 Savage ft. Project Pat),Drake,Certified Lover Boy,242685,
 2024-09-07T23:55:11Z,HOLIDAY,Lil Nas X,HOLIDAY,154957,
 2024-09-07T23:58:44Z,Drankin N Smokin,Future,Pluto x Baby Pluto,213433,
-2024-09-08T00:02:03Z,CAN'T SAY,Travis Scott,ASTROWORLD,198306,
+2024-09-08T00:02:03Z,CAN'T SAY,Travis Scott,ASTROWORLD,198306,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-08T00:07:10Z,Pray 4 Love (feat. The Weeknd),Travis Scott,Rodeo,306891,
 2024-09-08T00:10:35Z,Young Metro,Future,WE DON'T TRUST YOU,205341,
 2024-09-08T00:15:27Z,POWER,Kanye West,My Beautiful Dark Twisted Fantasy,292004,
@@ -28776,7 +28776,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-09-08T02:14:09Z,UnFazed (feat. The Weeknd),Lil Uzi Vert,Luv Is Rage 2,189186,
 2024-09-08T02:17:40Z,I KNOW ?,Travis Scott,UTOPIA,211532,
 2024-09-08T02:20:30Z,Cinderella,Future,WE DON'T TRUST YOU,169745,
-2024-09-08T02:23:00Z,YOSEMITE,Travis Scott,ASTROWORLD,149944,
+2024-09-08T02:23:00Z,YOSEMITE,Travis Scott,ASTROWORLD,149944,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-08T02:26:02Z,Superhero (Heroes & Villains) [with Future & Chris Brown],Metro Boomin,HEROES & VILLAINS,182626,
 2024-09-08T02:30:10Z,Rich MF (feat. Lil Durk),Trippie Redd,Trip At Knight,247651,
 2024-09-08T02:35:23Z,SICKO MODE,Travis Scott,ASTROWORLD,312754,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
@@ -28797,7 +28797,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-09-08T03:30:23Z,Girls Want Girls (with Lil Baby),Drake,Certified Lover Boy,221900,
 2024-09-08T03:35:16Z,No Role Modelz,J. Cole,2014 Forest Hills Drive,292686,
 2024-09-08T03:37:56Z,Freestyle,Lil Baby,Too Hard,160131,
-2024-09-08T03:41:07Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190539,
+2024-09-08T03:41:07Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190539,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-08T03:43:58Z,Ring Ring (with Rvssian feat. Clever),Juice WRLD,Death Race For Love,171716,
 2024-09-08T03:47:10Z,FE!N (feat. Playboi Carti),Travis Scott,UTOPIA,191627,
 2024-09-08T03:51:02Z,WAKE UP,Travis Scott,ASTROWORLD,231960,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
@@ -28964,7 +28964,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-09-08T22:51:00Z,Namorar pra Quê?​,MC Kekel,Namorar pra Quê?​,165103,
 2024-09-09T00:52:42Z,HIGHEST IN THE ROOM,Travis Scott,HIGHEST IN THE ROOM,175701,
 2024-09-09T00:55:07Z,Drip Too Hard (Lil Baby & Gunna),Lil Baby,Drip Harder,145414,
-2024-09-09T00:58:26Z,CAN'T SAY,Travis Scott,ASTROWORLD,198306,
+2024-09-09T00:58:26Z,CAN'T SAY,Travis Scott,ASTROWORLD,198306,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-09T01:01:12Z,Overdue (with Travis Scott),Metro Boomin,NOT ALL HEROES WEAR CAPES,166093,
 2024-09-09T01:03:36Z,one of wun,Gunna,One of Wun,143878,
 2024-09-09T02:30:50Z,Armed And Dangerous,Juice WRLD,Goodbye & Good Riddance,33336,
@@ -28998,7 +28998,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-09-09T15:27:07Z,CIRCUS MAXIMUS (feat. The Weeknd & Swae Lee),Travis Scott,UTOPIA,258842,
 2024-09-09T15:30:34Z,I KNOW ?,Travis Scott,UTOPIA,210570,
 2024-09-09T15:34:13Z,NO BYSTANDERS,Travis Scott,ASTROWORLD,218283,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
-2024-09-09T16:01:37Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,
+2024-09-09T16:01:37Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-09T16:06:13Z,ASTROTHUNDER,Travis Scott,ASTROWORLD,274807,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-09T16:11:06Z,THE SCOTTS,THE SCOTTS,THE SCOTTS,292558,
 2024-09-09T16:14:57Z,MODERN JAM (feat. Teezo Touchdown),Travis Scott,UTOPIA,230266,
@@ -29192,7 +29192,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-09-11T02:47:23Z,Niagara Falls (Foot or 2) [with Travis Scott & 21 Savage],Metro Boomin,HEROES & VILLAINS,207306,
 2024-09-11T02:50:31Z,the ride-,Lil Yachty,Let’s Start Here.,190581,
 2024-09-11T02:53:28Z,Tell Me U Luv Me (with Trippie Redd),Juice WRLD,Legends Never Die,180129,
-2024-09-11T02:56:49Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,
+2024-09-11T02:56:49Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-11T02:59:32Z,End Of The Road,Juice WRLD,Goodbye & Good Riddance,162981,
 2024-09-11T03:01:52Z,Make Believe,Juice WRLD,Death Race For Love,142025,
 2024-09-11T03:05:02Z,I'm Still,Juice WRLD,Goodbye & Good Riddance,192859,
@@ -29255,7 +29255,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-09-12T10:20:04Z,STARGAZING,Travis Scott,ASTROWORLD,270714,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-12T10:25:26Z,Nightcrawler (feat. Swae Lee & Chief Keef),Travis Scott,Rodeo,321560,
 2024-09-12T10:29:13Z,Praise God,Kanye West,Donda,226652,
-2024-09-12T10:31:44Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,
+2024-09-12T10:31:44Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-12T10:35:00Z,Runnin,21 Savage,SAVAGE MODE II,195906,
 2024-09-12T10:38:17Z,5% TINT,Travis Scott,ASTROWORLD,196138,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-12T10:42:23Z,MELTDOWN (feat. Drake),Travis Scott,UTOPIA,246133,
@@ -29474,9 +29474,9 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-09-15T23:17:55Z,Black & White,Juice WRLD,Goodbye & Good Riddance,186945,
 2024-09-15T23:20:39Z,Pop Out (feat. Lil Tjay),Polo G,Die A Legend,166560,
 2024-09-15T23:24:32Z,Portland,Drake,More Life,236614,
-2024-09-16T00:07:41Z,YOSEMITE,Travis Scott,ASTROWORLD,243889,
+2024-09-16T00:07:41Z,YOSEMITE,Travis Scott,ASTROWORLD,243889,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-16T00:10:58Z,The London (feat. J. Cole & Travis Scott),Young Thug,The London (feat. J. Cole & Travis Scott),200106,
-2024-09-16T00:14:14Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,
+2024-09-16T00:14:14Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-16T00:17:52Z,Hold That Heat (feat. Travis Scott),Southside,Hold That Heat (feat. Travis Scott),221538,
 2024-09-16T00:21:40Z,Ain't Livin Right (feat. Gunna),Future,Future & Juice WRLD Present... WRLD ON DRUGS,230533,
 2024-09-16T00:24:39Z,Magnolia,Playboi Carti,Playboi Carti,181812,
@@ -29497,7 +29497,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-09-16T04:23:54Z,Cinderella,Future,WE DON'T TRUST YOU,169840,
 2024-09-16T04:27:49Z,Life Is Good (feat. Drake),Future,High Off Life,237918,
 2024-09-16T04:29:59Z,Martin & Gina,Polo G,THE GOAT,132832,
-2024-09-16T04:33:14Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,
+2024-09-16T04:33:14Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-16T04:35:58Z,Overdue (with Travis Scott),Metro Boomin,NOT ALL HEROES WEAR CAPES,166093,
 2024-09-16T04:39:54Z,Rich Flex,Drake,Her Loss,239359,
 2024-09-16T04:43:08Z,Falling Down - Bonus Track,Lil Peep,"Come Over When You're Sober, Pt. 2",196400,
@@ -29655,7 +29655,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-09-19T02:16:27Z,Trance (with Travis Scott & Young Thug),Metro Boomin,HEROES & VILLAINS,194666,
 2024-09-19T02:22:21Z,"Or Nah (feat. The Weeknd, Wiz Khalifa & DJ Mustard) - Remix",Ty Dolla $ign,"Or Nah (feat. The Weeknd, Wiz Khalifa & DJ Mustard) [Remix]",353666,
 2024-09-19T02:26:30Z,Party Monster,The Weeknd,Starboy,249169,
-2024-09-19T02:29:00Z,YOSEMITE,Travis Scott,ASTROWORLD,149944,
+2024-09-19T02:29:00Z,YOSEMITE,Travis Scott,ASTROWORLD,149944,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-19T02:31:16Z,TOES (feat. Lil Baby & Moneybagg Yo),DaBaby,KIRK,136343,
 2024-09-19T02:34:32Z,5% TINT,Travis Scott,ASTROWORLD,196091,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-19T02:38:20Z,Type Shit,Future,WE DON'T TRUST YOU,228140,
@@ -29929,7 +29929,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-09-24T01:36:32Z,ROCKSTAR (feat. Roddy Ricch),DaBaby,BLAME IT ON BABY,181698,
 2024-09-24T01:38:26Z,Panini,Lil Nas X,Panini,114769,
 2024-09-24T01:41:18Z,The Light,Juice WRLD,The Light,172169,
-2024-09-24T01:43:48Z,YOSEMITE,Travis Scott,ASTROWORLD,149944,
+2024-09-24T01:43:48Z,YOSEMITE,Travis Scott,ASTROWORLD,149944,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-24T01:49:40Z,Oh My Dis Side (feat. Quavo),Travis Scott,Rodeo,351212,
 2024-09-24T01:53:50Z,Sneakin’,Drake,Sneakin’,250411,
 2024-09-24T01:59:05Z,TIL FURTHER NOTICE (feat. James Blake & 21 Savage),Travis Scott,UTOPIA,314780,
@@ -30681,7 +30681,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-10-04T03:02:10Z,MIDDLE CHILD,J. Cole,MIDDLE CHILD,212824,
 2024-10-04T03:05:48Z,Jimmy Cooks (feat. 21 Savage),Drake,"Honestly, Nevermind",217680,
 2024-10-04T03:09:58Z,ON GOD (feat. Young Thug),Juice WRLD,Death Race For Love,250191,
-2024-10-04T03:13:09Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190539,
+2024-10-04T03:13:09Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190539,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-10-04T03:17:19Z,WHAT TO DO? (feat. Don Toliver),JACKBOYS,JACKBOYS,250106,
 2024-10-04T03:21:29Z,Sneakin’,Drake,Sneakin’,250411,
 2024-10-04T03:24:49Z,Too Many Nights (feat. Don Toliver & with Future),Metro Boomin,HEROES & VILLAINS,199882,
@@ -30744,7 +30744,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-10-05T00:49:53Z,Excitement,Trippie Redd,Pegasus: Neon Shark vs Pegasus Presented By Travis Barker,283257,
 2024-10-05T00:52:29Z,Hollywood's Bleeding,Post Malone,Hollywood's Bleeding,156205,
 2024-10-05T00:56:15Z,Suicidal (feat. Juice WRLD) - Remix,YNW Melly,Suicidal (Remix) [feat. Juice WRLD],225769,
-2024-10-05T00:59:12Z,WHO? WHAT!,Travis Scott,ASTROWORLD,176668,
+2024-10-05T00:59:12Z,WHO? WHAT!,Travis Scott,ASTROWORLD,176668,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-10-05T01:01:55Z,21,Polo G,THE GOAT,163693,
 2024-10-05T01:05:04Z,Bandit (with YoungBoy Never Broke Again),Juice WRLD,Death Race For Love,189160,
 2024-10-05T01:07:19Z,ILoveUIHateU,Playboi Carti,Whole Lotta Red,135002,
@@ -31057,7 +31057,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-10-07T20:54:53Z,MIDDLE CHILD,J. Cole,MIDDLE CHILD,213593,
 2024-10-07T20:58:28Z,Jimmy Cooks (feat. 21 Savage),Drake,"Honestly, Nevermind",218364,
 2024-10-07T21:02:36Z,ON GOD (feat. Young Thug),Juice WRLD,Death Race For Love,250271,
-2024-10-07T21:05:44Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,
+2024-10-07T21:05:44Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-10-07T21:09:51Z,WHAT TO DO? (feat. Don Toliver),JACKBOYS,JACKBOYS,250141,
 2024-10-07T21:13:59Z,Sneakin’,Drake,Sneakin’,251333,
 2024-10-07T21:17:16Z,Too Many Nights (feat. Don Toliver & with Future),Metro Boomin,HEROES & VILLAINS,199920,
@@ -31084,7 +31084,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-10-07T22:32:15Z,I'm Upset,Drake,Scorpion,214466,
 2024-10-07T22:35:19Z,should've wore a bonnet,21 Savage,american dream,186770,
 2024-10-07T22:38:30Z,Wishing Well,Juice WRLD,Legends Never Die,194621,
-2024-10-07T22:41:46Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,
+2024-10-07T22:41:46Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-10-08T08:37:36Z,The Way Life Goes (feat. Oh Wonder),Lil Uzi Vert,Luv Is Rage 2,221746,
 2024-10-08T08:41:40Z,I'll Be Fine,Juice WRLD,Goodbye & Good Riddance,244193,
 2024-10-08T08:47:18Z,Skyfall (feat. Young Thug),Travis Scott,DAYS BEFORE RODEO,288832,
@@ -31192,7 +31192,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-10-10T22:34:25Z,POWER,Kanye West,My Beautiful Dark Twisted Fantasy,292093,
 2024-10-10T22:37:53Z,Pray For Me,The Weeknd,The Highlights,211420,
 2024-10-10T22:40:24Z,Pure Cocaine,Lil Baby,Street Gossip,154023,
-2024-10-10T22:43:59Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217828,
+2024-10-10T22:43:59Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217828,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-10-10T22:47:01Z,THANK GOD,Travis Scott,UTOPIA,184888,
 2024-10-10T22:50:41Z,HYAENA,Travis Scott,UTOPIA,222085,
 2024-10-10T22:54:10Z,Dreamcatcher (feat. Swae Lee & Travis Scott),Metro Boomin,NOT ALL HEROES WEAR CAPES,211920,
@@ -31223,13 +31223,13 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-10-12T02:22:38Z,Watch (feat. Lil Uzi Vert & Kanye West),Travis Scott,Watch (feat. Lil Uzi Vert & Kanye West),219926,
 2024-10-12T02:25:47Z,Pure Water (with Migos),Mustard,Perfect Ten,192470,
 2024-10-12T02:28:40Z,Ric Flair Drip (with Metro Boomin),Offset,Without Warning,172800,
-2024-10-12T02:31:48Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,
+2024-10-12T02:31:48Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-10-12T02:34:56Z,Around Me (feat. Don Toliver),Metro Boomin,HEROES & VILLAINS,191520,
 2024-10-12T02:37:20Z,Fuck Love,XXXTENTACION,17,146520,
 2024-10-12T02:40:00Z,FIELD TRIP,¥$,VULTURES 2,163155,
 2024-10-12T02:42:21Z,one of wun,Gunna,One of Wun,144000,
 2024-10-12T02:46:00Z,The Way Life Goes (feat. Oh Wonder),Lil Uzi Vert,Luv Is Rage 2,221746,
-2024-10-12T02:49:16Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,
+2024-10-12T02:49:16Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-10-12T02:52:22Z,Raindrops (Insane) [with Travis Scott],Metro Boomin,HEROES & VILLAINS,188586,
 2024-10-12T02:53:54Z,Everybody Dies In Their Nightmares,XXXTENTACION,17,95466,
 2024-10-12T02:56:37Z,All Girls Are The Same,Juice WRLD,Goodbye & Good Riddance,165819,
@@ -31272,9 +31272,9 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-10-12T04:44:55Z,Ransom,Lil Tecca,We Love You Tecca,131240,
 2024-10-12T04:48:30Z,Flaws And Sins,Juice WRLD,Death Race For Love,218348,
 2024-10-12T04:52:22Z,P2,Lil Uzi Vert,Eternal Atake,234626,
-2024-10-12T04:54:49Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,
+2024-10-12T04:54:49Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-10-12T05:01:56Z,Sky,Playboi Carti,Whole Lotta Red,429376,
-2024-10-12T05:05:31Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217828,
+2024-10-12T05:05:31Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217828,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-10-12T05:08:40Z,Legends,Juice WRLD,Fighting Demons,192036,
 2024-10-12T05:11:42Z,all of me,21 Savage,american dream,182519,
 2024-10-12T19:12:15Z,STARGAZING,Travis Scott,ASTROWORLD,270714,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
@@ -31333,7 +31333,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-10-12T22:53:11Z,Ghostface Killers (feat. Travis Scott),21 Savage,Without Warning,268933,
 2024-10-12T22:56:52Z,20 Min,Lil Uzi Vert,Luv Is Rage 2 - Deluxe,220586,
 2024-10-12T22:59:55Z,Can't Die,Juice WRLD,Legends Never Die,182922,
-2024-10-12T23:02:53Z,WHO? WHAT!,Travis Scott,ASTROWORLD,176720,
+2024-10-12T23:02:53Z,WHO? WHAT!,Travis Scott,ASTROWORLD,176720,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-10-12T23:06:35Z,The Way Life Goes (feat. Oh Wonder),Lil Uzi Vert,Luv Is Rage 2,221746,
 2024-10-12T23:28:14Z,Way Out (feat. Big Sean),Jack Harlow,Thats What They All Say,129175,
 2024-10-12T23:44:50Z,Way Out (feat. Big Sean),Jack Harlow,Thats What They All Say,40784,
@@ -31352,7 +31352,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-10-13T01:26:16Z,Bad Energy,Juice WRLD,Legends Never Die,186507,
 2024-10-13T01:29:44Z,Aye (feat. Travis Scott),Lil Uzi Vert,Pink Tape,207678,
 2024-10-13T01:32:54Z,WAIT FOR U (feat. Drake & Tems),Future,I NEVER LIKED YOU,189761,
-2024-10-13T01:36:12Z,CAN'T SAY,Travis Scott,ASTROWORLD,198306,
+2024-10-13T01:36:12Z,CAN'T SAY,Travis Scott,ASTROWORLD,198306,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-10-13T01:39:25Z,I'm Still,Juice WRLD,Goodbye & Good Riddance,192817,
 2024-10-13T01:42:20Z,Lock On Me (with Travis Scott & Future),Metro Boomin,HEROES & VILLAINS,174586,
 2024-10-13T01:46:02Z,HYAENA,Travis Scott,UTOPIA,222063,
@@ -31401,7 +31401,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-10-13T04:12:55Z,20 Min,Lil Uzi Vert,Luv Is Rage 2 - Deluxe,220492,
 2024-10-13T04:15:17Z,Fine China,Future,Future & Juice WRLD Present... WRLD ON DRUGS,141562,
 2024-10-13T04:18:32Z,Runnin,21 Savage,SAVAGE MODE II,195853,
-2024-10-13T04:21:02Z,YOSEMITE,Travis Scott,ASTROWORLD,149944,
+2024-10-13T04:21:02Z,YOSEMITE,Travis Scott,ASTROWORLD,149944,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-10-13T04:23:53Z,Scared Of Love (with instrumental by Ghost Loft),Juice WRLD,Goodbye & Good Riddance,170511,
 2024-10-13T04:26:17Z,Big Rocks (Offset feat. Young Thug),Quality Control,Quality Control: Control The Streets Volume 2,143884,
 2024-10-13T04:28:43Z,Fuck Love,XXXTENTACION,17,146395,
@@ -31441,7 +31441,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-10-14T16:03:06Z,Ric Flair Drip (with Metro Boomin),Offset,Without Warning,172800,
 2024-10-14T16:06:24Z,Bad Energy,Juice WRLD,Legends Never Die,186749,
 2024-10-14T16:22:26Z,Aye (feat. Travis Scott),Lil Uzi Vert,Pink Tape,323372,
-2024-10-14T19:47:14Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,
+2024-10-14T19:47:14Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-10-14T19:50:31Z,WAIT FOR U (feat. Drake & Tems),Future,I NEVER LIKED YOU,189893,
 2024-10-14T19:53:49Z,I'm Still,Juice WRLD,Goodbye & Good Riddance,192859,
 2024-10-14T19:56:44Z,Lock On Me (with Travis Scott & Future),Metro Boomin,HEROES & VILLAINS,174706,
@@ -31640,7 +31640,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-10-17T23:32:39Z,90210 (feat. Kacy Hill),Travis Scott,Rodeo,339066,
 2024-10-17T23:34:23Z,Follow God,Kanye West,JESUS IS KING,104591,
 2024-10-17T23:38:15Z,just like me,21 Savage,american dream,231338,
-2024-10-17T23:41:26Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,
+2024-10-17T23:41:26Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-10-17T23:44:23Z,I Know,Polo G,THE GOAT,176574,
 2024-10-17T23:47:52Z,Fast,Juice WRLD,Death Race For Love,208517,
 2024-10-17T23:50:39Z,THE SCOTTS,THE SCOTTS,THE SCOTTS,165977,
@@ -31980,7 +31980,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-10-28T11:06:56Z,The Box,Roddy Ricch,Please Excuse Me for Being Antisocial,196652,
 2024-10-28T11:10:25Z,Heartless,The Weeknd,After Hours,198266,
 2024-10-28T11:13:04Z,Cardigan,Don Toliver,Heaven Or Hell,158708,
-2024-10-28T11:17:37Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,84946,
+2024-10-28T11:17:37Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,84946,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-10-28T16:05:46Z,Cigarettes,Juice WRLD,Fighting Demons,227527,
 2024-10-28T16:10:03Z,Immortal,21 Savage,Immortal,254723,
 2024-10-28T16:12:58Z,Somebody,Internet Money,B4 The Storm,174333,
@@ -34159,7 +34159,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-12-12T03:52:07Z,a thousand years,Christina Perri,a thousand years,285009,
 2024-12-12T03:52:57Z,When I Was Your Man,Bruno Mars,Unorthodox Jukebox,49952,
 2024-12-12T03:56:34Z,Watch (feat. Lil Uzi Vert & Kanye West),Travis Scott,Watch (feat. Lil Uzi Vert & Kanye West),217384,
-2024-12-12T03:59:45Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190539,
+2024-12-12T03:59:45Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190539,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-12-12T04:03:12Z,Niagara Falls (Foot or 2) [with Travis Scott & 21 Savage],Metro Boomin,HEROES & VILLAINS,207225,
 2024-12-12T04:08:03Z,Fair Trade (with Travis Scott),Drake,Certified Lover Boy,291172,
 2024-12-12T04:11:06Z,Flocky Flocky (feat. Travis Scott),Don Toliver,Life of a DON,183409,
@@ -34169,7 +34169,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-12-12T04:22:46Z,Raindrops (Insane) [with Travis Scott],Metro Boomin,HEROES & VILLAINS,188475,
 2024-12-12T04:25:36Z,TOP FLOOR (feat. Travis Scott),Gunna,WUNNA,169812,
 2024-12-12T04:28:48Z,Embarrassed (feat. Travis Scott),Don Toliver,Love Sick,192167,
-2024-12-12T04:32:06Z,CAN'T SAY,Travis Scott,ASTROWORLD,198306,
+2024-12-12T04:32:06Z,CAN'T SAY,Travis Scott,ASTROWORLD,198306,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-12-12T04:35:53Z,Praise God,Kanye West,Donda,226576,
 2024-12-12T04:39:27Z,Commercial (feat. Lil Uzi Vert),Lil Baby,My Turn,214142,
 2024-12-12T04:42:13Z,Overdue (with Travis Scott),Metro Boomin,NOT ALL HEROES WEAR CAPES,166093,
@@ -35080,8 +35080,8 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-01-03T04:14:56Z,Casper,Takeoff,The Last Rocket,196950,
 2025-01-03T04:19:02Z,ON GOD (feat. Young Thug),Juice WRLD,Death Race For Love,246145,
 2025-01-03T20:05:52Z,Watch (feat. Lil Uzi Vert & Kanye West),Travis Scott,Watch (feat. Lil Uzi Vert & Kanye West),217405,
-2025-01-03T20:08:49Z,WHO? WHAT!,Travis Scott,ASTROWORLD,176720,
-2025-01-03T20:12:00Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,
+2025-01-03T20:08:49Z,WHO? WHAT!,Travis Scott,ASTROWORLD,176720,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
+2025-01-03T20:12:00Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2025-01-03T20:16:22Z,Laugh Now Cry Later (feat. Lil Durk),Drake,Laugh Now Cry Later (feat. Lil Durk),261492,
 2025-01-03T20:20:08Z,Suicidal (feat. Juice WRLD) - Remix,YNW Melly,Suicidal (Remix) [feat. Juice WRLD],225857,
 2025-01-03T20:23:28Z,Ice Attack,Future,WE DON'T TRUST YOU,199253,
@@ -35192,7 +35192,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-01-05T06:29:56Z,hoje,LVCAS,Humanamente,50500,
 2025-01-05T06:33:31Z,Intruso,LVCAS,Humanamente,199159,
 2025-01-05T06:34:50Z,Sky,Playboi Carti,Whole Lotta Red,79061,
-2025-01-05T06:38:08Z,CAN'T SAY,Travis Scott,ASTROWORLD,198306,
+2025-01-05T06:38:08Z,CAN'T SAY,Travis Scott,ASTROWORLD,198306,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2025-01-05T06:40:09Z,Leão,Marília Mendonça,"Decretos Reais, Vol. 2",120530,
 2025-01-05T06:42:43Z,Decide Aí - Na Praia / Ao Vivo,Matheus & Kauan,Na Praia,141715,
 2025-01-05T06:47:52Z,Canudinho - Ao Vivo,Gusttavo Lima,Canudinho,124466,
@@ -35444,7 +35444,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-01-15T18:14:53Z,Smile (with The Weeknd),Juice WRLD,Legends Never Die,196180,
 2025-01-15T18:17:40Z,Overdue (with Travis Scott),Metro Boomin,NOT ALL HEROES WEAR CAPES,166093,
 2025-01-15T18:21:15Z,I'm Upset,Drake,Scorpion,214466,
-2025-01-15T18:24:38Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,
+2025-01-15T18:24:38Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2025-01-15T18:28:49Z,MY EYES,Travis Scott,UTOPIA,250825,
 2025-01-15T18:32:40Z,Mixed Personalities (feat. Kanye West),YNW Melly,We All Shine,230400,
 2025-01-15T19:01:43Z,Sexy Bitch (feat. Akon),David Guetta,One More Love,195853,
@@ -35642,7 +35642,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-01-22T03:30:16Z,Do Outro Lado da Cidade,Guilherme & Santiago,Acústico 20 anos,194236,
 2025-01-22T03:32:41Z,Bagunça Minha Vida - Ao Vivo Em Goiânia / 2019,George Henrique & Rodrigo,Bagunça Minha Vida,145152,
 2025-01-22T06:26:33Z,Tentei Te Esquecer - Ao Vivo,Matogrosso & Mathias,Matogrosso & Mathias,112572,
-2025-01-23T05:15:09Z,YOSEMITE,Travis Scott,ASTROWORLD,116918,
+2025-01-23T05:15:09Z,YOSEMITE,Travis Scott,ASTROWORLD,116918,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2025-01-23T05:18:15Z,Quintana Pt. 2,Travis Scott,DAYS BEFORE RODEO,186167,
 2025-01-23T05:20:06Z,BURN,¥$,VULTURES 1,111335,
 2025-01-23T05:24:46Z,Hot (Remix) [feat. Gunna and Travis Scott],Young Thug,Hot (Remix) [feat. Gunna and Travis Scott],279242,
@@ -35668,7 +35668,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-01-23T22:47:35Z,Always Remember Us This Way,Lady Gaga,A Star Is Born Soundtrack,210171,
 2025-01-23T22:51:28Z,Locked out of Heaven,Bruno Mars,Unorthodox Jukebox,233037,
 2025-01-23T22:55:19Z,Last Friday Night (T.G.I.F.),Katy Perry,Teenage Dream,230729,
-2025-01-24T00:47:43Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,
+2025-01-24T00:47:43Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2025-01-24T00:50:49Z,Quintana Pt. 2,Travis Scott,DAYS BEFORE RODEO,186206,
 2025-01-24T00:52:41Z,BURN,¥$,VULTURES 1,111458,
 2025-01-24T00:59:20Z,Hot (Remix) [feat. Gunna and Travis Scott],Young Thug,Hot (Remix) [feat. Gunna and Travis Scott],398054,
@@ -35714,7 +35714,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-01-24T07:59:47Z,The Scientist,Coldplay,A Rush of Blood to the Head,272532,
 2025-01-24T08:02:55Z,Genie In a Bottle,Christina Aguilera,Christina Aguilera (Expanded Edition),185310,
 2025-01-24T20:17:30Z,4X4,Travis Scott,4X4,189994,
-2025-01-24T20:20:49Z,CAN'T SAY,Travis Scott,ASTROWORLD,198306,
+2025-01-24T20:20:49Z,CAN'T SAY,Travis Scott,ASTROWORLD,198306,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2025-01-24T20:23:42Z,Parking Lot,Mustard,Faith Of A Mustard Seed,172740,
 2025-01-24T20:26:36Z,hakuna matata,Gunna,One of Wun,127798,
 2025-01-24T20:29:55Z,Too Many Nights (feat. Don Toliver & with Future),Metro Boomin,HEROES & VILLAINS,199895,
@@ -35762,9 +35762,9 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-01-24T22:54:01Z,Reminder,The Weeknd,Starboy,218855,
 2025-01-24T22:56:29Z,Modern Slavery,Huncho Jack,"Huncho Jack, Jack Huncho",148513,
 2025-01-24T23:00:15Z,Myself,NAV,NAV,225908,
-2025-01-24T23:03:12Z,WHO? WHAT!,Travis Scott,ASTROWORLD,176668,
+2025-01-24T23:03:12Z,WHO? WHAT!,Travis Scott,ASTROWORLD,176668,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2025-01-24T23:06:12Z,Ballin' (with Roddy Ricch),Mustard,Perfect Ten,180348,
-2025-01-24T23:09:23Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190539,
+2025-01-24T23:09:23Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190539,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2025-01-24T23:11:49Z,Fuck Love,XXXTENTACION,17,146395,
 2025-01-24T23:13:53Z,LOT OF ME,Lil Tecca,We Love You Tecca 2,123764,
 2025-01-24T23:16:39Z,RAPSTAR,Polo G,Hall of Fame,165841,
@@ -35832,7 +35832,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-01-27T18:57:42Z,The Scientist,Coldplay,A Rush of Blood to the Head,309494,
 2025-01-27T18:59:59Z,Oops!...I Did It Again,Britney Spears,Oops!... I Did It Again,136492,
 2025-01-27T22:19:09Z,4X4,Travis Scott,4X4,199730,
-2025-01-27T22:22:27Z,CAN'T SAY,Travis Scott,ASTROWORLD,198306,
+2025-01-27T22:22:27Z,CAN'T SAY,Travis Scott,ASTROWORLD,198306,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2025-01-27T22:25:10Z,FIELD TRIP,¥$,VULTURES 2,163084,
 2025-01-27T22:27:17Z,TORE UP,Don Toliver,HARDSTONE PSYCHO,126922,
 2025-01-27T22:30:10Z,Parking Lot,Mustard,Faith Of A Mustard Seed,172740,
@@ -36324,7 +36324,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-02-23T02:26:06Z,TORE UP,Don Toliver,HARDSTONE PSYCHO,126987,
 2025-02-23T02:30:32Z,Solo,Future,HNDRXX,265996,
 2025-02-23T02:33:25Z,Ric Flair Drip (with Metro Boomin),Offset,Without Warning,172800,
-2025-02-23T02:36:44Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,
+2025-02-23T02:36:44Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2025-02-23T02:39:04Z,Saint,Huncho Jack,"Huncho Jack, Jack Huncho",140793,
 2025-02-23T02:39:45Z,Runnin,21 Savage,SAVAGE MODE II,41016,
 2025-02-23T02:45:21Z,Stronger,Kanye West,Graduation,311867,
@@ -37390,7 +37390,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-04-01T19:46:36Z,Ric Flair Drip (with Metro Boomin),Offset,Without Warning,172800,
 2025-04-01T19:50:05Z,Drowning (feat. Kodak Black),A Boogie Wit da Hoodie,The Bigger Artist,209269,
 2025-04-01T19:53:48Z,"Never Recover (Lil Baby & Gunna, Drake)",Lil Baby,Drip Harder,194732,
-2025-04-01T19:56:45Z,WHO? WHAT!,Travis Scott,ASTROWORLD,176720,
+2025-04-01T19:56:45Z,WHO? WHAT!,Travis Scott,ASTROWORLD,176720,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2025-04-01T19:59:42Z,red sky,21 Savage,american dream,176835,
 2025-04-01T20:06:36Z,Mamacita (feat. Rich Homie Quan & Young Thug),Travis Scott,Mamacita (feat. Rich Homie Quan & Young Thug),412911,
 2025-04-02T10:08:19Z,CAROUSEL,Travis Scott,ASTROWORLD,180262,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
@@ -38095,7 +38095,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-04-13T17:23:11Z,Smile (with The Weeknd),Juice WRLD,Legends Never Die,196180,
 2025-04-13T17:35:17Z,TIL FURTHER NOTICE (feat. James Blake & 21 Savage),Travis Scott,UTOPIA,541123,
 2025-04-13T17:39:37Z,Antidote,Travis Scott,Rodeo,262693,
-2025-04-13T17:56:35Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217828,
+2025-04-13T17:56:35Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217828,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2025-04-13T17:58:58Z,Back On,Quality Control,Quality Control: Control The Streets Volume 2,145349,
 2025-04-13T18:02:41Z,We Don't Trust You,Future,WE DON'T TRUST YOU,226213,
 2025-04-13T18:06:26Z,Held Me Down,NAV,Perfect Timing,228106,
@@ -38175,7 +38175,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-04-13T23:59:47Z,223's (feat. 9lokknine),YNW Melly,Melly vs. Melvin,176578,
 2025-04-14T00:02:02Z,ILoveUIHateU,Playboi Carti,Whole Lotta Red,135002,
 2025-04-14T00:06:01Z,KTM Drip,Juice WRLD,The Party Never Ends 2.0,239872,
-2025-04-14T00:09:20Z,CAN'T SAY,Travis Scott,ASTROWORLD,198306,
+2025-04-14T00:09:20Z,CAN'T SAY,Travis Scott,ASTROWORLD,198306,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2025-04-14T00:12:29Z,Bandit (with YoungBoy Never Broke Again),Juice WRLD,Death Race For Love,189160,
 2025-04-14T00:15:42Z,Time Flies,Drake,Dark Lane Demo Tapes,192893,
 2025-04-14T00:18:52Z,Rich Nigga Shit (feat. Young Thug),21 Savage,SAVAGE MODE II,190240,
@@ -38200,7 +38200,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-04-14T10:27:46Z,TIL FURTHER NOTICE (feat. James Blake & 21 Savage),Travis Scott,UTOPIA,314836,
 2025-04-14T15:13:35Z,Day 'N' Nite (Nightmare),Kid Cudi,Man On The Moon: The End Of Day,212707,
 2025-04-14T15:15:56Z,Menina,MC Tuto,2T Na Levada,140160,
-2025-04-14T15:18:26Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,
+2025-04-14T15:18:26Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2025-04-14T15:21:17Z,Quer os Amigos Que Ta de Pt,DJ Brenin,Quer os Amigos Que Ta de Pt,169999,
 2025-04-14T15:23:38Z,Pursuit Of Happiness - Extended Steve Aoki Remix,Kid Cudi,Pursuit Of Happiness,140066,
 2025-04-14T15:25:18Z,Feel It - From “Invincible”,d4vd,Feel It,74954,
@@ -38614,7 +38614,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-04-26T20:28:37Z,Tá Namorando E Me Querendo - Ao Vivo,Henrique & Juliano,Ao Vivo Em Palmas,171075,
 2025-04-26T20:31:16Z,Lapada Dela - Ao Vivo,Grupo Menos É Mais,Confia,159322,
 2025-04-26T20:36:50Z,Presente De Um Beija-Flor,Natiruts,Natiruts,332693,
-2025-04-26T20:39:20Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,
+2025-04-26T20:39:20Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2025-04-26T22:06:21Z,Luz Que Me Traz Paz,Maneva,Teu Chão,135418,
 2025-04-27T21:25:53Z,Burguesinha,Seu Jorge,America Brasil,53558,
 2025-04-27T21:30:37Z,Burguesinha,Seu Jorge,America Brasil,262510,
@@ -40340,7 +40340,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-06-12T17:19:17Z,Otherside,Red Hot Chili Peppers,Californication,149759,
 2025-06-12T17:19:57Z,Coffin Song,Eyes Like Midnight,Coffin Song,37919,
 2025-06-12T17:25:31Z,Wish You Were Here,Pink Floyd,Wish You Were Here,334743,
-2025-06-12T21:02:51Z,YOSEMITE,Travis Scott,ASTROWORLD,143549,
+2025-06-12T21:02:51Z,YOSEMITE,Travis Scott,ASTROWORLD,143549,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2025-06-13T02:34:42Z,Hotel California - 2013 Remaster,Eagles,Hotel California,274053,
 2025-06-13T18:30:07Z,Kids,MGMT,Oracular Spectacular,544176,
 2025-06-13T18:35:15Z,Lady - Hear Me Tonight,Modjo,Modjo,307153,
@@ -41032,7 +41032,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-07-19T03:19:46Z,Flocky Flocky (feat. Travis Scott),Don Toliver,Life of a DON,183409,
 2025-07-19T03:23:05Z,Daydream,Gunter Kallmann Choir,The Fantastic Sound Of,199562,
 2025-07-19T03:26:05Z,See You Again (feat. Kali Uchis),"Tyler, The Creator",Flower Boy,180296,
-2025-07-19T03:29:05Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,179390,
+2025-07-19T03:29:05Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,179390,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2025-07-19T03:32:57Z,Centuries,Fall Out Boy,American Beauty/American Psycho,231475,
 2025-07-19T03:36:27Z,Poison,Bell Biv DeVoe,Poison,185866,
 2025-07-19T03:39:02Z,Kill Bill,SZA,SOS,153592,
@@ -41143,7 +41143,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-07-20T04:01:02Z,Big Shot (with Travis Scott),Kendrick Lamar,Black Panther The Album Music From And Inspired By,221767,
 2025-07-20T04:03:40Z,OUT WEST (feat. Young Thug),JACKBOYS,JACKBOYS,157665,
 2025-07-20T04:09:19Z,Too Many Nights (feat. Don Toliver & with Future),Metro Boomin,HEROES & VILLAINS,199882,
-2025-07-20T04:11:49Z,YOSEMITE,Travis Scott,ASTROWORLD,149944,
+2025-07-20T04:11:49Z,YOSEMITE,Travis Scott,ASTROWORLD,149944,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2025-07-20T04:14:52Z,Flocky Flocky (feat. Travis Scott),Don Toliver,Life of a DON,183409,
 2025-07-20T04:18:33Z,Congratulations,Post Malone,Stoney,220208,
 2025-07-20T04:19:22Z,The London (feat. J. Cole & Travis Scott),Young Thug,So Much Fun,49949,
@@ -41185,7 +41185,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-07-22T15:01:01Z,End of Beginning,Djo,DECIDE,41963,https://i.scdn.co/image/ab67616d00001e02987466cc3363ea26094ca3c4
 2025-07-22T23:56:46Z,Sai da Frente do Mano,Dj Gs da Reta velha,Sai da Frente do Mano,111594,
 2025-07-24T04:23:21Z,ASTROTHUNDER,Travis Scott,ASTROWORLD,142938,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
-2025-07-24T04:25:51Z,YOSEMITE,Travis Scott,ASTROWORLD,149944,
+2025-07-24T04:25:51Z,YOSEMITE,Travis Scott,ASTROWORLD,149944,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2025-07-24T04:28:41Z,TOP FLOOR (feat. Travis Scott),Gunna,WUNNA,169812,
 2025-07-24T04:31:55Z,Trance (with Travis Scott & Young Thug),Metro Boomin,HEROES & VILLAINS,194666,
 2025-07-24T04:35:37Z,Big Shot (with Travis Scott),Kendrick Lamar,Black Panther The Album Music From And Inspired By,221767,
@@ -41195,7 +41195,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-07-24T04:47:10Z,PTSD,Nemzzz,DO NOT DISTURB,129168,
 2025-07-24T04:50:38Z,Niagara Falls (Foot or 2) [with Travis Scott & 21 Savage],Metro Boomin,HEROES & VILLAINS,207225,
 2025-07-24T04:52:04Z,NIGHTS LIKE THIS,The Kid LAROI,THE FIRST TIME,86153,
-2025-07-24T04:55:14Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190539,
+2025-07-24T04:55:14Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190539,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2025-07-24T04:58:22Z,No Pole,Don Toliver,Love Sick,187471,
 2025-07-24T05:00:51Z,200 FOR LUNCH,Gunna,WUNNA,148992,
 2025-07-24T05:04:16Z,Too Many Nights (feat. Don Toliver & with Future),Metro Boomin,HEROES & VILLAINS,199895,
@@ -41204,7 +41204,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-07-24T05:13:28Z,Flocky Flocky (feat. Travis Scott),Don Toliver,Life of a DON,183409,
 2025-07-24T05:17:18Z,NASTY GIRL / ON CAMERA,Gunna,WUNNA,230042,
 2025-07-24T05:20:08Z,Brilliant Mind II,Blanco,Brilliant Mind II,169699,
-2025-07-24T05:23:26Z,CAN'T SAY,Travis Scott,ASTROWORLD,198306,
+2025-07-24T05:23:26Z,CAN'T SAY,Travis Scott,ASTROWORLD,198306,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2025-07-24T05:26:35Z,Raindrops (Insane) [with Travis Scott],Metro Boomin,HEROES & VILLAINS,188475,
 2025-07-24T05:31:26Z,Fair Trade (with Travis Scott),Drake,Certified Lover Boy,291170,
 2025-07-24T05:34:38Z,Embarrassed (feat. Travis Scott),Don Toliver,Love Sick,192167,
@@ -41371,7 +41371,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-07-30T16:49:04Z,Nightcrawler (feat. Swae Lee & Chief Keef),Travis Scott,Rodeo,321560,
 2025-07-30T17:22:12Z,90210 (feat. Kacy Hill),Travis Scott,Rodeo,31533,
 2025-07-30T17:25:17Z,Parking Lot,Mustard,Faith Of A Mustard Seed,59931,
-2025-07-30T17:28:27Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,
+2025-07-30T17:28:27Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2025-07-30T17:31:52Z,Mask Off,Future,FUTURE,204600,
 2025-07-30T17:35:11Z,Heartless,The Weeknd,After Hours,198266,
 2025-07-30T17:39:34Z,Antidote,Travis Scott,Rodeo,262693,
@@ -41405,7 +41405,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-07-31T04:03:38Z,"All The Stars (with SZA) - From ""Black Panther: The Album""",Kendrick Lamar,Black Panther The Album Music From And Inspired By,232097,
 2025-07-31T04:08:30Z,Fair Trade (with Travis Scott),Drake,Certified Lover Boy,291175,
 2025-07-31T04:11:44Z,Trance (with Travis Scott & Young Thug),Metro Boomin,HEROES & VILLAINS,194666,
-2025-07-31T04:14:14Z,YOSEMITE,Travis Scott,ASTROWORLD,149944,
+2025-07-31T04:14:14Z,YOSEMITE,Travis Scott,ASTROWORLD,149944,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2025-07-31T04:18:37Z,Private Landing (feat. Justin Bieber & Future),Don Toliver,Love Sick,238238,
 2025-07-31T04:22:45Z,Confident,Justin Bieber,Journals,247796,
 2025-07-31T04:26:25Z,Congratulations,Post Malone,Stoney,220208,
@@ -41686,7 +41686,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-08-11T01:07:25Z,Private Landing (feat. Justin Bieber & Future),Don Toliver,Love Sick,238238,
 2025-08-11T01:11:51Z,Hotline Bling,Drake,Views,265861,
 2025-08-11T01:15:31Z,Congratulations,Post Malone,Stoney,220208,
-2025-08-11T01:18:48Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190539,
+2025-08-11T01:18:48Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190539,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2025-08-11T01:22:40Z,"All The Stars (with SZA) - From ""Black Panther: The Album""",Kendrick Lamar,Black Panther The Album Music From And Inspired By,232097,
 2025-08-11T01:26:31Z,Last Friday Night (T.G.I.F.),Katy Perry,Teenage Dream,230729,
 2025-08-11T01:30:04Z,Manchild,Sabrina Carpenter,Manchild,213297,
@@ -41865,7 +41865,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-08-19T21:37:11Z,luther (with sza),Kendrick Lamar,GNX,177598,
 2025-08-19T21:39:37Z,Bad Bad Bad (feat. Lil Baby),Young Thug,So Much Fun,149040,
 2025-08-19T21:40:43Z,So High,Doja Cat,So High,68923,
-2025-08-19T21:44:13Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,
+2025-08-19T21:44:13Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2025-08-19T21:46:01Z,Private Landing (feat. Justin Bieber & Future),Don Toliver,Love Sick,110376,
 2025-08-20T01:05:59Z,Que Bonita Sua Rola,Tocanna,Que Bonita Sua Rola,86928,
 2025-08-20T09:57:32Z,Até Que Durou - Ao Vivo,Péricles,"Mensageiro do Amor, Pt. 1",63390,
@@ -42084,7 +42084,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-08-28T19:39:37Z,Meu Nome Não é Igor,Mc IG,Meu Nome Não é Igor %,78831,
 2025-08-28T19:43:35Z,One Last Breath,Creed,Weathered,238240,
 2025-08-28T20:33:15Z,ASTROTHUNDER,Travis Scott,ASTROWORLD,70592,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
-2025-08-28T20:34:02Z,YOSEMITE,Travis Scott,ASTROWORLD,34666,
+2025-08-28T20:34:02Z,YOSEMITE,Travis Scott,ASTROWORLD,34666,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2025-08-28T20:34:39Z,Embarrassed (feat. Travis Scott),Don Toliver,Love Sick,36351,
 2025-08-28T20:37:25Z,I KNOW ?,Travis Scott,UTOPIA,37568,
 2025-08-28T20:41:50Z,WHAT TO DO? (feat. Don Toliver),JACKBOYS,JACKBOYS,160362,
@@ -44011,7 +44011,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-10-10T22:04:03Z,Route 66 (feat. EST Gee),Jack Harlow,Thats What They All Say,289645,
 2025-10-10T22:07:42Z,Trap Queen,Fetty Wap,Fetty Wap,222093,
 2025-10-10T22:11:13Z,You Only Live Twice (with Lil Wayne & Rick Ross),Drake,Certified Lover Boy,213104,
-2025-10-10T22:14:20Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,
+2025-10-10T22:14:20Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2025-10-10T22:17:02Z,Bubbly (with Drake & Travis Scott),Young Thug,Punk,165067,
 2025-10-10T22:20:57Z,Just A Lil Bit,50 Cent,The Massacre,237707,
 2025-10-10T22:24:30Z,Violent Crimes,Kanye West,ye,215320,
@@ -46666,7 +46666,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-11-26T05:17:29Z,Tsunami (feat. Future & Travis Scott),DJ Snake,Nomad,199385,
 2025-11-26T05:20:55Z,Everything BoZ (feat. Coi Leray),Trippie Redd,!,205701,
 2025-11-26T05:24:34Z,ICE AGE (FEAT. TRAVIS SCOTT),Don Toliver,HARDSTONE PSYCHO,218200,
-2025-11-26T05:27:45Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,
+2025-11-26T05:27:45Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2025-11-26T05:29:16Z,on one tonight,Gunna,One of Wun,90760,
 2025-11-26T05:32:10Z,NEMZZZ TYPE BEAT,Nemzzz,NEMZZZ TYPE BEAT,173172,
 2025-11-26T05:35:13Z,XO Tour Llif3,Lil Uzi Vert,Luv Is Rage 2,182707,
@@ -46676,7 +46676,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-11-26T05:49:35Z,Hoe Cakes,MF DOOM,MM..FOOD,234147,
 2025-11-26T05:51:51Z,Moonlight,XXXTENTACION,?,135090,
 2025-11-26T05:54:34Z,Dreams,Aaron May,CHASE,162214,
-2025-11-26T05:57:04Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,
+2025-11-26T05:57:04Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2025-11-26T06:00:28Z,Wake Up in the Sky,Gucci Mane,Evil Genius,203161,
 2025-11-26T06:03:41Z,Embarrassed (feat. Travis Scott),Don Toliver,Love Sick,192693,
 2025-11-26T06:06:11Z,Poles 1469,Trippie Redd,A Love Letter To You,149576,
@@ -47071,7 +47071,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-12-13T00:16:07Z,The Hills,The Weeknd,Beauty Behind The Madness,242253,
 2025-12-13T00:20:34Z,Andei Só - Ao Vivo,Natiruts,Natiruts Acústico no Rio de Janeiro (Ao Vivo),263107,
 2025-12-13T00:26:07Z,"Sorri, Sou Rei (feat. Claudia Leitte)",Natiruts,Box Natiruts,332653,
-2025-12-13T00:30:34Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,
+2025-12-13T00:30:34Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2025-12-13T00:32:32Z,No Pole,Don Toliver,Love Sick,93646,
 2025-12-13T00:34:54Z,ASTROTHUNDER,Travis Scott,ASTROWORLD,142969,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2025-12-13T00:37:50Z,Goodbyes (feat. Young Thug),Post Malone,Hollywood's Bleeding,174853,
@@ -47886,7 +47886,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-01-28T23:41:17Z,Mistura Louca - Ao Vivo,Henrique & Juliano,Ao Vivo Em Palmas,185365,
 2026-01-28T23:44:36Z,"Linda, Louca e Mimada - Acústico",Oriente,Oriente,202612,
 2026-01-28T23:47:39Z,Feather,Sabrina Carpenter,emails i can’t send fwd:,185553,
-2026-01-28T23:50:06Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,
+2026-01-28T23:50:06Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-01-28T23:52:56Z,2025,MC Tuto,2025,172821,
 2026-01-28T23:57:12Z,Saudade Bandida - Ao Vivo,Zezé Di Camargo & Luciano,Ao Vivo,258400,
 2026-01-29T00:01:28Z,Hole in the World - 2018 Remaster,Eagles,To the Limit: The Essential Collection,259013,
@@ -48187,8 +48187,8 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-02-13T20:08:14Z,Broke In A Minute,Tory Lanez,The New Toronto 3,132024,
 2026-02-13T20:11:23Z,Bandit (with YoungBoy Never Broke Again),Juice WRLD,Death Race For Love,189323,
 2026-02-13T20:14:58Z,Pray For Me,The Weeknd,The Highlights,211421,
-2026-02-13T23:52:11Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,85062,
-2026-02-13T23:55:23Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,192136,
+2026-02-13T23:52:11Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,85062,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
+2026-02-13T23:55:23Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,192136,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-02-13T23:58:42Z,Looking For You,Lil Peep,HATE ME,198053,
 2026-02-14T00:01:55Z,pop ur shit,21 Savage,american dream,193320,
 2026-02-14T00:02:33Z,CIRCUS MAXIMUS (feat. The Weeknd & Swae Lee),Travis Scott,UTOPIA,31695,
@@ -48218,7 +48218,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-02-14T04:24:33Z,Life Is Good (feat. Drake),Future,High Off Life,237918,
 2026-02-14T04:27:43Z,THE SCOTTS,THE SCOTTS,THE SCOTTS,165978,
 2026-02-14T04:30:57Z,Sky,Playboi Carti,Whole Lotta Red,193234,
-2026-02-14T04:37:53Z,WHO? WHAT!,Travis Scott,ASTROWORLD,156734,
+2026-02-14T04:37:53Z,WHO? WHAT!,Travis Scott,ASTROWORLD,156734,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-02-14T17:30:42Z,Trance (with Travis Scott & Young Thug),Metro Boomin,HEROES & VILLAINS,194787,
 2026-02-14T17:35:04Z,Teenage Fever,Drake,More Life,219692,
 2026-02-14T17:38:40Z,Jackie Chan,Tiësto,Jackie Chan,215760,
@@ -48555,7 +48555,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-03-03T01:07:39Z,Trance (with Travis Scott & Young Thug),Metro Boomin,HEROES & VILLAINS,194787,
 2026-03-03T01:12:31Z,Fair Trade (with Travis Scott),Drake,Certified Lover Boy,291175,
 2026-03-03T01:16:25Z,Unforgettable,French Montana,Jungle Rules,233902,
-2026-03-03T01:19:36Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,
+2026-03-03T01:19:36Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-03-03T01:24:51Z,Low Life (feat. The Weeknd),Future,EVOL,313547,
 2026-03-03T01:27:06Z,Moonlight,XXXTENTACION,?,135090,
 2026-03-03T01:30:27Z,Too Many Nights (feat. Don Toliver & with Future),Metro Boomin,HEROES & VILLAINS,199920,
@@ -48645,7 +48645,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-03-06T00:03:14Z,Have You Ever Seen The Rain,Creedence Clearwater Revival,Pendulum,160133,
 2026-03-06T00:06:52Z,Head Games,Foreigner,Head Games,217707,
 2026-03-06T01:09:52Z,Eye 2 Eye,Huncho Jack,"Huncho Jack, Jack Huncho",39619,
-2026-03-06T01:12:50Z,WHO? WHAT!,Travis Scott,ASTROWORLD,176720,
+2026-03-06T01:12:50Z,WHO? WHAT!,Travis Scott,ASTROWORLD,176720,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-03-06T01:16:00Z,WAIT FOR U (feat. Drake & Tems),Future,I NEVER LIKED YOU,189893,
 2026-03-06T01:20:02Z,Blame On Me,Jack Harlow,Jackman.,241848,
 2026-03-06T01:22:14Z,ca$h $hit,Gunna,a Gift & a Curse,131493,
@@ -49025,7 +49025,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-03-20T21:53:10Z,Life Is Good (feat. Drake),Future,High Off Life,237918,
 2026-03-20T21:56:39Z,Swang,Rae Sremmurd,SremmLife 2,208120,
 2026-03-20T21:59:18Z,Denver,Jack Harlow,Jackman.,158238,
-2026-03-20T22:02:29Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,
+2026-03-20T22:02:29Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-03-20T22:06:07Z,ICE AGE (FEAT. TRAVIS SCOTT),Don Toliver,HARDSTONE PSYCHO,218200,
 2026-03-20T22:07:48Z,keep steady,sosocamo,no service,99701,
 2026-03-20T22:12:14Z,Solo,Future,HNDRXX,265996,
@@ -49035,7 +49035,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-03-20T22:24:29Z,Rosary (feat. Travis Scott),Don Toliver,OCTANE,194595,
 2026-03-20T22:28:04Z,21C/Delta,Jack Harlow,Thats What They All Say,214000,
 2026-03-20T22:31:35Z,Pipe Down (feat. Travis Scott),Young Thug,UY SCUTI,210600,
-2026-03-20T22:34:06Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,
+2026-03-20T22:34:06Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-03-20T22:38:38Z,XO Tour Llif3,Lil Uzi Vert,Luv Is Rage 2,271898,
 2026-03-20T22:42:46Z,Life Goes On,Lil Baby,Harder Than Ever,247055,
 2026-03-20T22:45:36Z,WAKE UP F1LTHY (with Travis Scott),Playboi Carti,MUSIC,169333,
@@ -50802,7 +50802,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-05-25T01:24:32Z,redrum,21 Savage,american dream,270598,
 2026-05-25T01:27:55Z,Wake Up in the Sky,Gucci Mane,Evil Genius,203086,
 2026-05-25T01:31:35Z,Congratulations,Post Malone,Stoney,220208,
-2026-05-25T01:34:46Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190469,
+2026-05-25T01:34:46Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190469,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-05-25T01:38:39Z,Unforgettable,French Montana,Jungle Rules,233330,
 2026-05-25T01:42:38Z,Wet Dreamz,J. Cole,2014 Forest Hills Drive,239248,
 2026-05-25T01:46:16Z,Jimmy Cooks (feat. 21 Savage),Drake,"Honestly, Nevermind",217680,
@@ -51205,7 +51205,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-06-05T01:36:14Z,Too Many Nights (feat. Don Toliver & with Future),Metro Boomin,HEROES & VILLAINS,199920,
 2026-06-05T01:39:28Z,Hot (feat. Gunna),Young Thug,So Much Fun,193027,
 2026-06-05T01:42:18Z,Transportin',Kodak Black,Project Baby 2: All Grown Up,169345,
-2026-06-05T01:45:29Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,
+2026-06-05T01:45:29Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-06-05T01:49:00Z,Heartless,Kanye West,808s & Heartbreak,211000,
 2026-06-05T01:51:51Z,TOP FLOOR (feat. Travis Scott),Gunna,WUNNA,169907,
 2026-06-05T01:54:52Z,Stuff (feat. Travis Scott),Lil Baby,WHAM,180667,
@@ -51216,7 +51216,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-06-05T03:09:32Z,Self Care,Mac Miller,Swimming,345133,
 2026-06-05T03:11:00Z,Me Aceita Como Sou - Ao Vivo,Rainha Musical,Ao Vivo,71960,
 2026-06-05T03:14:27Z,Niagara Falls (Foot or 2) [with Travis Scott & 21 Savage],Metro Boomin,HEROES & VILLAINS,207307,
-2026-06-05T03:16:58Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,
+2026-06-05T03:16:58Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-06-05T03:20:03Z,Parking Lot,Mustard,Faith Of A Mustard Seed,172794,
 2026-06-05T03:23:52Z,ZEZE (feat. Travis Scott & Offset),Kodak Black,Dying to Live,228760,
 2026-06-05T03:27:32Z,Ni**as In Paris,JAŸ-Z,Watch The Throne,219333,
@@ -51225,7 +51225,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-06-05T03:58:29Z,family ties (with Kendrick Lamar),Baby Keem,The Melodic Blue,252262,
 2026-06-05T04:01:23Z,SAY MY GRACE (feat. Travis Scott),Offset,SET IT OFF,173253,
 2026-06-05T04:05:01Z,rockstar (feat. 21 Savage),Post Malone,beerbongs & bentleys,218147,
-2026-06-05T04:08:20Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,
+2026-06-05T04:08:20Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-06-05T04:12:07Z,Know No Better,Major Lazer,Know No Better,225850,
 2026-06-05T04:15:23Z,Falling Down - Bonus Track,Lil Peep,"Come Over When You're Sober, Pt. 2",196400,
 2026-06-05T04:18:27Z,Superhero (Heroes & Villains) [with Future & Chris Brown],Metro Boomin,HEROES & VILLAINS,182667,
@@ -51255,7 +51255,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-06-05T05:48:39Z,White Iverson,Post Malone,Stoney,256533,
 2026-06-05T05:51:02Z,TELESCOPE,TWXN,Project YVL,143047,
 2026-06-05T05:53:52Z,FATHER (feat. Travis Scott),Kanye West,BULLY,169331,
-2026-06-05T05:56:49Z,WHO? WHAT!,Travis Scott,ASTROWORLD,176720,
+2026-06-05T05:56:49Z,WHO? WHAT!,Travis Scott,ASTROWORLD,176720,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-06-05T06:00:06Z,Took Her To The O,King Von,Levon James,196180,
 2026-06-05T06:01:17Z,Like That,Future,WE DON'T TRUST YOU,70001,
 2026-06-05T06:05:08Z,Better Now,Post Malone,beerbongs & bentleys,231267,
@@ -51428,7 +51428,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-06-09T01:25:47Z,Hooked On A Feeling,Blue Swede,Hooked On A Feeling,172867,
 2026-06-09T01:28:52Z,Break My Stride,Matthew Wilder,I Don't Speak The Language,184480,
 2026-06-09T09:47:21Z,Lost in the Fire (feat. The Weeknd),Gesaffelstein,Hyperion,202093,
-2026-06-09T09:49:51Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,
+2026-06-09T09:49:51Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-06-09T09:53:53Z,Pussy & Millions (feat. Travis Scott),Drake,Her Loss,242027,
 2026-06-09T09:57:23Z,Drowning (feat. Kodak Black),A Boogie Wit da Hoodie,The Bigger Artist,209269,
 2026-06-09T10:01:21Z,In Your Eyes,The Weeknd,After Hours,237520,
@@ -51661,7 +51661,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-06-14T03:27:20Z,Heartless,Kanye West,808s & Heartbreak,211000,
 2026-06-14T03:31:04Z,All Falls Down,Kanye West,The College Dropout,223507,
 2026-06-14T03:37:28Z,Touch The Sky,Kanye West,Late Registration,383763,
-2026-06-14T03:41:06Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217828,
+2026-06-14T03:41:06Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217828,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-06-14T03:43:55Z,Don't Come Out The House (with 21 Savage),Metro Boomin,NOT ALL HEROES WEAR CAPES,168347,
 2026-06-14T06:01:31Z,My Choppa Hate Niggas,21 Savage,Without Warning,49035,
 2026-06-14T14:52:34Z,My Choppa Hate Niggas,21 Savage,Without Warning,99605,
@@ -52222,11 +52222,11 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-06-29T00:09:22Z,Fair Trade (with Travis Scott),Drake,Certified Lover Boy,78528,
 2026-06-29T01:21:18Z,Me liga Mais Tarde,DJ XAZAN,Me liga Mais Tarde,35204,
 2026-06-29T09:51:07Z,ASTROTHUNDER,Travis Scott,ASTROWORLD,142969,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
-2026-06-29T09:53:37Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,
-2026-06-29T09:56:56Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,
-2026-06-29T09:59:53Z,WHO? WHAT!,Travis Scott,ASTROWORLD,176720,
-2026-06-29T10:03:03Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,
-2026-06-29T10:06:41Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217828,
+2026-06-29T09:53:37Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
+2026-06-29T09:56:56Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
+2026-06-29T09:59:53Z,WHO? WHAT!,Travis Scott,ASTROWORLD,176720,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
+2026-06-29T10:03:03Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
+2026-06-29T10:06:41Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217828,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-06-29T10:16:11Z,HIGHEST IN THE ROOM,Travis Scott,HIGHEST IN THE ROOM,146629,
 2026-06-29T15:13:55Z,OUT WEST (feat. Young Thug),JACKBOYS,JACKBOYS,157712,
 2026-06-29T15:21:04Z,WHAT TO DO? (feat. Don Toliver),JACKBOYS,JACKBOYS,250142,
@@ -52364,7 +52364,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-07-04T01:27:37Z,Violent Crimes,Kanye West,ye,215320,
 2026-07-04T01:30:52Z,Want Me Dead (feat. 21 Savage),Young Thug,BUSINESS IS BUSINESS,194707,
 2026-07-04T01:34:33Z,High Fashion (feat. Mustard),Roddy Ricch,Please Excuse Me for Being Antisocial,220487,
-2026-07-04T01:38:18Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217828,
+2026-07-04T01:38:18Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217828,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-07-04T01:41:20Z,Look Alive (feat. Drake),BlocBoy JB,Look Alive (feat. Drake),181263,
 2026-07-04T01:45:27Z,Timeless (feat Playboi Carti),The Weeknd,Hurry Up Tomorrow,246498,
 2026-07-04T04:00:32Z,Timeless (feat Playboi Carti),The Weeknd,Hurry Up Tomorrow,255872,
@@ -52464,7 +52464,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-07-06T10:02:50Z,Piss On Your Grave (feat. Kanye West),Travis Scott,Rodeo,55305,
 2026-07-06T10:06:24Z,Drankin N Smokin,Future,Pluto x Baby Pluto,213520,
 2026-07-06T10:10:03Z,ICE AGE (FEAT. TRAVIS SCOTT),Don Toliver,HARDSTONE PSYCHO,218200,
-2026-07-06T10:13:41Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217828,
+2026-07-06T10:13:41Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217828,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-07-06T10:20:42Z,Lucid Dreams,Juice WRLD,Goodbye & Good Riddance,119578,
 2026-07-06T15:37:41Z,BEBIDA DROGA E SEXO,Mc Neguinho do Morro,BEBIDA DROGA E SEXO,94933,
 2026-07-06T15:46:53Z,MEGA SEXY BITCH,DJ Valle,MEGA SEXY BITCH,50987,
@@ -57316,7 +57316,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-10-07T12:42:03Z,Onlyfans,DJ Lg do Sf,G.O.N.D.P,155928,
 2026-10-07T12:44:23Z,VAI NO CHÃO BANDIDA,Dj Guuh,VAI NO CHÃO BANDIDA,140042,
 2026-10-07T12:48:42Z,Dreams - 2004 Remaster,Fleetwood Mac,Rumours,257800,
-2026-10-07T12:51:12Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,
+2026-10-07T12:51:12Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-10-07T12:59:38Z,Money For Nothing - Remastered 1996,Dire Straits,Brothers In Arms,505333,
 2026-10-07T13:04:00Z,Hole in the World - 2018 Remaster,Eagles,To the Limit: The Essential Collection,259013,
 2026-10-07T13:07:12Z,Shot Me Down (feat. Skylar Grey) - Radio Edit,David Guetta,Listen,191412,
@@ -57882,7 +57882,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-10-15T14:33:40Z,O Velho e a Flor,Toquinho,O Poeta e o Violão,261826,
 2026-10-15T14:36:50Z,Maps,Maroon 5,V,189960,
 2026-10-15T14:41:11Z,Se For Amor,Mãeana,mãeana canta JG,260347,
-2026-10-15T14:43:42Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,
+2026-10-15T14:43:42Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-10-15T14:47:50Z,Photograph,Def Leppard,Pyromania,247962,
 2026-10-15T14:49:58Z,Talvez você precise de mim,Veigh,Eu Venci o Mundo,126800,https://i.scdn.co/image/ab67616d00001e0285889b9e026c0c175d73c381
 2026-10-15T14:53:25Z,"Young, Wild & Free (feat. Bruno Mars)",Snoop Dogg,Mac and Devin Go to High School (Music from and Inspired by the Movie),207346,
@@ -60340,34 +60340,34 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-11-24T17:45:07Z,Watch (feat. Lil Uzi Vert & Kanye West),Travis Scott,Watch (feat. Lil Uzi Vert & Kanye West),212423,
 2026-11-24T17:48:08Z,CAROUSEL,Travis Scott,ASTROWORLD,180182,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-11-24T17:50:31Z,ASTROTHUNDER,Travis Scott,ASTROWORLD,142969,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
-2026-11-24T17:53:42Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,
+2026-11-24T17:53:42Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-11-24T17:58:47Z,STARGAZING,Travis Scott,ASTROWORLD,220468,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-11-24T21:17:18Z,STARGAZING,Travis Scott,ASTROWORLD,50501,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-11-24T21:20:30Z,R.I.P. SCREW,Travis Scott,ASTROWORLD,185610,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-11-24T21:23:07Z,NC-17,Travis Scott,ASTROWORLD,156885,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-11-24T21:25:33Z,SKELETONS,Travis Scott,ASTROWORLD,145588,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
-2026-11-24T21:28:31Z,WHO? WHAT!,Travis Scott,ASTROWORLD,176720,
-2026-11-24T21:32:09Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217828,
+2026-11-24T21:28:31Z,WHO? WHAT!,Travis Scott,ASTROWORLD,176720,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
+2026-11-24T21:32:09Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217828,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-11-24T21:37:23Z,SICKO MODE,Travis Scott,ASTROWORLD,312820,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-11-24T21:41:06Z,NO BYSTANDERS,Travis Scott,ASTROWORLD,218283,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-11-24T21:41:54Z,WAKE UP,Travis Scott,ASTROWORLD,47490,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-11-25T10:21:16Z,WAKE UP,Travis Scott,ASTROWORLD,184729,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-11-25T10:24:33Z,5% TINT,Travis Scott,ASTROWORLD,196138,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
-2026-11-25T10:28:02Z,COFFEE BEAN,Travis Scott,ASTROWORLD,209115,
+2026-11-25T10:28:02Z,COFFEE BEAN,Travis Scott,ASTROWORLD,209115,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-11-25T10:33:41Z,STOP TRYING TO BE GOD,Travis Scott,ASTROWORLD,338438,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
-2026-11-25T10:37:00Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,
-2026-11-25T11:13:45Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,
+2026-11-25T10:37:00Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
+2026-11-25T11:13:45Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-11-25T11:17:59Z,CAROUSEL,Travis Scott,ASTROWORLD,180182,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-11-25T11:20:25Z,SKELETONS,Travis Scott,ASTROWORLD,145588,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
-2026-11-25T11:23:22Z,WHO? WHAT!,Travis Scott,ASTROWORLD,176720,
+2026-11-25T11:23:22Z,WHO? WHAT!,Travis Scott,ASTROWORLD,176720,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-11-25T11:30:09Z,STARGAZING,Travis Scott,ASTROWORLD,270714,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-11-25T11:36:15Z,R.I.P. SCREW,Travis Scott,ASTROWORLD,185610,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-11-25T11:38:52Z,NC-17,Travis Scott,ASTROWORLD,156885,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-11-25T11:50:53Z,SICKO MODE,Travis Scott,ASTROWORLD,312820,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-11-25T11:54:32Z,NO BYSTANDERS,Travis Scott,ASTROWORLD,218283,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
-2026-11-25T11:59:02Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217828,
-2026-11-25T12:01:33Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,
-2026-11-25T12:02:14Z,COFFEE BEAN,Travis Scott,ASTROWORLD,41036,
+2026-11-25T11:59:02Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217828,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
+2026-11-25T12:01:33Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
+2026-11-25T12:02:14Z,COFFEE BEAN,Travis Scott,ASTROWORLD,41036,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-11-25T12:05:09Z,Burn This Shit Down (from GTAVI: The Album),Travis Scott,Burn This Shit Down (from GTAVI: The Album),174667,
 2026-11-25T12:15:16Z,"Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",Justice,"Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",456814,https://i.scdn.co/image/ab67616d00001e024c4af9f49f2c276dca687ced
 2026-11-25T12:18:37Z,I Had Some Help (Feat. Morgan Wallen),Post Malone,F-1 Trillion,178205,
@@ -60546,24 +60546,24 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-11-26T17:32:13Z,Superstition,Stevie Wonder,Talking Book,266133,https://i.scdn.co/image/ab67616d00001e02a14b08b9a6616e121df5e8b0
 2026-11-26T17:37:42Z,All That She Wants,Ace of Base,The Sign,141978,
 2026-11-26T17:40:05Z,ASTROTHUNDER,Travis Scott,ASTROWORLD,142969,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
-2026-11-26T17:43:24Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,
+2026-11-26T17:43:24Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-11-26T17:46:41Z,5% TINT,Travis Scott,ASTROWORLD,196138,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-11-26T17:49:41Z,CAROUSEL,Travis Scott,ASTROWORLD,180182,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-11-26T17:56:17Z,STOP TRYING TO BE GOD,Travis Scott,ASTROWORLD,338438,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-11-26T18:00:10Z,WAKE UP,Travis Scott,ASTROWORLD,231963,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-11-26T18:00:49Z,SKELETONS,Travis Scott,ASTROWORLD,38195,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-11-26T23:37:41Z,SKELETONS,Travis Scott,ASTROWORLD,107648,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
-2026-11-26T23:39:16Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,75707,
-2026-11-27T02:45:27Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,115105,
-2026-11-27T02:47:58Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,
+2026-11-26T23:39:16Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,75707,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
+2026-11-27T02:45:27Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,115105,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
+2026-11-27T02:47:58Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-11-27T02:53:23Z,SICKO MODE,Travis Scott,ASTROWORLD,312820,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-11-27T02:56:28Z,R.I.P. SCREW,Travis Scott,ASTROWORLD,185610,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
-2026-11-27T02:57:19Z,COFFEE BEAN,Travis Scott,ASTROWORLD,50661,
-2026-11-27T10:17:46Z,COFFEE BEAN,Travis Scott,ASTROWORLD,158709,
-2026-11-27T10:21:24Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217828,
+2026-11-27T02:57:19Z,COFFEE BEAN,Travis Scott,ASTROWORLD,50661,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
+2026-11-27T10:17:46Z,COFFEE BEAN,Travis Scott,ASTROWORLD,158709,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
+2026-11-27T10:21:24Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217828,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-11-27T10:28:07Z,"Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",Justice,"Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",402186,https://i.scdn.co/image/ab67616d00001e024c4af9f49f2c276dca687ced
 2026-11-27T10:37:39Z,STARGAZING,Travis Scott,ASTROWORLD,270714,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
-2026-11-27T10:43:32Z,WHO? WHAT!,Travis Scott,ASTROWORLD,176720,
+2026-11-27T10:43:32Z,WHO? WHAT!,Travis Scott,ASTROWORLD,176720,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-11-27T10:46:09Z,NC-17,Travis Scott,ASTROWORLD,156885,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-11-27T10:49:48Z,NO BYSTANDERS,Travis Scott,ASTROWORLD,218283,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-11-27T10:52:11Z,ASTROTHUNDER,Travis Scott,ASTROWORLD,142969,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
@@ -61342,3 +61342,14 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-12-07T16:34:21.518Z,5% TINT,Travis Scott,ASTROWORLD,196138,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-12-07T16:36:58.389Z,NC-17,Travis Scott,ASTROWORLD,156885,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-12-07T16:39:21.322Z,ASTROTHUNDER,Travis Scott,ASTROWORLD,142969,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
+2026-12-07T16:41:51.364Z,YOSEMITE,Travis Scott,ASTROWORLD,150043,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
+2026-12-07T16:46:08.047Z,CAN'T SAY,Travis Scott,ASTROWORLD,198408,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
+2026-12-07T16:49:04.710Z,WHO? WHAT!,Travis Scott,ASTROWORLD,176720,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
+2026-12-07T16:55:13.199Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
+2026-12-07T16:58:51.021Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217828,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
+2026-12-07T17:02:20.136Z,COFFEE BEAN,Travis Scott,ASTROWORLD,209115,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
+2026-12-07T17:05:07.153Z,"Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]","Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard","Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",224877,https://i.scdn.co/image/ab67616d00001e024c4af9f49f2c276dca687ced
+2026-12-07T17:08:00.498Z,Suzuki (from GTAVI: The Album),"Fuerza Regida, Grand Theft Auto VI",Suzuki (from GTAVI: The Album),111655,https://i.scdn.co/image/ab67616d00001e0280028ec6e7fb8f21fb3ba153
+2026-12-07T17:13:44.286Z,So Far Away - Remastered 1996,Dire Straits,Brothers In Arms (Remastered 1996),306373,https://i.scdn.co/image/ab67616d00001e027ed2600002d1482f1fa4c1c6
+2026-12-07T17:23:51.299Z,Money For Nothing - Remastered 1996,Dire Straits,Brothers In Arms (Remastered 1996),505333,https://i.scdn.co/image/ab67616d00001e027ed2600002d1482f1fa4c1c6
+2026-12-07T17:32:18.016Z,Money For Nothing - Remastered 1996,Dire Straits,Brothers In Arms (Remastered 1996),505333,https://i.scdn.co/image/ab67616d00001e027ed2600002d1482f1fa4c1c6
