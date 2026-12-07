@@ -1002,7 +1002,10 @@ function extrairArtistas(str) {
           mapa[chave].ms += d.duracao;
         });
 
-        let lista = ordenarItens(Object.values(mapa));
+        let lista = ordenarItens(Object.values(mapa)).map((item, idx) => ({
+  ...item,
+  posicao: idx + 1
+}));
         if (termoBusca) {
           lista = lista.filter(i =>
             i.musica.toLowerCase().includes(termoBusca) ||
@@ -1046,7 +1049,10 @@ function extrairArtistas(str) {
           });
         });
 
-        let lista = ordenarItens(Object.values(mapa));
+        let lista = ordenarItens(Object.values(mapa)).map((item, idx) => ({
+  ...item,
+  posicao: idx + 1
+}));
         if (termoBusca) {
           lista = lista.filter(i => i.artista.toLowerCase().includes(termoBusca));
         }
@@ -1092,7 +1098,10 @@ function extrairArtistas(str) {
           mapa[chave].musicas[d.musica].ms += d.duracao;
         });
 
-        let lista = ordenarItens(Object.values(mapa));
+        let lista = ordenarItens(Object.values(mapa)).map((item, idx) => ({
+  ...item,
+  posicao: idx + 1
+}));
         if (termoBusca) {
           lista = lista.filter(i =>
             i.album.toLowerCase().includes(termoBusca) ||
