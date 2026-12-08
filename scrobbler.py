@@ -104,7 +104,8 @@ ARTISTAS_COM_VIRGULA = [
     "Ryu, The Runner",
     "Tyler, The Creator",
     "Earth, Wind & Fire",
-    "Grover Washington, Jr."
+    "Grover Washington, Jr.",
+    "Hank Williams, Jr."
 ]
 
 RENOMEAR_ARTISTAS = {
