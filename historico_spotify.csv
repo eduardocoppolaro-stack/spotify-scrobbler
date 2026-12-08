@@ -15955,7 +15955,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-02-20T15:57:03Z,Cheri Cheri Lady,Modern Talking,Let's Talk About Love,226333,
 2024-02-20T16:01:21Z,Glory of Love,Peter Cetera,Solitude / Solitaire,258333,
 2024-02-20T16:17:12Z,Drive,The Cars,Heartbeat City,206406,
-2024-02-20T21:41:13Z,Born in the U.S.A.,Bruce Springsteen,Born In The U.S.A.,278680,
+2024-02-20T21:41:13Z,Born in the U.S.A.,Bruce Springsteen,Born In The U.S.A.,278680,https://i.scdn.co/image/ab67616d00001e02a43a6482e327d623bb0c0f77
 2024-02-20T21:45:28Z,Glory Days,Bruce Springsteen,Born In The U.S.A.,254733,
 2024-02-20T21:49:44Z,Back In Black,AC/DC,Back In Black,255493,
 2024-02-20T21:52:35Z,Thriller,Michael Jackson,Thriller,169017,
@@ -18276,7 +18276,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-04-11T22:44:48Z,Somebody's Watching Me - Single Version,Rockwell,Somebody’s Watching Me,238786,
 2024-04-11T22:53:20Z,Master Of Puppets,Metallica,Master Of Puppets,515386,
 2024-04-11T22:58:03Z,West End Girls - 2018 Remaster,Pet Shop Boys,Please: Further Listening 1984 - 1986,285906,
-2024-04-11T23:02:40Z,Born in the U.S.A.,Bruce Springsteen,Born In The U.S.A.,278680,
+2024-04-11T23:02:40Z,Born in the U.S.A.,Bruce Springsteen,Born In The U.S.A.,278680,https://i.scdn.co/image/ab67616d00001e02a43a6482e327d623bb0c0f77
 2024-04-11T23:06:17Z,Rock with You - Single Version,Michael Jackson,Off the Wall,220625,
 2024-04-11T23:09:57Z,Little Lies - 2017 Remaster,Fleetwood Mac,Tango In the Night,221053,
 2024-04-11T23:14:04Z,Livin' On A Prayer,Bon Jovi,Slippery When Wet,249293,
@@ -18874,7 +18874,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-04-20T21:12:57Z,Rock the Casbah - Remastered,The Clash,Combat Rock (Remastered),222426,
 2024-04-20T21:17:51Z,Africa,TOTO,Toto IV,295893,
 2024-04-20T21:21:30Z,Hungry Like the Wolf - 2009 Remaster,Duran Duran,Rio - Collector's Edition,220625,
-2024-04-20T21:26:05Z,Born in the U.S.A.,Bruce Springsteen,Born In The U.S.A.,278680,
+2024-04-20T21:26:05Z,Born in the U.S.A.,Bruce Springsteen,Born In The U.S.A.,278680,https://i.scdn.co/image/ab67616d00001e02a43a6482e327d623bb0c0f77
 2024-04-20T21:30:23Z,Once in a Lifetime - 2005 Remaster,Talking Heads,Remain in Light,259906,
 2024-04-20T21:35:00Z,Sunday Bloody Sunday - Remastered 2008,U2,War,279440,
 2024-04-20T21:39:03Z,Eye of the Tiger,Survivor,Ultimate Survivor,245533,
@@ -22399,7 +22399,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-05-30T19:12:54Z,Beat It,Michael Jackson,Thriller 25 Super Deluxe Edition,257891,
 2024-05-30T19:17:03Z,Livin' On A Prayer,Bon Jovi,Slippery When Wet,249253,
 2024-05-30T19:21:13Z,Islands in the Stream,Dolly Parton,Pure & Simple,250031,
-2024-05-30T19:25:52Z,Born in the U.S.A.,Bruce Springsteen,Born In The U.S.A.,278583,
+2024-05-30T19:25:52Z,Born in the U.S.A.,Bruce Springsteen,Born In The U.S.A.,278583,https://i.scdn.co/image/ab67616d00001e02a43a6482e327d623bb0c0f77
 2024-05-30T19:31:02Z,The Final Countdown,Europe,The Final Countdown (Expanded Edition),310220,
 2024-05-30T19:35:34Z,Push It,Salt-N-Pepa,"Hot, Cool & Vicious",272081,
 2024-05-30T19:39:50Z,The Lady In Red,Chris de Burgh,Into The Light,256135,
@@ -22694,7 +22694,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-06-01T22:22:17Z,Rock the Casbah - Remastered,The Clash,Combat Rock (Remastered),222426,
 2024-06-01T22:26:17Z,Jump - 2015 Remaster,Van Halen,1984,241599,
 2024-06-01T22:29:47Z,Panama - 2015 Remaster,Van Halen,1984,210226,
-2024-06-01T22:34:23Z,Born in the U.S.A.,Bruce Springsteen,Born In The U.S.A.,278680,
+2024-06-01T22:34:23Z,Born in the U.S.A.,Bruce Springsteen,Born In The U.S.A.,278680,https://i.scdn.co/image/ab67616d00001e02a43a6482e327d623bb0c0f77
 2024-06-01T22:38:38Z,Sharp Dressed Man (2008 Remaster),ZZ Top,Eliminator,258026,
 2024-06-01T22:41:17Z,La Isla Bonita,Madonna,True Blue,160108,
 2024-06-01T22:44:01Z,I'm On Fire,Bruce Springsteen,Born In The U.S.A.,155677,
@@ -61372,3 +61372,5 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-12-08T12:03:43.994Z,Dance Of The Clairvoyants,Pearl Jam,Gigaton,265306,https://i.scdn.co/image/ab67616d00001e029be7966e92574b4641a82c17
 2026-12-08T12:07:53.388Z,Walk Of Life - Remastered 1996,Dire Straits,Brothers In Arms (Remastered 1996),248893,https://i.scdn.co/image/ab67616d00001e027ed2600002d1482f1fa4c1c6
 2026-12-08T12:21:01.505Z,Family Tradition,"Hank Williams, Jr.",Family Tradition,242960,https://i.scdn.co/image/ab67616d00001e026f27df1fe7aa9ea757be6a1c
+2026-12-08T12:42:19.483Z,Born in the U.S.A.,Bruce Springsteen,Born In The U.S.A.,279786,https://i.scdn.co/image/ab67616d00001e02a43a6482e327d623bb0c0f77
+2026-12-08T12:45:48.257Z,Cover Me,Bruce Springsteen,Born In The U.S.A.,208800,https://i.scdn.co/image/ab67616d00001e02a43a6482e327d623bb0c0f77
