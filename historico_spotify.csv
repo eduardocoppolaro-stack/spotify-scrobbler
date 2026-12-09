@@ -43783,7 +43783,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-10-06T01:25:52Z,I Love You So,The Walters,I Love You So,159996,
 2025-10-06T01:29:53Z,Here With Me,d4vd,Petals to Thorns,240607,
 2025-10-06T01:33:19Z,Softcore,The Neighbourhood,Hard To Imagine The Neighbourhood Ever Changing,206215,
-2025-10-06T01:36:08Z,From The Start,Laufey,Bewitched,168982,
+2025-10-06T01:36:08Z,From The Start,Laufey,Bewitched,168982,https://i.scdn.co/image/ab67616d00001e0274c732f8aa0e0ccbb3d17d96
 2025-10-06T01:39:47Z,Come As You Are,Nirvana,Nevermind,218908,
 2025-10-06T01:43:50Z,No. 1 Party Anthem,Arctic Monkeys,AM,242534,
 2025-10-06T01:45:17Z,Evergreen,Richy Mitch & The Coal Miners,RMCM,86789,
@@ -44295,7 +44295,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-10-13T22:44:48Z,Why'd You Only Call Me When You're High?,Arctic Monkeys,AM,160997,
 2025-10-13T22:49:07Z,Daddy Issues,The Neighbourhood,Wiped Out!,259008,
 2025-10-13T22:53:01Z,On Melancholy Hill,Gorillaz,Plastic Beach,233699,
-2025-10-13T22:55:50Z,From The Start,Laufey,Bewitched,168982,
+2025-10-13T22:55:50Z,From The Start,Laufey,Bewitched,168982,https://i.scdn.co/image/ab67616d00001e0274c732f8aa0e0ccbb3d17d96
 2025-10-13T23:00:19Z,Can't Stop,Red Hot Chili Peppers,By the Way,268720,
 2025-10-13T23:03:53Z,Lovers Rock,TV Girl,French Exit,213793,
 2025-10-13T23:07:06Z,Snap Out Of It,Arctic Monkeys,AM,193023,https://i.scdn.co/image/ab67616d00001e024ae1c4c5c45aabe565499163
@@ -61476,3 +61476,25 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-12-09T12:56:12.777Z,COQUETA,"Fuerza Regida, Grupo Frontera",MALA MÍA,241648,https://i.scdn.co/image/ab67616d00001e0204874856f3c501181d060128
 2026-12-09T13:02:03.226Z,ME JALO,"Fuerza Regida, Grupo Frontera",MALA MÍA,212002,https://i.scdn.co/image/ab67616d00001e0204874856f3c501181d060128
 2026-12-09T13:04:40.825Z,0 SENTIMIENTOS,"Fuerza Regida, Grupo Frontera",MALA MÍA,157600,https://i.scdn.co/image/ab67616d00001e0204874856f3c501181d060128
+2026-12-09T13:18:35.904Z,SOS,"Fuerza Regida, Grupo Frontera",MALA MÍA,169020,https://i.scdn.co/image/ab67616d00001e0204874856f3c501181d060128
+2026-12-09T13:24:52.255Z,SOS,"Fuerza Regida, Grupo Frontera",MALA MÍA,169020,https://i.scdn.co/image/ab67616d00001e0204874856f3c501181d060128
+2026-12-09T13:47:39.742Z,COQUETA,"Fuerza Regida, Grupo Frontera",MALA MÍA,241648,https://i.scdn.co/image/ab67616d00001e0204874856f3c501181d060128
+2026-12-09T13:56:11.186Z,POWER,Kanye West,My Beautiful Dark Twisted Fantasy,292093,https://i.scdn.co/image/ab67616d00001e02d9194aa18fa4c9362b47464f
+2026-12-09T14:01:03.777Z,POWER,Kanye West,My Beautiful Dark Twisted Fantasy,292093,https://i.scdn.co/image/ab67616d00001e02d9194aa18fa4c9362b47464f
+2026-12-09T14:11:57.287Z,Clockwork,Laufey,A Matter of Time,150866,https://i.scdn.co/image/ab67616d00001e028f68f6e65c1cfd36bb21561c
+2026-12-09T14:14:41.684Z,Lover Girl,Laufey,A Matter of Time,164400,https://i.scdn.co/image/ab67616d00001e028f68f6e65c1cfd36bb21561c
+2026-12-09T14:17:55.180Z,Snow White,Laufey,A Matter of Time,193533,https://i.scdn.co/image/ab67616d00001e028f68f6e65c1cfd36bb21561c
+2026-12-09T14:20:28.876Z,Castle in Hollywood,Laufey,A Matter of Time,153666,https://i.scdn.co/image/ab67616d00001e028f68f6e65c1cfd36bb21561c
+2026-12-09T14:24:08.476Z,Carousel,Laufey,A Matter of Time,199800,https://i.scdn.co/image/ab67616d00001e028f68f6e65c1cfd36bb21561c
+2026-12-09T14:27:25.971Z,Silver Lining,Laufey,A Matter of Time,197533,https://i.scdn.co/image/ab67616d00001e028f68f6e65c1cfd36bb21561c
+2026-12-09T14:31:19.660Z,"Too Little, Too Late",Laufey,A Matter of Time,233600,https://i.scdn.co/image/ab67616d00001e028f68f6e65c1cfd36bb21561c
+2026-12-09T14:34:09.662Z,From The Start,Laufey,Bewitched,169573,https://i.scdn.co/image/ab67616d00001e0274c732f8aa0e0ccbb3d17d96
+2026-12-09T14:37:49.751Z,Cuckoo Ballet - Interlude,Laufey,A Matter of Time,219533,https://i.scdn.co/image/ab67616d00001e028f68f6e65c1cfd36bb21561c
+2026-12-09T14:41:55.658Z,Forget-Me-Not,Laufey,A Matter of Time,246000,https://i.scdn.co/image/ab67616d00001e028f68f6e65c1cfd36bb21561c
+2026-12-09T14:45:08.553Z,Tough Luck,Laufey,A Matter of Time,192866,https://i.scdn.co/image/ab67616d00001e028f68f6e65c1cfd36bb21561c
+2026-12-09T14:49:25.044Z,A Cautionary Tale,Laufey,A Matter of Time,256466,https://i.scdn.co/image/ab67616d00001e028f68f6e65c1cfd36bb21561c
+2026-12-09T14:52:00.047Z,Mr. Eclectic,Laufey,A Matter of Time,155000,https://i.scdn.co/image/ab67616d00001e028f68f6e65c1cfd36bb21561c
+2026-12-09T14:54:35.193Z,Clean Air,Laufey,A Matter of Time,155200,https://i.scdn.co/image/ab67616d00001e028f68f6e65c1cfd36bb21561c
+2026-12-09T14:58:09.735Z,Sabotage,Laufey,A Matter of Time,214600,https://i.scdn.co/image/ab67616d00001e028f68f6e65c1cfd36bb21561c
+2026-12-09T15:00:33.033Z,CENTERSTAGE (feat. Roy Blair),"Don Toliver, Roy Blair",NITROUS,135384,https://i.scdn.co/image/ab67616d00001e02bc103922646a81df582b88a3
+2026-12-09T15:03:40.965Z,VOGUE (feat. Tame Impala & FKA Twigs),"Don Toliver, Tame Impala, FKA twigs",NITROUS,187906,https://i.scdn.co/image/ab67616d00001e02bc103922646a81df582b88a3
