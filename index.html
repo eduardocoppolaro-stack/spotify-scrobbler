@@ -601,9 +601,15 @@ function extrairArtistas(str) {
           const arts = extrairArtistas(d.artista);
           if (arts.includes(item.artista)) { maisAntiga = d.dataObj; break; }
         } else {
-          if (d.album === item.album && d.artista === item.artista) { maisAntiga = d.dataObj; break; }
+          const artPrincipal = (typeof extrairArtistas === 'function'
+            ? extrairArtistas(d.artista)[0]
+            : d.artista.split(',')[0]
+          ).trim().toLowerCase();
+          if (d.album.trim().toLowerCase() === item.album.trim().toLowerCase() && artPrincipal === item.artista.trim().toLowerCase()) {
+            maisAntiga = d.dataObj;
+            break;
+          }
         }
-      }
       if (!maisAntiga) return '-';
       return maisAntiga.toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit', year: 'numeric' });
     }
@@ -1090,8 +1096,12 @@ function extrairArtistas(str) {
       } else if (abaAtual === 'albuns') {
         const mapa = {};
         dados.forEach(d => {
-          const chave = `${d.album}|||${d.artista}`;
-          if (!mapa[chave]) mapa[chave] = { album: d.album, artista: d.artista, capa: d.capa_url, plays: 0, ms: 0, musicas: {} };
+          const artistaPrincipal = (typeof extrairArtistas === 'function'
+            ? extrairArtistas(d.artista)[0]
+            : d.artista.split(',')[0]
+          ).trim();
+          const chave = `${d.album.trim().toLowerCase()}|||${artistaPrincipal.toLowerCase()}`;
+          if (!mapa[chave]) mapa[chave] = { album: d.album.trim(), artista: artistaPrincipal, capa: d.capa_url, plays: 0, ms: 0, musicas: {} };
           if (!mapa[chave].capa && d.capa_url) mapa[chave].capa = d.capa_url;
           mapa[chave].plays++;
           mapa[chave].ms += d.duracao;
