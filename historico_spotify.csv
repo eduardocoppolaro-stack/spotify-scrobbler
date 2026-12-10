@@ -2148,7 +2148,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2021-01-15T02:12:01Z,TKN (feat. Travis Scott),ROSALÍA,TKN (feat. Travis Scott),129371,
 2021-01-15T02:15:01Z,CAROUSEL,Travis Scott,ASTROWORLD,180183,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2021-01-15T02:19:56Z,Pursuit Of Happiness (Nightmare),Kid Cudi,Man On The Moon: The End Of Day,295293,
-2021-01-15T03:05:16Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243837,
+2021-01-15T03:05:16Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243837,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2021-01-15T03:09:37Z,Laugh Now Cry Later (feat. Lil Durk),Drake,Laugh Now Cry Later (feat. Lil Durk),261493,
 2021-01-15T03:13:11Z,beibs in the trap,Travis Scott,Birds In The Trap Sing McKnight,213863,
 2021-01-15T03:15:45Z,No Idea,Don Toliver,Heaven Or Hell,154424,
@@ -3048,7 +3048,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2021-03-31T02:53:55Z,Collections,22Gz,The Blixky Tape 2,123947,
 2021-03-31T02:58:15Z,Sky Walker (feat. Travis Scott),Miguel,War & Leisure,259333,
 2021-03-31T03:01:17Z,Woo Year (feat. Dread Woo),Pop Smoke,Shoot For The Stars Aim For The Moon,181714,
-2021-03-31T03:05:20Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243837,
+2021-03-31T03:05:20Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243837,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2021-03-31T03:07:45Z,Shotta Flow 5,NLE Choppa,Shotta Flow 5,145167,
 2021-03-31T03:10:51Z,Tip Toe (feat. A Boogie Wit da Hoodie),Roddy Ricch,Please Excuse Me for Being Antisocial,185806,
 2021-03-31T03:13:39Z,Bankroll,Rich The Kid,Bankroll,167410,
@@ -3164,14 +3164,14 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2021-04-07T22:24:57Z,Radioactive,Imagine Dragons,Night Visions,186813,
 2021-04-07T22:28:11Z,Vale Vale,Alok,Vale Vale,193433,
 2021-04-07T22:31:08Z,Lean On (feat. MØ & DJ Snake),Major Lazer,Peace Is The Mission : Extended,176561,
-2021-04-07T22:35:11Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243837,
+2021-04-07T22:35:11Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243837,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2021-04-11T01:03:26Z,23,Mike WiLL Made-It,23,225488,
 2021-04-11T01:07:27Z,I'm Not The Only One,Sam Smith,In The Lonely Hour,239317,
 2021-04-11T01:10:48Z,Too Good At Goodbyes,Sam Smith,The Thrill Of It All,201000,
 2021-04-11T01:13:24Z,Pull The Trigger,Russ,Pull The Trigger,156560,
 2021-04-11T01:18:00Z,Walk It Talk It,Migos,Culture II,276147,
 2021-04-11T01:22:36Z,Jackie Chan,Tiësto,Jackie Chan,215760,
-2021-04-11T01:26:51Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243837,
+2021-04-11T01:26:51Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243837,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2021-04-11T01:30:45Z,Sing,Ed Sheeran,x,235382,
 2021-04-11T01:35:48Z,Just Give Me a Reason (feat. Nate Ruess),P!nk,The Truth About Love,242733,
 2021-04-11T01:38:42Z,Ocean,Alok,Ocean,174002,
@@ -3388,7 +3388,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2021-04-18T03:39:35Z,Starboy,The Weeknd,Starboy,230453,https://i.scdn.co/image/ab67616d00001e024718e2b124f79258be7bc452
 2021-04-18T03:42:58Z,Stay With Me,Sam Smith,In The Lonely Hour,172724,
 2021-04-18T03:45:08Z,Go Fuck Yourself,Two Feet,First Steps,129600,
-2021-04-18T03:49:11Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243837,
+2021-04-18T03:49:11Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243837,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2021-04-18T14:24:14Z,Cradles,Sub Urban,Cradles,209816,
 2021-04-19T00:00:07Z,FRIENDS,Marshmello,FRIENDS,191560,
 2021-04-19T00:02:38Z,Panini,Lil Nas X,Panini,114893,
@@ -3874,8 +3874,8 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2021-05-25T23:44:57Z,In My Feelings,Drake,Scorpion,301633,
 2021-05-25T23:44:57Z,In My Feelings,Drake,Scorpion,301633,
 2021-05-25T23:47:53Z,One Dance,Drake,Views,173936,
-2021-05-25T23:51:14Z,God's Plan,Drake,Scorpion,195688,
-2021-05-25T23:51:14Z,God's Plan,Drake,Scorpion,195688,
+2021-05-25T23:51:14Z,God's Plan,Drake,Scorpion,195688,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
+2021-05-25T23:51:14Z,God's Plan,Drake,Scorpion,195688,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
 2021-05-25T23:55:45Z,Passionfruit,Drake,More Life,259153,
 2021-05-25T23:59:43Z,Life Is Good (feat. Drake),Future,Life Is Good (feat. Drake),237694,
 2021-05-26T00:08:29Z,ROCKSTAR (feat. Roddy Ricch),DaBaby,BLAME IT ON BABY,182082,
@@ -3906,7 +3906,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2021-05-28T20:53:35Z,ROCKSTAR (feat. Roddy Ricch),DaBaby,BLAME IT ON BABY,181733,
 2021-05-28T20:57:06Z,Home,Vince Staples,Spider-Man: Into the Spider-Verse,211360,
 2021-05-28T21:00:48Z,What's Up Danger (with Black Caviar),Blackway,Spider-Man: Into the Spider-Verse,222307,
-2021-05-28T23:41:03Z,God's Plan,Drake,Scorpion,232343,
+2021-05-28T23:41:03Z,God's Plan,Drake,Scorpion,232343,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
 2021-05-28T23:43:55Z,In My Feelings,Drake,Scorpion,153327,
 2021-05-28T23:46:57Z,ROCKSTAR (feat. Roddy Ricch),DaBaby,BLAME IT ON BABY,181733,
 2021-05-28T23:50:28Z,Home,Vince Staples,Spider-Man: Into the Spider-Verse,211360,
@@ -3915,7 +3915,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2021-05-29T00:00:27Z,Way Up,Jaden,Spider-Man: Into the Spider-Verse,153773,
 2021-05-29T00:49:20Z,Godzilla (feat. Juice WRLD),Eminem,Music To Be Murdered By,210800,
 2021-05-29T00:52:41Z,Invincible,Aminé,Spider-Man: Into the Spider-Verse,196387,
-2021-05-29T00:57:45Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243837,
+2021-05-29T00:57:45Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243837,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2021-05-29T01:00:36Z,Start a Riot,Duckwrth,Spider-Man: Into the Spider-Verse,171467,
 2021-05-29T01:04:02Z,Hide (feat. Seezyn),Juice WRLD,Spider-Man: Into the Spider-Verse,205800,
 2021-05-29T01:06:46Z,ROXANNE,Arizona Zervas,ROXANNE,163636,
@@ -3932,7 +3932,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2021-05-29T02:17:02Z,Wow.,Post Malone,Hollywood's Bleeding,66953,
 2021-05-29T02:20:41Z,rockstar (feat. 21 Savage),Post Malone,beerbongs & bentleys,217942,
 2021-05-29T02:20:41Z,rockstar (feat. 21 Savage),Post Malone,beerbongs & bentleys,217942,
-2021-05-29T02:28:45Z,God's Plan,Drake,Scorpion,197956,
+2021-05-29T02:28:45Z,God's Plan,Drake,Scorpion,197956,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
 2021-05-29T14:58:08Z,Hard For The Next (with Future),Moneybagg Yo,A Gangsta’s Pain,166326,
 2021-05-29T15:03:04Z,Jackie Tan,Peewee Longway,Mr. Blue Benjamin,295720,
 2021-05-29T15:05:54Z,Take It to Trial (feat. Yak Gotti),Young Stoner Life,Take It To Trial (feat. Yak Gotti),170267,
@@ -3972,15 +3972,15 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2021-05-30T00:11:19Z,Two 10s,Quinn XCII,A Letter To My Younger Self,200268,
 2021-05-30T02:18:18Z,Laugh Now Cry Later (feat. Lil Durk),Drake,Laugh Now Cry Later (feat. Lil Durk),261353,
 2021-05-30T02:18:18Z,Laugh Now Cry Later (feat. Lil Durk),Drake,Laugh Now Cry Later (feat. Lil Durk),261353,
-2021-05-30T02:21:42Z,God's Plan,Drake,Scorpion,198934,
-2021-05-30T02:21:42Z,God's Plan,Drake,Scorpion,198934,
+2021-05-30T02:21:42Z,God's Plan,Drake,Scorpion,198934,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
+2021-05-30T02:21:42Z,God's Plan,Drake,Scorpion,198934,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
 2021-06-02T01:26:43Z,Mask Off,Future,FUTURE,30200,
 2021-06-02T14:48:40Z,XO Tour Llif3,Lil Uzi Vert,Luv Is Rage 2,198412,
 2021-06-02T17:14:04Z,XO Tour Llif3,Lil Uzi Vert,Luv Is Rage 2,176448,
 2021-06-02T17:17:18Z,ROCKSTAR (feat. Roddy Ricch),DaBaby,BLAME IT ON BABY,181693,
 2021-06-02T17:17:18Z,ROCKSTAR (feat. Roddy Ricch),DaBaby,BLAME IT ON BABY,181693,
-2021-06-02T17:21:04Z,God's Plan,Drake,Scorpion,193452,
-2021-06-02T17:21:04Z,God's Plan,Drake,Scorpion,193452,
+2021-06-02T17:21:04Z,God's Plan,Drake,Scorpion,193452,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
+2021-06-02T17:21:04Z,God's Plan,Drake,Scorpion,193452,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
 2021-06-03T18:38:26Z,Sabotage,Beastie Boys,Ill Communication,51660,
 2021-06-03T18:43:34Z,Sun Touch,Herbie Hancock,Man-Child,308000,
 2021-06-03T19:34:29Z,Bittersweet - Radio Edit,Lianne La Havas,Bittersweet,236640,
@@ -4183,18 +4183,18 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2021-06-22T00:42:30Z,Cruel Summer,Bananarama,Bananarama,215326,
 2021-06-22T00:46:13Z,Summer,Calvin Harris,Motion,222533,
 2021-06-24T18:35:55Z,Paris Plage,Barbara Carlotti,Chansons,30073,
-2021-06-24T18:42:21Z,God's Plan,Drake,Scorpion,375045,
-2021-06-24T18:42:21Z,God's Plan,Drake,Scorpion,375045,
-2021-06-25T15:16:58Z,God's Plan,Drake,Scorpion,543842,
-2021-06-25T15:16:58Z,God's Plan,Drake,Scorpion,543842,
+2021-06-24T18:42:21Z,God's Plan,Drake,Scorpion,375045,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
+2021-06-24T18:42:21Z,God's Plan,Drake,Scorpion,375045,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
+2021-06-25T15:16:58Z,God's Plan,Drake,Scorpion,543842,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
+2021-06-25T15:16:58Z,God's Plan,Drake,Scorpion,543842,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
 2021-06-25T15:22:06Z,Fuck Love,XXXTENTACION,17,146308,https://i.scdn.co/image/ab67616d00001e02203c89bd4391468eea4cc3f5
 2021-06-25T15:22:06Z,Fuck Love,XXXTENTACION,17,146308,https://i.scdn.co/image/ab67616d00001e02203c89bd4391468eea4cc3f5
 2021-06-25T15:27:03Z,Fuck Love,XXXTENTACION,17,146324,https://i.scdn.co/image/ab67616d00001e02203c89bd4391468eea4cc3f5
 2021-06-25T15:34:12Z,In My Feelings,Drake,Scorpion,290430,
-2021-06-26T00:11:35Z,God's Plan,Drake,Scorpion,198965,
-2021-06-26T00:11:35Z,God's Plan,Drake,Scorpion,198965,
-2021-06-28T17:12:03Z,God's Plan,Drake,Scorpion,30216,
-2021-07-10T22:27:47Z,God's Plan,Drake,Scorpion,168948,
+2021-06-26T00:11:35Z,God's Plan,Drake,Scorpion,198965,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
+2021-06-26T00:11:35Z,God's Plan,Drake,Scorpion,198965,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
+2021-06-28T17:12:03Z,God's Plan,Drake,Scorpion,30216,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
+2021-07-10T22:27:47Z,God's Plan,Drake,Scorpion,168948,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
 2021-07-10T22:30:14Z,Fuck Love,XXXTENTACION,17,146520,https://i.scdn.co/image/ab67616d00001e02203c89bd4391468eea4cc3f5
 2021-07-10T22:32:50Z,Fuck Love,XXXTENTACION,17,146520,https://i.scdn.co/image/ab67616d00001e02203c89bd4391468eea4cc3f5
 2021-07-10T22:36:35Z,Blinding Lights,The Weeknd,After Hours,200040,https://i.scdn.co/image/ab67616d00001e028863bc11d2aa12b54f5aeb36
@@ -4215,7 +4215,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2021-07-10T23:34:55Z,Summit,Pruno,Kodiak,279881,
 2021-07-10T23:39:15Z,Every Rose Has Its Thorn - 2003 Remaster,Poison,Open Up And Say...Ahh!,260173,
 2021-07-10T23:44:28Z,Dusty Like Loveless,Sideways Paving Co.,Lies at Last,252742,
-2021-07-10T23:47:47Z,God's Plan,Drake,Scorpion,198973,
+2021-07-10T23:47:47Z,God's Plan,Drake,Scorpion,198973,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
 2021-07-15T03:45:21Z,Blinding Lights,The Weeknd,After Hours,200040,https://i.scdn.co/image/ab67616d00001e028863bc11d2aa12b54f5aeb36
 2021-07-15T03:48:57Z,Save Your Tears,The Weeknd,After Hours,215627,
 2021-07-15T03:52:03Z,You Right,Doja Cat,Planet Her,186173,
@@ -4235,13 +4235,13 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2021-07-18T01:22:21Z,Mood (feat. iann dior),24kGoldn,El Dorado,140533,
 2021-07-18T01:26:22Z,Lucid Dreams (feat. Lil Uzi Vert) - Remix,Juice WRLD,Goodbye & Good Riddance - Anniversary Edition,240437,
 2021-07-18T01:29:32Z,ROXANNE,Arizona Zervas,ROXANNE,163636,
-2021-07-18T03:41:34Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,107858,
-2021-07-18T03:41:34Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,107858,
+2021-07-18T03:41:34Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,107858,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
+2021-07-18T03:41:34Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,107858,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2021-07-18T23:07:20Z,Party Girl,StaySolidRocky,Party Girl,147800,
 2021-07-18T23:10:04Z,ROXANNE,Arizona Zervas,ROXANNE,163636,
 2021-07-18T23:13:42Z,rockstar (feat. 21 Savage),Post Malone,beerbongs & bentleys,218147,
 2021-07-18T23:16:45Z,XO Tour Llif3,Lil Uzi Vert,Luv Is Rage 2 - Deluxe,182707,
-2021-07-18T23:20:49Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243837,
+2021-07-18T23:20:49Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243837,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2021-07-18T23:24:32Z,Blueberry Faygo,Lil Mosey,Blueberry Faygo,162547,
 2021-07-18T23:28:12Z,Congratulations,Post Malone,Stoney - Deluxe,220293,
 2021-07-18T23:30:54Z,OUT WEST (feat. Young Thug),JACKBOYS,JACKBOYS,157712,
@@ -4273,7 +4273,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2021-07-19T20:55:02Z,XO Tour Llif3,Lil Uzi Vert,Luv Is Rage 2 - Deluxe,182707,
 2021-07-19T20:59:02Z,Lucid Dreams (feat. Lil Uzi Vert) - Remix,Juice WRLD,Goodbye & Good Riddance - Anniversary Edition,240437,
 2021-07-19T21:01:40Z,OUT WEST (feat. Young Thug),JACKBOYS,JACKBOYS,157712,
-2021-07-19T21:06:50Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243837,
+2021-07-19T21:06:50Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243837,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2021-07-19T21:09:11Z,Mood (feat. iann dior),24kGoldn,El Dorado,140533,
 2021-07-19T21:12:25Z,Wishing Well,Juice WRLD,Legends Never Die,194621,https://i.scdn.co/image/ab67616d00001e023e0698e4ae5ffb82a005aeeb
 2021-07-19T21:16:22Z,Miss The Rage (feat. Playboi Carti),Trippie Redd,Miss The Rage (feat. Playboi Carti),236883,
@@ -4327,7 +4327,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2021-07-31T06:59:11Z,OUT WEST (feat. Young Thug),JACKBOYS,JACKBOYS,157712,
 2021-07-31T07:01:55Z,ROXANNE,Arizona Zervas,ROXANNE,163636,
 2021-07-31T07:04:16Z,Mood (feat. iann dior),24kGoldn,El Dorado,140533,
-2021-07-31T07:08:19Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243837,
+2021-07-31T07:08:19Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243837,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2021-07-31T07:12:02Z,Blueberry Faygo,Lil Mosey,Blueberry Faygo,162547,
 2021-07-31T07:15:42Z,Congratulations,Post Malone,Stoney - Deluxe,220293,
 2021-07-31T07:18:55Z,RISE,League of Legends,RISE,192881,
@@ -4591,11 +4591,11 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2021-10-31T03:03:43Z,Rei Lacoste,MD Chefe,Rei Lacoste,152000,
 2021-10-31T03:07:17Z,Wolves (feat. Post Malone),Big Sean,Detroit 2,199758,
 2021-11-03T22:46:39Z,In Your Eyes,The Weeknd,After Hours,237520,
-2021-11-03T22:49:58Z,God's Plan,Drake,Scorpion,198973,
+2021-11-03T22:49:58Z,God's Plan,Drake,Scorpion,198973,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
 2021-11-03T22:54:01Z,ROCKSTAR (feat. Roddy Ricch),DaBaby,BLAME IT ON BABY,181720,
 2021-11-03T22:58:00Z,Life Is Good (feat. Drake),Future,High Off Life,237913,
 2021-11-03T23:02:21Z,Blinding Lights,The Weeknd,After Hours,200040,https://i.scdn.co/image/ab67616d00001e028863bc11d2aa12b54f5aeb36
-2021-11-03T23:06:26Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243836,
+2021-11-03T23:06:26Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243836,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2021-11-05T20:09:58Z,Wolves (feat. Post Malone),Big Sean,Detroit 2,196270,
 2021-12-11T03:37:31Z,RAPSTAR,Polo G,Hall of Fame,165926,
 2021-12-11T03:40:45Z,One Right Now (with The Weeknd),Post Malone,One Right Now,193507,
@@ -14242,12 +14242,12 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2023-11-16T23:36:01Z,The Hills,The Weeknd,Beauty Behind The Madness,242252,https://i.scdn.co/image/ab67616d00001e027fcead687e99583072cc217b
 2023-11-16T23:39:40Z,Psycho (feat. Ty Dolla $ign),Post Malone,beerbongs & bentleys,221440,
 2023-11-16T23:42:41Z,XO Tour Llif3,Lil Uzi Vert,Luv Is Rage 2,182706,
-2023-11-16T23:46:42Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243836,
+2023-11-16T23:46:42Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243836,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2023-11-16T23:49:26Z,Overdue (with Travis Scott),Metro Boomin,NOT ALL HEROES WEAR CAPES,166093,
 2023-11-16T23:52:10Z,SAD!,XXXTENTACION,?,166605,
 2023-11-16T23:55:55Z,Call Out My Name,The Weeknd,"My Dear Melancholy,",228373,
 2023-11-16T23:58:48Z,Goodbyes (feat. Young Thug),Post Malone,Hollywood's Bleeding,174853,
-2023-11-17T00:02:04Z,God's Plan,Drake,Scorpion,198972,
+2023-11-17T00:02:04Z,God's Plan,Drake,Scorpion,198972,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
 2023-11-17T00:04:27Z,Drip Too Hard (Lil Baby & Gunna),Lil Baby,Drip Harder,145542,
 2023-11-17T00:07:48Z,Space Cadet (feat. Gunna),Metro Boomin,NOT ALL HEROES WEAR CAPES,203266,
 2023-11-17T00:10:57Z,Needed Me,Rihanna,ANTI,191600,
@@ -14368,7 +14368,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2023-11-22T00:12:47Z,Ghost,Justin Bieber,Justice,153190,
 2023-11-22T01:48:21Z,Die For You,The Weeknd,Starboy,260253,
 2023-11-22T01:51:29Z,UnFazed (feat. The Weeknd),Lil Uzi Vert,Luv Is Rage 2,190355,
-2023-11-22T01:54:46Z,God's Plan,Drake,Scorpion,198972,
+2023-11-22T01:54:46Z,God's Plan,Drake,Scorpion,198972,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
 2023-11-22T03:02:37Z,XO Tour Llif3,Lil Uzi Vert,Luv Is Rage 2,182706,
 2023-11-22T03:06:32Z,Life Is Good (feat. Drake),Future,High Off Life,237918,
 2023-11-22T03:08:58Z,Fantasy,Bazzi,COSMIC,148229,
@@ -14442,7 +14442,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2023-11-23T22:27:07Z,Fair Trade (with Travis Scott),Drake,Certified Lover Boy,289551,https://i.scdn.co/image/ab67616d00001e02cd945b4e3de57edd28481a3f
 2023-11-23T22:30:46Z,Reminder,The Weeknd,Starboy,218855,https://i.scdn.co/image/ab67616d00001e024718e2b124f79258be7bc452
 2023-11-23T22:34:18Z,I KNOW ?,Travis Scott,UTOPIA,211532,https://i.scdn.co/image/ab67616d00001e0204481c826dd292e5e4983b3f
-2023-11-23T22:37:36Z,God's Plan,Drake,Scorpion,198741,
+2023-11-23T22:37:36Z,God's Plan,Drake,Scorpion,198741,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
 2023-11-23T22:41:16Z,Congratulations,Post Malone,Stoney - Deluxe,220208,
 2023-11-23T22:44:55Z,m y . l i f e (with 21 Savage & Morray),J. Cole,The Off-Season,218748,
 2023-11-23T22:48:10Z,Trance (with Travis Scott & Young Thug),Metro Boomin,HEROES & VILLAINS,194666,
@@ -14469,7 +14469,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2023-11-23T23:53:24Z,Can’t Take A Joke,Drake,Scorpion,163020,
 2023-11-23T23:57:24Z,Robbery,Juice WRLD,Death Race For Love,239956,
 2023-11-24T00:07:15Z,Niagara Falls (Foot or 2) [with Travis Scott & 21 Savage],Metro Boomin,HEROES & VILLAINS,207225,https://i.scdn.co/image/ab67616d00001e02c4fee55d7b51479627c31f89
-2023-11-24T00:11:19Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243814,
+2023-11-24T00:11:19Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243814,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2023-11-24T00:33:25Z,Just Wanna Rock,Lil Uzi Vert,Pink Tape,123357,
 2023-11-24T00:36:50Z,Mask Off,Future,FUTURE,204447,
 2023-11-24T00:39:48Z,What’s Next,Drake,Scary Hours 2,178067,
@@ -14522,10 +14522,10 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2023-11-25T16:59:10Z,DEITY,Aries,WELCOME HOME,127586,
 2023-11-25T17:07:05Z,Fair Trade (with Travis Scott),Drake,Certified Lover Boy,391628,https://i.scdn.co/image/ab67616d00001e02cd945b4e3de57edd28481a3f
 2023-11-25T17:09:31Z,Fuck Love,XXXTENTACION,17,146395,https://i.scdn.co/image/ab67616d00001e02203c89bd4391468eea4cc3f5
-2023-11-25T17:27:29Z,God's Plan,Drake,Scorpion,193922,
+2023-11-25T17:27:29Z,God's Plan,Drake,Scorpion,193922,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
 2023-11-25T17:32:20Z,Fair Trade (with Travis Scott),Drake,Certified Lover Boy,291170,https://i.scdn.co/image/ab67616d00001e02cd945b4e3de57edd28481a3f
 2023-11-25T17:34:46Z,Fuck Love,XXXTENTACION,17,146395,https://i.scdn.co/image/ab67616d00001e02203c89bd4391468eea4cc3f5
-2023-11-25T17:38:05Z,God's Plan,Drake,Scorpion,198741,
+2023-11-25T17:38:05Z,God's Plan,Drake,Scorpion,198741,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
 2023-11-25T17:41:44Z,Reminder,The Weeknd,Starboy,218855,https://i.scdn.co/image/ab67616d00001e024718e2b124f79258be7bc452
 2023-11-25T17:45:15Z,I KNOW ?,Travis Scott,UTOPIA,211532,https://i.scdn.co/image/ab67616d00001e0204481c826dd292e5e4983b3f
 2023-11-25T17:48:54Z,m y . l i f e (with 21 Savage & Morray),J. Cole,The Off-Season,218748,
@@ -14665,7 +14665,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2023-11-30T18:15:00Z,Chicago Freestyle (feat. Giveon),Drake,Dark Lane Demo Tapes,218397,
 2023-11-30T18:17:26Z,Fuck Love,XXXTENTACION,17,146395,https://i.scdn.co/image/ab67616d00001e02203c89bd4391468eea4cc3f5
 2023-11-30T18:20:02Z,Hollywood's Bleeding,Post Malone,Hollywood's Bleeding,156205,
-2023-11-30T18:23:21Z,God's Plan,Drake,Scorpion,198741,
+2023-11-30T18:23:21Z,God's Plan,Drake,Scorpion,198741,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
 2023-11-30T18:26:07Z,All Girls Are The Same,Juice WRLD,Goodbye & Good Riddance,165818,https://i.scdn.co/image/ab67616d00001e02f7db43292a6a99b21b51d5b4
 2023-11-30T18:27:54Z,Nothing on You,B.o.B,May 25th,107643,
 2023-11-30T18:31:33Z,Reminder,The Weeknd,Starboy,218855,https://i.scdn.co/image/ab67616d00001e024718e2b124f79258be7bc452
@@ -15637,7 +15637,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-02-07T17:48:24Z,SICKO MODE,Travis Scott,ASTROWORLD,136472,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-02-07T17:50:53Z,Shut up My Moms Calling,Hotel Ugly,Shut up My Moms Calling (Sped up),146552,
 2024-02-07T17:54:35Z,Reminder,The Weeknd,Starboy,218880,https://i.scdn.co/image/ab67616d00001e024718e2b124f79258be7bc452
-2024-02-07T17:57:55Z,God's Plan,Drake,Scorpion,198973,
+2024-02-07T17:57:55Z,God's Plan,Drake,Scorpion,198973,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
 2024-02-07T17:59:46Z,Hope,XXXTENTACION,?,110886,
 2024-02-07T18:03:13Z,Praise The Lord (Da Shine) (feat. Skepta),A$AP Rocky,TESTING,205040,
 2024-02-07T18:07:40Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,173453,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
@@ -15837,7 +15837,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-02-14T13:32:49Z,Caçador de Tesouro,Mc Kevin,Caçador de Tesouro,142028,https://i.scdn.co/image/ab67616d00001e021281bfac728057b565d24bb6
 2024-02-14T13:36:34Z,Resumo,Veigh,Resumo,215185,
 2024-02-14T13:45:22Z,Fuck Love,XXXTENTACION,17,146520,https://i.scdn.co/image/ab67616d00001e02203c89bd4391468eea4cc3f5
-2024-02-14T13:48:41Z,God's Plan,Drake,Scorpion,198973,
+2024-02-14T13:48:41Z,God's Plan,Drake,Scorpion,198973,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
 2024-02-14T13:52:33Z,Starboy,The Weeknd,Starboy,230453,https://i.scdn.co/image/ab67616d00001e024718e2b124f79258be7bc452
 2024-02-14T13:57:45Z,SICKO MODE,Travis Scott,ASTROWORLD,312820,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-02-14T14:01:49Z,The Hills,The Weeknd,Beauty Behind The Madness,242253,https://i.scdn.co/image/ab67616d00001e027fcead687e99583072cc217b
@@ -16241,7 +16241,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-03-03T18:48:50Z,SAD!,XXXTENTACION,?,166605,
 2024-03-03T18:52:36Z,Call Out My Name,The Weeknd,"My Dear Melancholy,",228373,
 2024-03-03T18:55:28Z,Goodbyes (feat. Young Thug),Post Malone,Hollywood's Bleeding,174853,
-2024-03-03T18:58:45Z,God's Plan,Drake,Scorpion,198972,
+2024-03-03T18:58:45Z,God's Plan,Drake,Scorpion,198972,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
 2024-03-03T19:01:08Z,Drip Too Hard (Lil Baby & Gunna),Lil Baby,Drip Harder,145542,
 2024-03-03T19:04:29Z,Space Cadet (feat. Gunna),Metro Boomin,NOT ALL HEROES WEAR CAPES,203266,
 2024-03-03T19:08:59Z,I Was Never There,The Weeknd,"My Dear Melancholy,",241066,
@@ -16754,7 +16754,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-03-15T11:02:58Z,Nonstop,Drake,Scorpion,238614,
 2024-03-15T11:06:00Z,GATTI,JACKBOYS,JACKBOYS,181144,
 2024-03-15T11:14:43Z,a lot,21 Savage,i am > i was,288624,
-2024-03-15T11:18:02Z,God's Plan,Drake,Scorpion,198973,
+2024-03-15T11:18:02Z,God's Plan,Drake,Scorpion,198973,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
 2024-03-15T11:21:08Z,Is There Someone Else?,The Weeknd,Dawn FM,183726,
 2024-03-15T11:41:25Z,Starboy,The Weeknd,Starboy,192615,https://i.scdn.co/image/ab67616d00001e024718e2b124f79258be7bc452
 2024-03-15T11:48:57Z,Só Mais Um Copo,Mc IG,Só Mais Um Copo,111956,
@@ -17333,7 +17333,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-03-27T16:14:11Z,Flaws And Sins,Juice WRLD,Death Race For Love,218348,
 2024-03-27T16:16:58Z,SAD!,XXXTENTACION,?,166605,
 2024-03-27T16:21:20Z,On BS,Drake,Her Loss,261543,
-2024-03-27T16:24:54Z,God's Plan,Drake,Scorpion,198973,
+2024-03-27T16:24:54Z,God's Plan,Drake,Scorpion,198973,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
 2024-03-27T16:52:40Z,Fair Trade (with Travis Scott),Drake,Certified Lover Boy,248987,https://i.scdn.co/image/ab67616d00001e02cd945b4e3de57edd28481a3f
 2024-03-27T17:22:52Z,Fair Trade (with Travis Scott),Drake,Certified Lover Boy,296532,https://i.scdn.co/image/ab67616d00001e02cd945b4e3de57edd28481a3f
 2024-03-27T17:26:52Z,Rich Flex,Drake,Her Loss,239359,
@@ -17531,7 +17531,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-04-02T08:36:48Z,Astronauts,Future,Future & Juice WRLD Present... WRLD ON DRUGS,169920,
 2024-04-02T08:39:35Z,Oh,Lil Raven,Fly Away,167157,
 2024-04-02T08:42:50Z,"Never Recover (Lil Baby & Gunna, Drake)",Lil Baby,Drip Harder,194732,
-2024-04-02T11:55:53Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,102090,
+2024-04-02T11:55:53Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,102090,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-04-02T12:00:03Z,I'll Be Fine,Juice WRLD,Goodbye & Good Riddance,244193,https://i.scdn.co/image/ab67616d00001e02f7db43292a6a99b21b51d5b4
 2024-04-02T12:01:56Z,Hide (feat. Seezyn),Juice WRLD,Spider-Man: Into the Spider-Verse,111245,
 2024-04-02T12:04:51Z,Lean Wit Me,Juice WRLD,Goodbye & Good Riddance,175755,https://i.scdn.co/image/ab67616d00001e02f7db43292a6a99b21b51d5b4
@@ -17735,7 +17735,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-04-07T01:43:47Z,Can't Die,Juice WRLD,Legends Never Die,182827,
 2024-04-07T01:44:55Z,all my friends,21 Savage,i am > i was,57191,
 2024-04-07T01:48:33Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,217767,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
-2024-04-07T01:52:37Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243814,
+2024-04-07T01:52:37Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243814,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-04-07T01:56:44Z,Rich MF (feat. Lil Durk),Trippie Redd,Trip At Knight,247651,
 2024-04-07T05:23:16Z,CAN'T SAY,Travis Scott,ASTROWORLD,198306,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-04-07T05:26:24Z,Raindrops (Insane) [with Travis Scott],Metro Boomin,HEROES & VILLAINS,188475,
@@ -17816,7 +17816,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-04-07T11:08:04Z,Already Best Friends (feat. Chris Brown),Jack Harlow,Thats What They All Say,196973,
 2024-04-07T11:11:12Z,Matt Hardy 999,Trippie Redd,Trip At Knight,187897,
 2024-04-07T11:13:39Z,Up Up And Away,Juice WRLD,Legends Never Die,147410,
-2024-04-07T11:17:43Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243814,
+2024-04-07T11:17:43Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243814,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-04-07T11:21:25Z,Claustrophobic,Future,WE DON'T TRUST YOU,221961,
 2024-04-07T11:24:36Z,FE!N (feat. Playboi Carti),Travis Scott,UTOPIA,191627,https://i.scdn.co/image/ab67616d00001e0204481c826dd292e5e4983b3f
 2024-04-07T11:27:11Z,Blood On My Jeans,Juice WRLD,Legends Never Die,154765,
@@ -17981,7 +17981,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-04-09T20:44:02Z,Formula,Labrinth,Euphoria (Original Score from the HBO Series),91869,
 2024-04-09T20:46:23Z,ASTROTHUNDER,Travis Scott,ASTROWORLD,142969,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-04-09T20:49:45Z,Mask Off,Future,FUTURE,204600,
-2024-04-09T20:53:46Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243836,
+2024-04-09T20:53:46Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243836,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-04-09T20:56:09Z,VIBEZ,DaBaby,KIRK,144935,
 2024-04-09T20:59:36Z,Drowning (feat. Kodak Black),A Boogie Wit da Hoodie,The Bigger Artist,209269,
 2024-04-09T21:02:59Z,can't leave without it,21 Savage,i am > i was,205351,
@@ -19284,7 +19284,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-04-22T20:00:27Z,You Give Love A Bad Name,Bon Jovi,Slippery When Wet,202698,
 2024-04-22T20:12:03Z,"Burning Heart - From ""Rocky IV"" Soundtrack",Survivor,Rocky IV,148754,
 2024-04-22T20:27:02Z,Armed And Dangerous,Juice WRLD,Goodbye & Good Riddance,169999,https://i.scdn.co/image/ab67616d00001e02f7db43292a6a99b21b51d5b4
-2024-04-22T20:28:27Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,86200,
+2024-04-22T20:28:27Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,86200,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-04-22T20:31:29Z,Young Folks,Peter Bjorn and John,Writer's Block,181100,
 2024-04-22T20:36:18Z,Pumped Up Kicks,Foster The People,Torches,239600,
 2024-04-22T20:39:48Z,Pump It,Black Eyed Peas,Monkey Business,213066,
@@ -20870,7 +20870,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-05-10T02:08:42Z,HOLIDAY,Lil Nas X,HOLIDAY,154997,
 2024-05-10T02:11:34Z,Stay High,Juice WRLD,Legends Never Die,168684,
 2024-05-10T02:14:24Z,Armed And Dangerous,Juice WRLD,Goodbye & Good Riddance,169999,https://i.scdn.co/image/ab67616d00001e02f7db43292a6a99b21b51d5b4
-2024-05-10T02:24:07Z,God's Plan,Drake,Scorpion,198973,
+2024-05-10T02:24:07Z,God's Plan,Drake,Scorpion,198973,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
 2024-05-10T02:31:23Z,Reminder,The Weeknd,Starboy,107624,https://i.scdn.co/image/ab67616d00001e024718e2b124f79258be7bc452
 2024-05-10T08:39:55Z,Reminder,The Weeknd,Starboy,112316,https://i.scdn.co/image/ab67616d00001e024718e2b124f79258be7bc452
 2024-05-10T08:42:42Z,All Girls Are The Same,Juice WRLD,Goodbye & Good Riddance,165819,https://i.scdn.co/image/ab67616d00001e02f7db43292a6a99b21b51d5b4
@@ -21100,7 +21100,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-05-13T00:31:52Z,Bank Account,21 Savage,Issa Album,220306,
 2024-05-13T00:34:45Z,Lean Wit Me,Juice WRLD,Goodbye & Good Riddance,175755,https://i.scdn.co/image/ab67616d00001e02f7db43292a6a99b21b51d5b4
 2024-05-13T00:38:52Z,Empty,Juice WRLD,Death Race For Love,248431,
-2024-05-13T00:42:08Z,God's Plan,Drake,Scorpion,198972,
+2024-05-13T00:42:08Z,God's Plan,Drake,Scorpion,198972,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
 2024-05-13T00:44:29Z,ASTROTHUNDER,Travis Scott,ASTROWORLD,142969,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-05-13T00:48:18Z,Scared of the Dark (feat. XXXTENTACION),Lil Wayne,Spider-Man: Into the Spider-Verse,233000,
 2024-05-13T00:52:05Z,Call Out My Name,The Weeknd,"My Dear Melancholy,",228373,
@@ -21286,7 +21286,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-05-15T08:44:35Z,I Can't Save You (Interlude) [with Future & feat. Don Toliver],Metro Boomin,HEROES & VILLAINS,90720,
 2024-05-15T08:47:20Z,21,Polo G,THE GOAT,163797,
 2024-05-15T16:52:52Z,GO (feat. Juice WRLD),The Kid LAROI,GO (feat. Juice WRLD),171772,
-2024-05-15T16:56:57Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243836,
+2024-05-15T16:56:57Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243836,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-05-15T17:12:52Z,Ice Attack,Future,WE DON'T TRUST YOU,99675,
 2024-05-15T18:07:46Z,Panini,Lil Nas X,Panini,114893,
 2024-05-15T18:10:21Z,HOLIDAY,Lil Nas X,HOLIDAY,154997,
@@ -21401,7 +21401,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-05-16T20:43:11Z,Heartless,Kanye West,808s & Heartbreak,211000,
 2024-05-16T20:47:24Z,Immortal,21 Savage,Immortal,254723,
 2024-05-16T20:51:09Z,"WHATS POPPIN (feat. DaBaby, Tory Lanez & Lil Wayne) - Remix",Jack Harlow,"WHATS POPPIN (feat. DaBaby, Tory Lanez & Lil Wayne)",227478,
-2024-05-16T20:54:26Z,God's Plan,Drake,Scorpion,198972,
+2024-05-16T20:54:26Z,God's Plan,Drake,Scorpion,198972,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
 2024-05-16T20:58:21Z,In Your Eyes,The Weeknd,After Hours,237520,
 2024-05-16T21:02:08Z,Around Me (feat. Don Toliver),Metro Boomin,HEROES & VILLAINS,229364,https://i.scdn.co/image/ab67616d00001e02c4fee55d7b51479627c31f89
 2024-05-16T21:05:54Z,Rich And Blind,Juice WRLD,Rich And Blind,228720,
@@ -21695,7 +21695,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-05-20T23:13:01Z,"Go Off (with Lil Uzi Vert, Quavo & Travis Scott)",Lil Uzi Vert,Go Off,217560,
 2024-05-20T23:16:38Z,Chicago Freestyle (feat. Giveon),Drake,Dark Lane Demo Tapes,220487,
 2024-05-20T23:20:02Z,Sum 2 Prove,Lil Baby,My Turn,205760,
-2024-05-20T23:24:04Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243836,
+2024-05-20T23:24:04Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243836,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-05-20T23:27:10Z,Raindrops (Insane) [with Travis Scott],Metro Boomin,HEROES & VILLAINS,188586,
 2024-05-20T23:29:30Z,ASTROTHUNDER,Travis Scott,ASTROWORLD,142969,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-05-20T23:32:39Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190557,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
@@ -24877,7 +24877,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-07-13T13:45:19Z,One Dance,Drake,Views,173820,
 2024-07-13T13:48:31Z,Window Shopper,50 Cent,Window Shopper,192103,
 2024-07-13T13:52:56Z,Dream On,Aerosmith,Aerosmith,265159,
-2024-07-13T13:57:23Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243804,
+2024-07-13T13:57:23Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243804,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-07-13T14:01:03Z,All Girls Are The Same,Juice WRLD,Goodbye & Good Riddance,165809,https://i.scdn.co/image/ab67616d00001e02f7db43292a6a99b21b51d5b4
 2024-07-13T14:03:19Z,Shut up My Moms Calling (Sped up),Hotel Ugly,Shut up My Moms Calling (Sped up),135356,
 2024-07-13T14:07:01Z,Feel Good Inc.,Gorillaz,Demon Days,221767,https://i.scdn.co/image/ab67616d00001e02622aefd794f6fe4d8e714358
@@ -24890,7 +24890,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-07-13T14:30:18Z,Baianá,Bakermat,The Ringmaster,180757,
 2024-07-13T14:32:16Z,Hit the Road Jack,Ray Charles,True Genius,118034,
 2024-07-13T14:37:15Z,House of the Rising Sun,The Animals,The Singles Plus,299357,
-2024-07-13T14:40:34Z,God's Plan,Drake,Scorpion,198741,
+2024-07-13T14:40:34Z,God's Plan,Drake,Scorpion,198741,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
 2024-07-13T14:43:32Z,Revenge,XXXTENTACION,17,178182,
 2024-07-13T14:47:32Z,Robbery,Juice WRLD,Death Race For Love,239956,
 2024-07-13T14:51:32Z,Gangsta's Paradise,Coolio,Gangsta's Paradise,240366,
@@ -26203,7 +26203,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-08-10T07:26:16Z,The Hills,The Weeknd,Beauty Behind The Madness,242186,https://i.scdn.co/image/ab67616d00001e027fcead687e99583072cc217b
 2024-08-10T07:29:50Z,Disco Inferno,50 Cent,The Massacre,214200,
 2024-08-10T07:33:15Z,What I've Done,Linkin Park,Minutes to Midnight,205161,https://i.scdn.co/image/ab67616d00001e026e996745f2c7b8036abef213
-2024-08-10T07:37:19Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243814,
+2024-08-10T07:37:19Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243814,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-08-10T07:41:39Z,"Everyday (feat. Rod Stewart, Miguel & Mark Ronson)",A$AP Rocky,AT.LONG.LAST.A$AP,259650,
 2024-08-10T07:45:03Z,Mask Off,Future,FUTURE,204447,
 2024-08-10T14:44:37Z,Caçador de Tesouro,Mc Kevin,Caçador de Tesouro,100644,https://i.scdn.co/image/ab67616d00001e021281bfac728057b565d24bb6
@@ -26216,7 +26216,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-08-10T15:09:00Z,Baby,Quality Control,Baby,142417,
 2024-08-10T15:12:12Z,In My Head,Juice WRLD,In My Head,192000,
 2024-08-10T15:17:06Z,No Role Modelz,J. Cole,2014 Forest Hills Drive,292799,
-2024-08-10T15:21:10Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243836,
+2024-08-10T15:21:10Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243836,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-08-10T15:24:59Z,ZEZE (feat. Travis Scott & Offset),Kodak Black,Dying to Live,228759,
 2024-08-10T15:47:57Z,Stay High,Juice WRLD,Legends Never Die,142361,
 2024-08-10T17:41:48Z,Back To Back,Drake,Back To Back,170637,
@@ -26293,7 +26293,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-08-12T03:09:19Z,No Heart,21 Savage,Savage Mode,234491,
 2024-08-12T03:13:44Z,Minute,NAV,Perfect Timing,265313,
 2024-08-12T03:18:03Z,Die For You,The Weeknd,Starboy,258910,
-2024-08-12T03:21:21Z,God's Plan,Drake,Scorpion,198741,
+2024-08-12T03:21:21Z,God's Plan,Drake,Scorpion,198741,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
 2024-08-12T03:25:05Z,I Fall Apart,Post Malone,Stoney,223279,
 2024-08-12T03:25:39Z,What They Want,Russ,There's Really A Wolf,34319,
 2024-08-12T16:07:31Z,Runnin,21 Savage,SAVAGE MODE II,279729,
@@ -26346,7 +26346,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-08-12T22:22:08Z,Fine China,Future,Future & Juice WRLD Present... WRLD ON DRUGS,141562,
 2024-08-12T22:26:05Z,Miss The Rage,Trippie Redd,Trip At Knight,236796,
 2024-08-12T22:28:29Z,Headshot (feat. Polo G & Fivio Foreign),Lil Tjay,Destined 2 Win,144244,
-2024-08-12T22:32:33Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243814,
+2024-08-12T22:32:33Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243814,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-08-12T22:38:15Z,Falling Down - Bonus Track,Lil Peep,"Come Over When You're Sober, Pt. 2",203852,
 2024-08-12T22:41:07Z,Ric Flair Drip (with Metro Boomin),Offset,Without Warning,172743,https://i.scdn.co/image/ab67616d00001e020db43130a9aaa7bae56967ed
 2024-08-12T22:44:18Z,BUTTERFLY EFFECT,Travis Scott,ASTROWORLD,190539,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
@@ -26371,7 +26371,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-08-12T23:48:28Z,I Can't Save You (Interlude) [with Future & feat. Don Toliver],Metro Boomin,HEROES & VILLAINS,90670,
 2024-08-12T23:49:59Z,Formula,Labrinth,Euphoria (Original Score from the HBO Series),90658,
 2024-08-12T23:52:21Z,Make Believe,Juice WRLD,Death Race For Love,141986,
-2024-08-12T23:55:39Z,God's Plan,Drake,Scorpion,198741,
+2024-08-12T23:55:39Z,God's Plan,Drake,Scorpion,198741,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
 2024-08-12T23:59:19Z,The Way Life Goes (feat. Oh Wonder),Lil Uzi Vert,Luv Is Rage 2,219848,
 2024-08-13T00:02:58Z,Flaws And Sins,Juice WRLD,Death Race For Love,218301,
 2024-08-13T00:06:21Z,Close Friends (Lil Baby & Gunna),Lil Baby,Drip Harder,203852,
@@ -26572,7 +26572,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-08-16T22:23:07Z,Upper Echelon (feat. T.I. & 2 Chainz),Travis Scott,Upper Echelon (feat. T.I. & 2 Chainz),83977,
 2024-08-16T22:23:47Z,MAFIA,Travis Scott,ESCAPE PLAN / MAFIA,41323,
 2024-08-16T22:25:30Z,Lágrimas de Crocodilo,Mc Kevin,MIXTAPE FUTURO PROMETIDO,104419,
-2024-08-16T22:29:31Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243836,
+2024-08-16T22:29:31Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243836,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-08-16T22:32:24Z,HIGHEST IN THE ROOM,Travis Scott,HIGHEST IN THE ROOM,175720,https://i.scdn.co/image/ab67616d00001e02cc7bfe087a97a09f54c92b28
 2024-08-16T22:37:07Z,Don't Play (feat. The 1975 & Big Sean),Travis Scott,Don't Play (feat. The 1975 & Big Sean),285954,
 2024-08-16T22:38:44Z,Praise God,Kanye West,Donda,98510,
@@ -26640,7 +26640,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-08-17T22:01:09Z,Goodbyes (feat. Young Thug),Post Malone,Hollywood's Bleeding,174853,
 2024-08-17T22:05:34Z,"No More (feat. Travis Scott, Kodak Black & 21 Savage)",Metro Boomin,NOT ALL HEROES WEAR CAPES,265120,
 2024-08-17T22:09:53Z,X (feat. Future),21 Savage,Savage Mode,258880,
-2024-08-17T22:13:58Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243836,
+2024-08-17T22:13:58Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243836,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-08-17T22:48:40Z,What They Want,Russ,There's Really A Wolf,63910,
 2024-08-18T01:56:56Z,Ni**As In Paris,6SIXSIX,Ni**As In Paris,48254,
 2024-08-18T01:58:59Z,Alone And Forsaken,Hank Williams,Moanin' The Blues,121733,
@@ -26848,7 +26848,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-08-20T02:34:03Z,Hollywood's Bleeding,Post Malone,Hollywood's Bleeding,156266,
 2024-08-20T02:37:41Z,Chicago Freestyle (feat. Giveon),Drake,Dark Lane Demo Tapes,220487,
 2024-08-20T02:41:02Z,SIRENS,Travis Scott,UTOPIA,204447,https://i.scdn.co/image/ab67616d00001e0204481c826dd292e5e4983b3f
-2024-08-20T02:44:19Z,God's Plan,Drake,Scorpion,198973,
+2024-08-20T02:44:19Z,God's Plan,Drake,Scorpion,198973,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
 2024-08-20T02:48:01Z,How I Move (feat. Lil Baby),Flipp Dinero,LOVE FOR GUALA,224915,
 2024-08-20T02:51:32Z,I'm Upset,Drake,Scorpion,214466,
 2024-08-20T02:54:55Z,Calling My Phone,Lil Tjay,Destined 2 Win,205458,
@@ -26987,7 +26987,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-08-23T21:44:59Z,Ric Flair Drip (with Metro Boomin),Offset,Without Warning,130599,https://i.scdn.co/image/ab67616d00001e020db43130a9aaa7bae56967ed
 2024-08-23T23:07:31Z,Ric Flair Drip (with Metro Boomin),Offset,Without Warning,42203,https://i.scdn.co/image/ab67616d00001e020db43130a9aaa7bae56967ed
 2024-08-23T23:10:49Z,Casper,Takeoff,The Last Rocket,197079,
-2024-08-23T23:14:08Z,God's Plan,Drake,Scorpion,198973,
+2024-08-23T23:14:08Z,God's Plan,Drake,Scorpion,198973,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
 2024-08-23T23:17:04Z,Blastoff (feat. Juice WRLD),Internet Money,B4 The Storm,174729,
 2024-08-23T23:20:19Z,Wishing Well,Juice WRLD,Legends Never Die,194621,https://i.scdn.co/image/ab67616d00001e023e0698e4ae5ffb82a005aeeb
 2024-08-23T23:25:02Z,X (feat. Future),21 Savage,Savage Mode,258880,
@@ -27364,7 +27364,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-08-29T01:36:59Z,Hollywood's Bleeding,Post Malone,Hollywood's Bleeding,156266,
 2024-08-29T01:42:47Z,Oh My Dis Side (feat. Quavo),Travis Scott,Rodeo,351253,
 2024-08-29T01:45:52Z,Matt Hardy 999,Trippie Redd,Trip At Knight,188025,
-2024-08-29T01:49:53Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243836,
+2024-08-29T01:49:53Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243836,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-08-29T01:53:17Z,Sauce It Up,Lil Uzi Vert,Luv Is Rage 2,207038,
 2024-08-29T01:56:34Z,Too Many Nights (feat. Don Toliver & with Future),Metro Boomin,HEROES & VILLAINS,199920,
 2024-08-29T02:00:29Z,In Your Eyes,The Weeknd,After Hours,237520,
@@ -27730,7 +27730,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-08-31T18:31:15Z,Laugh Now Cry Later (feat. Lil Durk),Drake,Laugh Now Cry Later (feat. Lil Durk),261423,
 2024-08-31T18:34:27Z,Legends,Juice WRLD,Legends,191784,
 2024-08-31T18:38:03Z,Save Your Tears,The Weeknd,After Hours,215587,
-2024-08-31T18:41:22Z,God's Plan,Drake,Scorpion,198741,
+2024-08-31T18:41:22Z,God's Plan,Drake,Scorpion,198741,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
 2024-08-31T18:44:55Z,beibs in the trap,Travis Scott,Birds In The Trap Sing McKnight,213811,
 2024-08-31T18:49:04Z,Skandalouz (ft. Nate Dogg),2Pac,All Eyez On Me,248644,
 2024-08-31T18:51:51Z,All The Money (with Gunna) [Bonus],Metro Boomin,HEROES & VILLAINS,166837,
@@ -28186,7 +28186,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-09-03T22:20:14Z,"No More (feat. Travis Scott, Kodak Black & 21 Savage)",Metro Boomin,NOT ALL HEROES WEAR CAPES,265120,
 2024-09-03T22:24:29Z,Neon Guts (feat. Pharrell Williams),Lil Uzi Vert,Luv Is Rage 2,258789,
 2024-09-03T22:28:05Z,Reminder,The Weeknd,Starboy,218880,https://i.scdn.co/image/ab67616d00001e024718e2b124f79258be7bc452
-2024-09-03T22:32:06Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243836,
+2024-09-03T22:32:06Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243836,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-09-03T22:36:36Z,Search & Rescue,Drake,Search & Rescue,272112,
 2024-09-03T22:38:57Z,Headshot (feat. Polo G & Fivio Foreign),Lil Tjay,Destined 2 Win,144349,
 2024-09-03T22:41:49Z,Somebody,Internet Money,B4 The Storm,174333,
@@ -28384,7 +28384,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-09-06T01:59:15Z,Upper Echelon (feat. T.I. & 2 Chainz),Travis Scott,Upper Echelon (feat. T.I. & 2 Chainz),243800,
 2024-09-06T02:02:22Z,Quintana Pt. 2,Travis Scott,DAYS BEFORE RODEO,186206,
 2024-09-06T02:06:23Z,MAFIA,Travis Scott,ESCAPE PLAN / MAFIA,240000,
-2024-09-06T02:10:27Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243836,
+2024-09-06T02:10:27Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243836,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-09-06T02:14:28Z,Bank Account,21 Savage,Issa Album,240393,
 2024-09-06T02:18:10Z,Creepin' (with The Weeknd & 21 Savage),Metro Boomin,HEROES & VILLAINS,221520,
 2024-09-06T02:23:01Z,Fair Trade (with Travis Scott),Drake,Certified Lover Boy,291175,https://i.scdn.co/image/ab67616d00001e02cd945b4e3de57edd28481a3f
@@ -28481,7 +28481,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-09-06T23:27:23Z,MY EYES,Travis Scott,UTOPIA,251249,https://i.scdn.co/image/ab67616d00001e0204481c826dd292e5e4983b3f
 2024-09-06T23:36:31Z,MAFIA,Travis Scott,ESCAPE PLAN / MAFIA,240000,
 2024-09-06T23:40:48Z,CIRCUS MAXIMUS (feat. The Weeknd & Swae Lee),Travis Scott,UTOPIA,258842,https://i.scdn.co/image/ab67616d00001e0204481c826dd292e5e4983b3f
-2024-09-06T23:44:48Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243836,
+2024-09-06T23:44:48Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243836,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-09-06T23:47:52Z,Quintana Pt. 2,Travis Scott,DAYS BEFORE RODEO,186206,
 2024-09-06T23:51:53Z,Upper Echelon (feat. T.I. & 2 Chainz),Travis Scott,Upper Echelon (feat. T.I. & 2 Chainz),243800,
 2024-09-06T23:54:19Z,Drip Too Hard (Lil Baby & Gunna),Lil Baby,Drip Harder,145542,
@@ -28539,7 +28539,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-09-07T02:58:28Z,After Party,Don Toliver,Heaven Or Hell,106334,
 2024-09-07T02:59:30Z,After Party,Don Toliver,Heaven Or Hell,63495,
 2024-09-07T03:05:40Z,Who You Foolin,Gunna,Drip or Drown 2,153378,
-2024-09-07T03:08:59Z,God's Plan,Drake,Scorpion,198741,
+2024-09-07T03:08:59Z,God's Plan,Drake,Scorpion,198741,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
 2024-09-07T03:12:20Z,sneaky,21 Savage,american dream,201632,
 2024-09-07T03:15:17Z,WHO? WHAT!,Travis Scott,ASTROWORLD,176668,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-07T03:18:42Z,Mask Off,Future,FUTURE,204447,
@@ -28569,7 +28569,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-09-07T04:43:21Z,SICKO MODE,Travis Scott,ASTROWORLD,312754,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-09-07T04:46:27Z,Quintana Pt. 2,Travis Scott,DAYS BEFORE RODEO,186167,
 2024-09-07T04:51:48Z,TELEKINESIS (feat. SZA & Future),Travis Scott,UTOPIA,321571,https://i.scdn.co/image/ab67616d00001e0204481c826dd292e5e4983b3f
-2024-09-07T04:55:52Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243814,
+2024-09-07T04:55:52Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243814,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-09-07T04:59:52Z,MAFIA,Travis Scott,ESCAPE PLAN / MAFIA,239904,
 2024-09-07T05:04:03Z,MY EYES,Travis Scott,UTOPIA,251250,https://i.scdn.co/image/ab67616d00001e0204481c826dd292e5e4983b3f
 2024-09-07T05:06:11Z,GOD'S COUNTRY,Travis Scott,UTOPIA,127952,https://i.scdn.co/image/ab67616d00001e0204481c826dd292e5e4983b3f
@@ -28770,7 +28770,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-09-08T01:53:42Z,Like That,Future,WE DON'T TRUST YOU,267594,
 2024-09-08T01:57:20Z,Chicago Freestyle (feat. Giveon),Drake,Dark Lane Demo Tapes,218397,
 2024-09-08T02:00:32Z,7 Am Freestyle,Future,Future & Juice WRLD Present... WRLD ON DRUGS,191798,
-2024-09-08T02:04:36Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243814,
+2024-09-08T02:04:36Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243814,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-09-08T02:07:44Z,Matt Hardy 999,Trippie Redd,Trip At Knight,187897,
 2024-09-08T02:10:59Z,Leave Me Alone,Flipp Dinero,LOVE FOR GUALA,195589,
 2024-09-08T02:14:09Z,UnFazed (feat. The Weeknd),Lil Uzi Vert,Luv Is Rage 2,189186,
@@ -29510,7 +29510,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-09-16T23:49:55Z,I'll Never Smile Again,Sarah Vaughan,In The Land Of Hi-Fi,153706,
 2024-09-17T11:41:02Z,Django - Rudy Van Gelder Edition / Remastered 1999,Grant Green,Idle Moments,389969,
 2024-09-17T11:47:26Z,Beautiful Girls,Sean Kingston,Beautiful Girls,225373,
-2024-09-17T11:50:45Z,God's Plan,Drake,Scorpion,198973,
+2024-09-17T11:50:45Z,God's Plan,Drake,Scorpion,198973,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
 2024-09-17T11:54:18Z,Circles,Post Malone,Hollywood's Bleeding,215280,
 2024-09-17T12:01:43Z,Starboy,The Weeknd,Starboy,230453,https://i.scdn.co/image/ab67616d00001e024718e2b124f79258be7bc452
 2024-09-17T12:05:08Z,Aye (feat. Travis Scott),Lil Uzi Vert,Pink Tape,207835,
@@ -29561,7 +29561,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-09-17T22:25:19Z,vice city,XXXTENTACION,LOOK AT ME: THE ALBUM,220773,
 2024-09-17T22:27:06Z,NEVER,XXXTENTACION,LOOK AT ME: THE ALBUM,106073,
 2024-09-17T22:28:57Z,Hope,XXXTENTACION,?,110886,
-2024-09-17T22:33:12Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243836,
+2024-09-17T22:33:12Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243836,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-09-17T22:36:32Z,Space Cadet (feat. Gunna),Metro Boomin,NOT ALL HEROES WEAR CAPES,203266,
 2024-09-17T22:38:32Z,south to west,Gunna,DS4EVER,122693,
 2024-09-17T22:41:13Z,Red Opps,21 Savage,Red Opps,163340,
@@ -31241,7 +31241,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-10-12T03:13:42Z,Smile (with The Weeknd),Juice WRLD,Legends Never Die,196180,
 2024-10-12T03:16:55Z,Runnin,21 Savage,SAVAGE MODE II,195906,
 2024-10-12T03:19:22Z,I CAN’T LET GO,Lil Tecca,PLAN A,150204,
-2024-10-12T03:23:23Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243836,
+2024-10-12T03:23:23Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243836,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-10-12T03:26:41Z,Erase Your Social,Lil Uzi Vert,The Perfect LUV Tape,199993,
 2024-10-12T03:28:12Z,BAD!,XXXTENTACION,SKINS,94245,
 2024-10-12T03:31:24Z,Trance (with Travis Scott & Young Thug),Metro Boomin,HEROES & VILLAINS,194786,
@@ -31299,7 +31299,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-10-12T20:49:35Z,Terapia,Mc Kevin,Terapia,212166,https://i.scdn.co/image/ab67616d00001e0230221d7fa0f07da1198dad93
 2024-10-12T20:53:17Z,Conexões de Máfia (feat. Rich The Kid),Matuê,Conexões de Máfia (feat. Rich The Kid),221538,
 2024-10-12T20:57:58Z,Hot (Remix) [feat. Gunna and Travis Scott],Young Thug,Hot (Remix) [feat. Gunna and Travis Scott],279906,https://i.scdn.co/image/ab67616d00001e02ca6f324c3d115c09ef657687
-2024-10-12T21:01:17Z,God's Plan,Drake,Scorpion,198973,
+2024-10-12T21:01:17Z,God's Plan,Drake,Scorpion,198973,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
 2024-10-12T21:05:40Z,Ring Ring (with Rvssian feat. Clever),Juice WRLD,Death Race For Love,74947,
 2024-10-12T21:10:11Z,Search & Rescue,Drake,Search & Rescue,272112,
 2024-10-12T21:13:04Z,The Light,Juice WRLD,The Light,172218,
@@ -34905,7 +34905,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-12-30T19:51:49Z,No Heart,21 Savage,Savage Mode,235040,
 2024-12-30T19:55:30Z,20 Min,Lil Uzi Vert,Luv Is Rage 2,220586,
 2024-12-30T19:57:33Z,south to west,Gunna,DS4EVER,122693,
-2024-12-30T20:01:38Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243836,
+2024-12-30T20:01:38Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243836,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-12-30T20:05:32Z,Moth To A Flame (with The Weeknd),Swedish House Mafia,Moth To A Flame,234000,
 2024-12-30T20:07:38Z,fukumean,Gunna,a Gift & a Curse,125040,
 2024-12-30T20:10:27Z,Don't Come Out The House (with 21 Savage),Metro Boomin,NOT ALL HEROES WEAR CAPES,168346,
@@ -35074,7 +35074,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-01-03T03:54:22Z,Don't Play (feat. The 1975 & Big Sean),Travis Scott,Don't Play (feat. The 1975 & Big Sean),285656,
 2025-01-03T03:57:45Z,FRANCHISE (feat. Young Thug & M.I.A.),Travis Scott,FRANCHISE (feat. Young Thug & M.I.A.),202726,
 2025-01-03T03:59:55Z,Ransom,Lil Tecca,We Love You Tecca,130538,
-2025-01-03T04:03:59Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243814,
+2025-01-03T04:03:59Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243814,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2025-01-03T04:07:37Z,rockstar (feat. 21 Savage),Post Malone,beerbongs & bentleys,218063,
 2025-01-03T04:11:39Z,Righteous,Juice WRLD,Legends Never Die,242035,
 2025-01-03T04:14:56Z,Casper,Takeoff,The Last Rocket,196950,
@@ -35726,7 +35726,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-01-24T20:49:05Z,Overdue (with Travis Scott),Metro Boomin,NOT ALL HEROES WEAR CAPES,166092,
 2025-01-24T20:52:24Z,The London (feat. J. Cole & Travis Scott),Young Thug,So Much Fun,199185,
 2025-01-24T20:56:34Z,WHAT TO DO? (feat. Don Toliver),JACKBOYS,JACKBOYS,250106,https://i.scdn.co/image/ab67616d00001e02b920fc01c37be38130418a34
-2025-01-24T21:00:38Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243814,
+2025-01-24T21:00:38Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243814,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2025-01-24T21:05:29Z,Fair Trade (with Travis Scott),Drake,Certified Lover Boy,291172,https://i.scdn.co/image/ab67616d00001e02cd945b4e3de57edd28481a3f
 2025-01-24T21:09:29Z,Robbery,Juice WRLD,Death Race For Love,239956,
 2025-01-24T21:13:01Z,Dreamcatcher (feat. Swae Lee & Travis Scott),Metro Boomin,NOT ALL HEROES WEAR CAPES,211860,
@@ -38147,7 +38147,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-04-13T21:21:50Z,Life Goes On,Lil Baby,Harder Than Ever,247054,
 2025-04-13T21:25:29Z,The Way Life Goes (feat. Oh Wonder),Lil Uzi Vert,Luv Is Rage 2,221746,
 2025-04-13T21:28:35Z,Yikes,Kanye West,ye,188773,
-2025-04-13T21:31:51Z,God's Plan,Drake,Scorpion,198973,
+2025-04-13T21:31:51Z,God's Plan,Drake,Scorpion,198973,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
 2025-04-13T21:34:32Z,End Of The Road,Juice WRLD,Goodbye & Good Riddance,162981,https://i.scdn.co/image/ab67616d00001e02f7db43292a6a99b21b51d5b4
 2025-04-13T21:38:36Z,Toosie Slide,Drake,Dark Lane Demo Tapes,247058,
 2025-04-13T21:41:23Z,33,Polo G,THE GOAT,170057,
@@ -38168,7 +38168,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-04-13T23:26:56Z,Ela Voltou de Perna Bamba,MC Guh SR,Ela Voltou de Perna Bamba,115004,
 2025-04-13T23:30:34Z,NO BYSTANDERS,Travis Scott,ASTROWORLD,218205,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2025-04-13T23:33:51Z,Casper,Takeoff,The Last Rocket,196973,
-2025-04-13T23:37:55Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243814,
+2025-04-13T23:37:55Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243814,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2025-04-13T23:40:35Z,Freestyle,Lil Baby,Too Hard,160136,
 2025-04-13T23:44:15Z,Apple Pie,Travis Scott,Rodeo,219238,
 2025-04-13T23:56:50Z,Every Season,Roddy Ricch,Feed Tha Streets II,214354,
@@ -38434,7 +38434,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-04-22T01:25:04Z,Auto-reverse,O Rappa,Nunca Tem Fim,284994,
 2025-04-22T01:28:13Z,Pisando Descalço,Maneva,Pisando Descalço,189250,
 2025-04-22T01:31:02Z,Várias Queixas,Gilsons,Várias Queixas,169435,
-2025-04-22T01:35:07Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],244506,
+2025-04-22T01:35:07Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],244506,https://i.scdn.co/image/ab67616d00001e020daf301e61d59772c40e7ee8
 2025-04-22T01:39:24Z,Aonde Quer Que Eu Vá,Os Paralamas Do Sucesso,Arquivo II 1991 - 2000,256962,
 2025-04-22T01:42:47Z,Não Sei Viver Sem Ter Você,CPM 22,Chegou A Hora De Recomeçar,94788,
 2025-04-22T01:47:17Z,Andei Só - Ao Vivo,Natiruts,Natiruts Acústico no Rio de Janeiro (Ao Vivo),263097,https://i.scdn.co/image/ab67616d00001e02f0b26efb4f60c433c7915d07
@@ -38573,7 +38573,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-04-25T21:54:55Z,Arrasta Pra Cima,DDP Diretoria,Arrasta Pra Cima,159401,
 2025-04-25T21:59:17Z,Meu Pai É Rastafari,Maneva,Maneva,262164,
 2025-04-25T22:01:53Z,Vou Te Assumir,Lipe Lucena,Sentimento E Ousadia,155595,
-2025-04-25T22:05:58Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],244506,
+2025-04-25T22:05:58Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],244506,https://i.scdn.co/image/ab67616d00001e020daf301e61d59772c40e7ee8
 2025-04-25T22:06:42Z,Banco De Areia,Maneva,Caleidoscópico,41802,
 2025-04-25T22:10:28Z,Lancinho - Ao Vivo,Turma do Pagode,O Som das Multidões (Ao Vivo),227413,
 2025-04-26T14:37:53Z,Tá Namorando E Me Querendo - Ao Vivo,Henrique & Juliano,Ao Vivo Em Palmas,143373,
@@ -38758,9 +38758,9 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-05-01T21:21:39Z,Outra Vida,Armandinho,Semente,194240,
 2025-05-01T21:24:03Z,Aquelas Coisas,João Gomes,Eu Tenho a Senha,147072,https://i.scdn.co/image/ab67616d00001e020d09de3f2862b8d4115a0492
 2025-05-01T21:26:34Z,Dengo,João Gomes,Digo Ou Não Digo,153958,
-2025-05-01T21:29:53Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],200220,
+2025-05-01T21:29:53Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],200220,https://i.scdn.co/image/ab67616d00001e020daf301e61d59772c40e7ee8
 2025-05-01T21:35:24Z,Presente De Um Beija-Flor,Natiruts,Natiruts,332692,
-2025-05-01T21:39:26Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],244506,
+2025-05-01T21:39:26Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],244506,https://i.scdn.co/image/ab67616d00001e020daf301e61d59772c40e7ee8
 2025-05-01T21:42:42Z,Um Anjo do Céu,Maskavo,Já,199040,
 2025-05-01T21:46:50Z,Desde as Estrelas - Acústico,Planta E Raiz,Segue em Frente,250920,
 2025-05-01T21:52:00Z,Em busca do porrão - Versão 2,O Rappa,7 Vezes,312280,
@@ -38779,7 +38779,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-05-02T21:28:42Z,(Ghost) Riders in the Sky,Johnny Cash,Silver,224744,
 2025-05-02T21:32:21Z,Reminder,The Weeknd,Starboy,218855,https://i.scdn.co/image/ab67616d00001e024718e2b124f79258be7bc452
 2025-05-02T21:36:05Z,21 Questions,50 Cent,Get Rich Or Die Tryin',224109,
-2025-05-02T22:34:05Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],309211,
+2025-05-02T22:34:05Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],309211,https://i.scdn.co/image/ab67616d00001e020daf301e61d59772c40e7ee8
 2025-05-02T22:37:50Z,Milu,Gusttavo Lima,Milu,224887,
 2025-05-02T22:40:53Z,Príncipe do Guetto,MC Paulin da Capital,Príncipe do Guetto,182985,
 2025-05-02T22:43:16Z,Folga No Trampo,MC Luiggi,Folga No Trampo,143597,
@@ -38835,8 +38835,8 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-05-04T06:08:41Z,TONIGHT UNITED,Duran Duran,FUTURE PAST,187669,
 2025-05-04T06:11:14Z,Tô de Boa,Mc Rodson,Tô de Boa,136766,
 2025-05-04T06:12:13Z,Ô Mãe Deixa Eu Estourar Mãe (feat. Mc Neguinho 3d),O Boy da Seresta,Ô Mãe Deixa Eu Estourar Mãe,59069,
-2025-05-04T06:14:59Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],30001,
-2025-05-04T18:40:57Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],192941,
+2025-05-04T06:14:59Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],30001,https://i.scdn.co/image/ab67616d00001e020daf301e61d59772c40e7ee8
+2025-05-04T18:40:57Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],192941,https://i.scdn.co/image/ab67616d00001e020daf301e61d59772c40e7ee8
 2025-05-05T10:09:44Z,How U Feel,Huncho Jack,"Huncho Jack, Jack Huncho",205681,
 2025-05-05T10:12:11Z,Aquelas Coisas,João Gomes,Eu Tenho a Senha,147072,https://i.scdn.co/image/ab67616d00001e020d09de3f2862b8d4115a0492
 2025-05-05T10:14:39Z,Bebê Vem Me Procurar,Os Barões Da Pisadinha,Batom de Ouro,147252,
@@ -39647,7 +39647,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-05-19T19:25:00Z,É o Amor,Zezé Di Camargo & Luciano,Zezé Di Camargo & Luciano 1991,38904,
 2025-05-19T19:28:58Z,Quero Ser Feliz Também - Ao Vivo,Natiruts,Natiruts Acústico no Rio de Janeiro (Ao Vivo),214613,
 2025-05-19T19:33:21Z,Andei Só - Ao Vivo,Natiruts,Natiruts Acústico no Rio de Janeiro (Ao Vivo),263106,https://i.scdn.co/image/ab67616d00001e02f0b26efb4f60c433c7915d07
-2025-05-19T19:37:26Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],244506,
+2025-05-19T19:37:26Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],244506,https://i.scdn.co/image/ab67616d00001e020daf301e61d59772c40e7ee8
 2025-05-19T19:43:47Z,Um Pouco Mais de Fé,Falamansa,Lá da Alma,195760,
 2025-05-19T20:49:23Z,Under the Bridge,Red Hot Chili Peppers,Blood Sugar Sex Magik,253308,
 2025-05-19T20:51:52Z,Ain't No Mountain High Enough,Marvin Gaye,United,151666,
@@ -41393,7 +41393,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-07-30T18:50:48Z,Saint-Tropez,Post Malone,Hollywood's Bleeding,150866,
 2025-07-30T18:54:00Z,Around Me (feat. Don Toliver),Metro Boomin,HEROES & VILLAINS,191520,https://i.scdn.co/image/ab67616d00001e02c4fee55d7b51479627c31f89
 2025-07-30T18:58:46Z,Don't Play (feat. The 1975 & Big Sean),Travis Scott,DAYS BEFORE RODEO,285480,
-2025-07-30T19:02:05Z,God's Plan,Drake,Scorpion,198973,
+2025-07-30T19:02:05Z,God's Plan,Drake,Scorpion,198973,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
 2025-07-30T23:56:44Z,Dreamcatcher (feat. Swae Lee & Travis Scott),Metro Boomin,NOT ALL HEROES WEAR CAPES,116095,
 2025-07-31T03:37:42Z,TELEKINESIS (feat. SZA & Future),Travis Scott,UTOPIA,353720,https://i.scdn.co/image/ab67616d00001e0204481c826dd292e5e4983b3f
 2025-07-31T03:40:54Z,sdp interlude,Travis Scott,Birds In The Trap Sing McKnight,191520,
@@ -41409,7 +41409,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-07-31T04:18:37Z,Private Landing (feat. Justin Bieber & Future),Don Toliver,Love Sick,238238,
 2025-07-31T04:22:45Z,Confident,Justin Bieber,Journals,247796,
 2025-07-31T04:26:25Z,Congratulations,Post Malone,Stoney,220208,
-2025-07-31T04:30:29Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243814,
+2025-07-31T04:30:29Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243814,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2025-07-31T04:31:55Z,NIGHTS LIKE THIS,The Kid LAROI,THE FIRST TIME,86153,
 2025-07-31T04:36:00Z,"All The Way Live (Spider-Man: Across the Spider-Verse) (Metro Boomin & Future, Lil Uzi Vert)",Metro Boomin,METRO BOOMIN PRESENTS SPIDER-MAN: ACROSS THE SPIDER-VERSE,245219,
 2025-07-31T04:39:34Z,You (feat. Travis Scott),Don Toliver,Life of a DON,213584,
@@ -41519,7 +41519,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-08-02T21:54:00Z,That's What I Like,Bruno Mars,24K Magic,205762,
 2025-08-02T21:57:54Z,Sugar,Maroon 5,V,234067,
 2025-08-02T22:00:46Z,positions,Ariana Grande,Positions,172305,
-2025-08-02T22:04:05Z,God's Plan,Drake,Scorpion,198741,
+2025-08-02T22:04:05Z,God's Plan,Drake,Scorpion,198741,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
 2025-08-02T22:08:13Z,Confident,Justin Bieber,Journals,247796,
 2025-08-02T22:12:01Z,Call Out My Name,The Weeknd,"My Dear Melancholy,",228291,
 2025-08-03T03:45:01Z,Rockabye (feat. Sean Paul & Anne-Marie),Clean Bandit,What Is Love?,81886,
@@ -41681,7 +41681,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-08-10T06:57:26Z,Beco Sem Saída,Charlie Brown Jr.,"Ritmo, Ritual E Responsa",95385,
 2025-08-11T00:49:39Z,Beco Sem Saída,Charlie Brown Jr.,"Ritmo, Ritual E Responsa",82080,
 2025-08-11T00:58:37Z,"I'm the One (feat. Justin Bieber, Quavo, Chance the Rapper & Lil Wayne)",DJ Khaled,Grateful,537756,
-2025-08-11T01:02:41Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243814,
+2025-08-11T01:02:41Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243814,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2025-08-11T01:03:27Z,2U (feat. Justin Bieber),David Guetta,7: Anniversary Edition,45724,
 2025-08-11T01:07:25Z,Private Landing (feat. Justin Bieber & Future),Don Toliver,Love Sick,238238,
 2025-08-11T01:11:51Z,Hotline Bling,Drake,Views,265861,
@@ -41788,7 +41788,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-08-18T01:06:37Z,Solitude - Felsmann + Tiley Reinterpretation,M83,Solitude,45849,
 2025-08-18T01:09:52Z,The Perfect Girl,Mareux,The Perfect Girl,194335,
 2025-08-18T01:19:00Z,"I'm the One (feat. Justin Bieber, Quavo, Chance the Rapper & Lil Wayne)",DJ Khaled,Grateful,520979,
-2025-08-18T01:23:04Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243814,
+2025-08-18T01:23:04Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243814,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2025-08-18T01:26:30Z,That's What I Like,Bruno Mars,24K Magic,205762,
 2025-08-18T01:30:23Z,"All The Stars (with SZA) - From ""Black Panther: The Album""",Kendrick Lamar,Black Panther The Album Music From And Inspired By,232097,
 2025-08-18T01:34:08Z,Rude,MAGIC!,Don't Kill the Magic,224559,
@@ -43599,7 +43599,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-10-04T03:44:34Z,Losing My Religion,R.E.M.,Out Of Time,268392,
 2025-10-04T03:47:27Z,Lancei Meu Foguetão,MC Vinny,Lancei Meu Foguetão,173272,
 2025-10-04T03:50:14Z,Recairei - Ao Vivo,Os Barões Da Pisadinha,Piseiro 2020 Ao Vivo,166793,https://i.scdn.co/image/ab67616d00001e023947fe6a943dffbef90605ed
-2025-10-04T03:54:19Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],244507,
+2025-10-04T03:54:19Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],244507,https://i.scdn.co/image/ab67616d00001e020daf301e61d59772c40e7ee8
 2025-10-04T03:59:20Z,Tempo Perdido,Legião Urbana,Dois,301507,
 2025-10-04T04:01:19Z,Privacy Dela (Gosta Que Pega Bolado),DJ FAISCA,Privacy Dela (Gosta Que Pega Bolado),118594,
 2025-10-04T04:10:53Z,I Wanna Dance with Somebody (Who Loves Me),Whitney Houston,Whitney,291246,
@@ -43832,7 +43832,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-10-07T10:38:13Z,A Dois Passos Do Paraíso,Planta E Raiz,De Cara Pro Mundo,242227,
 2025-10-07T10:41:49Z,Groove Bom - Ao Vivo,Natiruts,Natiruts Acústico no Rio de Janeiro (Ao Vivo),215587,
 2025-10-07T10:45:11Z,O Destino Não Quis,Maneva,#Somosmaneva,200789,
-2025-10-07T10:49:16Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],244507,
+2025-10-07T10:49:16Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],244507,https://i.scdn.co/image/ab67616d00001e020daf301e61d59772c40e7ee8
 2025-10-07T10:54:20Z,Luz Que Me Traz Paz,Maneva,Teu Chão,303386,
 2025-10-07T10:59:57Z,Mar do Meu Mundo,Maneva,Tempo de Paz,247380,
 2025-10-07T21:32:00Z,Aquele Lugar,Planta E Raiz,Esse É O Remédio,217825,
@@ -44267,8 +44267,8 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-10-13T16:26:14Z,Love So Strong,3030,TROPICALIA,227294,
 2025-10-13T16:30:25Z,Desde as Estrelas - Acústico,Planta E Raiz,Segue em Frente,250920,
 2025-10-13T16:33:35Z,Pisando Descalço,Maneva,Pisando Descalço,189325,
-2025-10-13T18:52:47Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],87948,
-2025-10-13T20:13:20Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],267866,
+2025-10-13T18:52:47Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],87948,https://i.scdn.co/image/ab67616d00001e020daf301e61d59772c40e7ee8
+2025-10-13T20:13:20Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],267866,https://i.scdn.co/image/ab67616d00001e020daf301e61d59772c40e7ee8
 2025-10-13T20:17:16Z,Com Certeza,Planta E Raiz,Esse É O Remédio,235933,
 2025-10-13T20:21:22Z,"Canción del Mariachi (Ilia Topuria ""El Matador"" Anthem)",Antonio Banderas,Mexico and Mariachis,245837,
 2025-10-13T20:24:44Z,O Destino Não Quis,Maneva,#Somosmaneva,200789,
@@ -45161,7 +45161,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-11-01T01:50:32Z,Quero Ser Feliz Também - Ao Vivo,Natiruts,Natiruts Acústico no Rio de Janeiro (Ao Vivo),214613,
 2025-11-01T01:53:27Z,Me Namora (feat. Edu Ribeiro) - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],173436,
 2025-11-01T01:54:29Z,Monster,Kanye West,My Beautiful Dark Twisted Fantasy,61904,https://i.scdn.co/image/ab67616d00001e02d9194aa18fa4c9362b47464f
-2025-11-01T01:58:33Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],244507,
+2025-11-01T01:58:33Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],244507,https://i.scdn.co/image/ab67616d00001e020daf301e61d59772c40e7ee8
 2025-11-01T02:04:06Z,"Sorri, Sou Rei (feat. Claudia Leitte)",Natiruts,Raçaman,332653,
 2025-11-01T02:08:29Z,Andei Só - Ao Vivo,Natiruts,Natiruts Acústico no Rio de Janeiro (Ao Vivo),263107,https://i.scdn.co/image/ab67616d00001e02f0b26efb4f60c433c7915d07
 2025-11-01T02:10:57Z,Bebê Vem Me Procurar,Os Barões Da Pisadinha,Batom de Ouro,147252,
@@ -45518,7 +45518,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-11-06T10:59:37Z,Trap de Cria 2,Kyan,Trap de Cria 2,158963,
 2025-11-06T11:01:50Z,"USD, é USD!",Kyan,"USD, é USD!",133329,
 2025-11-06T11:02:48Z,brinks!,Kyan,brinks!,57469,
-2025-11-06T11:06:56Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],244507,
+2025-11-06T11:06:56Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],244507,https://i.scdn.co/image/ab67616d00001e020daf301e61d59772c40e7ee8
 2025-11-06T11:30:49Z,"Sorri, Sou Rei (feat. Claudia Leitte)",Natiruts,Raçaman,73665,
 2025-11-06T20:22:06Z,"Sorri, Sou Rei (feat. Claudia Leitte)",Natiruts,Raçaman,259244,
 2025-11-06T20:26:12Z,Aquele Lugar,Planta E Raiz,Esse É O Remédio,234000,
@@ -46661,7 +46661,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-11-26T04:59:39Z,All Of The Lights,Kanye West,My Beautiful Dark Twisted Fantasy,299613,https://i.scdn.co/image/ab67616d00001e02d9194aa18fa4c9362b47464f
 2025-11-26T05:03:13Z,You (feat. Travis Scott),Don Toliver,Life of a DON,213637,
 2025-11-26T05:06:54Z,20 Min,Lil Uzi Vert,Luv Is Rage 2,220587,
-2025-11-26T05:10:58Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243837,
+2025-11-26T05:10:58Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243837,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2025-11-26T05:14:09Z,Ride,Aaron May,Ride,190605,
 2025-11-26T05:17:29Z,Tsunami (feat. Future & Travis Scott),DJ Snake,Nomad,199385,
 2025-11-26T05:20:55Z,Everything BoZ (feat. Coi Leray),Trippie Redd,!,205701,
@@ -47596,8 +47596,8 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-01-15T16:22:11Z,no fundo do poço se encontra algo importante,COPA,no fundo do poço se encontra algo importante,35037,
 2026-01-16T12:51:26Z,"Sorri, Sou Rei (feat. Claudia Leitte)",Natiruts,Raçaman,332653,
 2026-01-16T12:55:08Z,Lembranças,Maneva,Teu Chão,195553,
-2026-01-16T12:56:46Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],97141,
-2026-01-16T19:16:12Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],147334,
+2026-01-16T12:56:46Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],97141,https://i.scdn.co/image/ab67616d00001e020daf301e61d59772c40e7ee8
+2026-01-16T19:16:12Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],147334,https://i.scdn.co/image/ab67616d00001e020daf301e61d59772c40e7ee8
 2026-01-16T19:20:25Z,Sentimento - Ao vivo,O Rappa,O Rappa - Acústico Oficina Francisco Brennand (Deluxe),252790,
 2026-01-16T19:23:34Z,Versos Simples - Ao Vivo,Chimarruts,Chimarruts Ao Vivo,187707,
 2026-01-16T19:24:22Z,Meu Pai É Rastafari,Maneva,Maneva,46966,
@@ -48177,7 +48177,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-02-13T19:36:28Z,Aye (feat. Travis Scott),Lil Uzi Vert,Pink Tape,207836,
 2026-02-13T19:39:03Z,Blood On My Jeans,Juice WRLD,Legends Never Die,154767,
 2026-02-13T19:42:35Z,I KNOW ?,Travis Scott,UTOPIA,211582,https://i.scdn.co/image/ab67616d00001e0204481c826dd292e5e4983b3f
-2026-02-13T19:45:54Z,God's Plan,Drake,Scorpion,198973,
+2026-02-13T19:45:54Z,God's Plan,Drake,Scorpion,198973,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
 2026-02-13T19:51:06Z,Walk Em Down (Don't Kill Civilians) [with 21 Savage & feat. Mustafa],Metro Boomin,HEROES & VILLAINS,310960,
 2026-02-13T19:55:44Z,wonderful,Travis Scott,Birds In The Trap Sing McKnight,216945,
 2026-02-13T19:57:48Z,south to west,Gunna,DS4EVER,122693,
@@ -48274,7 +48274,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-02-15T17:07:47Z,1.5,21 Savage,i am > i was,148656,
 2026-02-15T17:15:00Z,Ok Alright (feat. ScHoolboy Q),Travis Scott,Rodeo,417693,
 2026-02-15T17:18:01Z,Celebrate (with Offset),Juice WRLD,The Party Never Ends 2.0,180065,
-2026-02-15T17:22:36Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243837,
+2026-02-15T17:22:36Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243837,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2026-02-15T18:06:35Z,ILoveUIHateU,Playboi Carti,Whole Lotta Red,100360,
 2026-02-18T18:19:54Z,Hotel Room Service,Pitbull,Pitbull Starring In Rebelution,237600,
 2026-02-18T18:22:23Z,O Verão Está Chegando,Mc Davi,O Verão Está Chegando,149300,
@@ -48601,7 +48601,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-03-04T18:42:27Z,Aquele Lugar,Planta E Raiz,Esse É O Remédio,234000,
 2026-03-04T18:46:49Z,Saber Voar - Ao Vivo,Chimarruts,Chimarruts Ao Vivo,261200,
 2026-03-04T18:52:02Z,Em busca do porrão - Versão 2,O Rappa,7 Vezes,312280,
-2026-03-04T18:56:07Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],244507,
+2026-03-04T18:56:07Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],244507,https://i.scdn.co/image/ab67616d00001e020daf301e61d59772c40e7ee8
 2026-03-04T18:59:17Z,Pisando Descalço,Maneva,Pisando Descalço,189325,
 2026-03-04T19:02:17Z,Pescador,Armandinho,Casinha,179467,
 2026-03-04T23:56:03Z,Luz Que Me Traz Paz,Maneva,Teu Chão,303386,
@@ -49373,7 +49373,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-04-01T18:46:10Z,"Canción del Mariachi (Ilia Topuria ""El Matador"" Anthem)",Antonio Banderas,Mexico and Mariachis,127227,
 2026-04-01T18:53:28Z,MEGA FUNK ASTRONOMIA,Sanchezz DJ,MEGA FUNK ASTRONOMIA,121869,
 2026-04-02T02:01:24Z,MEGA FUNK ASTRONOMIA,Sanchezz DJ,MEGA FUNK ASTRONOMIA,61156,
-2026-04-02T02:05:29Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],244507,
+2026-04-02T02:05:29Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],244507,https://i.scdn.co/image/ab67616d00001e020daf301e61d59772c40e7ee8
 2026-04-02T02:09:49Z,Cilada,Molejo,Não Quero Saber de Ti Ti Ti,223160,https://i.scdn.co/image/ab67616d00001e022e93efce6ef66af4c3c86a5c
 2026-04-02T02:12:59Z,Disritmia,Casuarina,Roda de Samba do Casuarina e Convidados,183973,
 2026-04-02T02:16:52Z,Ouvi Dizer,Melim,Melim,210889,
@@ -49495,7 +49495,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-04-05T03:49:46Z,Postura de Bandido Mau,Mc Anjim,Tropa 7Lc,180920,
 2026-04-05T03:52:26Z,Pique da Ritmada,Nick,Pique da Ritmada,160608,https://i.scdn.co/image/ab67616d00001e021f6e49d4137c4050c9c2fe29
 2026-04-05T03:56:48Z,Party Rock Anthem,LMFAO,Sorry For Party Rocking,262030,
-2026-04-05T04:00:53Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],244507,
+2026-04-05T04:00:53Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],244507,https://i.scdn.co/image/ab67616d00001e020daf301e61d59772c40e7ee8
 2026-04-05T04:03:27Z,Você Beberia Ou Não Beberia?,Zé Neto & Cristiano,Chaaama,154568,
 2026-04-05T04:07:48Z,Eterno Amor,Sampa Crew,Sampa Crew,260416,
 2026-04-05T04:10:59Z,Acenda o farol,Tim Maia,Brazilian Café,190727,https://i.scdn.co/image/ab67616d00001e02cfc9c0d3db640ea6bcf385f9
@@ -51220,7 +51220,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-06-05T03:20:03Z,Parking Lot,Mustard,Faith Of A Mustard Seed,172794,
 2026-06-05T03:23:52Z,ZEZE (feat. Travis Scott & Offset),Kodak Black,Dying to Live,228760,
 2026-06-05T03:27:32Z,Ni**as In Paris,JAŸ-Z,Watch The Throne,219333,https://i.scdn.co/image/ab67616d00001e0252e61456aa4995ba48d94e30
-2026-06-05T03:31:37Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243837,
+2026-06-05T03:31:37Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243837,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2026-06-05T03:35:26Z,Bound 2,Kanye West,Yeezus,229147,
 2026-06-05T03:58:29Z,family ties (with Kendrick Lamar),Baby Keem,The Melodic Blue,252262,
 2026-06-05T04:01:23Z,SAY MY GRACE (feat. Travis Scott),Offset,SET IT OFF,173253,
@@ -53784,7 +53784,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-08-08T22:32:28Z,Six Days - Remix,DJ Shadow,Six Days,232533,
 2026-08-08T22:36:54Z,O Descobridor Dos Sete Mares,Tim Maia,O Descobridor Dos Sete Mares,265298,https://i.scdn.co/image/ab67616d00001e02bf96aed03a1e378dad91217b
 2026-08-08T22:41:58Z,Luz Que Me Traz Paz,Maneva,Teu Chão,303386,
-2026-08-08T22:46:03Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],244507,
+2026-08-08T22:46:03Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],244507,https://i.scdn.co/image/ab67616d00001e020daf301e61d59772c40e7ee8
 2026-08-08T22:49:26Z,Tá Rocheda,Os Barões Da Pisadinha,As Melhores 2018,203076,
 2026-08-08T23:30:14Z,Boa Sorte / Good Luck (feat. Ben Harper),Vanessa Da Mata,Sim,226041,
 2026-08-08T23:34:49Z,One Dance,Drake,Views,173987,
@@ -54538,7 +54538,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-09-03T01:40:44Z,Não Fosse Tão Tarde,Lou Garcia,Não Fosse Tão Tarde,415534,https://i.scdn.co/image/ab67616d00001e02ae3f0c36a227aa82d36d0a37
 2026-09-03T01:43:55Z,Sei Lá,Projota,Sei Lá,190364,
 2026-09-03T01:47:15Z,Pense em mim,Leandro & Leonardo,Sonho por Sonho,199320,
-2026-09-03T01:56:59Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],244507,
+2026-09-03T01:56:59Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],244507,https://i.scdn.co/image/ab67616d00001e020daf301e61d59772c40e7ee8
 2026-09-03T02:01:16Z,Gostava Tanto De Você,Tim Maia,Tim Maia 1973,256363,
 2026-09-03T02:05:11Z,The Thrill,Wiz Khalifa,The Thrill,234334,
 2026-09-03T02:07:58Z,Bye Bye - Ao Vivo,Marília Mendonça,"Todos Os Cantos, Vol. 1",166199,
@@ -55629,7 +55629,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-09-14T13:16:35Z,A Desconhecida,Fernando Mendes,Fernando Mendes,201400,
 2026-09-14T13:20:46Z,Train Leaves Here This Morning - 2013 Remaster,Eagles,Eagles,250456,
 2026-09-14T13:23:29Z,Chegando do Nada,Mc Kevin,Chegando do Nada,162461,https://i.scdn.co/image/ab67616d00001e027e0814aa3b77858f2f0b8787
-2026-09-14T13:27:34Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],244506,
+2026-09-14T13:27:34Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],244506,https://i.scdn.co/image/ab67616d00001e020daf301e61d59772c40e7ee8
 2026-09-14T13:56:13Z,Baker Street,Gerry Rafferty,City to City,347027,https://i.scdn.co/image/ab67616d00001e02dc60cf9a010f86354e6735dd
 2026-09-14T14:07:05Z,Slow Down (feat. Jorja Smith) - Vintage Culture & Slow Motion Remix,Maverick Sabre,Slow Down (feat. Jorja Smith),181306,
 2026-09-14T14:11:50Z,Meet Me Halfway,Black Eyed Peas,THE E.N.D. (THE ENERGY NEVER DIES),284373,
@@ -56806,7 +56806,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-09-29T16:36:40Z,Dreams - 2004 Remaster,Fleetwood Mac,Rumours,257800,
 2026-09-29T16:41:29Z,Silver Springs - 2004 Remaster,Fleetwood Mac,Rumours,288787,
 2026-09-29T16:44:42Z,Fantasma,João Gomes,Fantasma,166731,
-2026-09-29T16:50:17Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],244507,
+2026-09-29T16:50:17Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],244507,https://i.scdn.co/image/ab67616d00001e020daf301e61d59772c40e7ee8
 2026-09-29T16:53:41Z,Can't Take My Eyes off You,Frankie Valli,The Very Best of Frankie Valli & The 4 Seasons,203240,
 2026-09-29T16:57:45Z,I Don't Know What to Do - Radio Edit,Tiko's Groove,I Don't Know What to Do,224520,
 2026-09-29T17:02:06Z,Se For Amor,Mãeana,mãeana canta JG,260348,
@@ -60330,10 +60330,10 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-11-24T17:10:39Z,Shape Of My Heart,Sting,Ten Summoner's Tales,279226,
 2026-11-24T17:12:17Z,Can't Change Me,Chris Cornell,Euphoria Morning,95850,
 2026-11-24T17:16:17Z,Lucid Dreams,Juice WRLD,Goodbye & Good Riddance,239835,https://i.scdn.co/image/ab67616d00001e02f7db43292a6a99b21b51d5b4
-2026-11-24T17:20:21Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243836,
+2026-11-24T17:20:21Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243836,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2026-11-24T17:23:44Z,Young Dumb & Broke,Khalid,American Teen,202534,
 2026-11-24T17:27:11Z,Praise The Lord (Da Shine) (feat. Skepta),A$AP Rocky,TESTING,205813,
-2026-11-24T17:30:30Z,God's Plan,Drake,Scorpion,198973,
+2026-11-24T17:30:30Z,God's Plan,Drake,Scorpion,198973,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
 2026-11-24T17:33:35Z,See You Again (feat. Kali Uchis),"Tyler, The Creator",Flower Boy,34949,
 2026-11-24T17:36:31Z,See You Again (feat. Kali Uchis),"Tyler, The Creator",Flower Boy,91447,
 2026-11-24T17:41:11Z,Hot (Remix) [feat. Gunna and Travis Scott],Young Thug,Hot (Remix) [feat. Gunna and Travis Scott],279906,https://i.scdn.co/image/ab67616d00001e02ca6f324c3d115c09ef657687
@@ -61609,3 +61609,19 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-12-10T14:50:53.878Z,WHAT TO DO? (feat. Don Toliver),"JACKBOYS, Travis Scott, Don Toliver",JACKBOYS,250141,https://i.scdn.co/image/ab67616d00001e02b920fc01c37be38130418a34
 2026-12-10T14:57:30.101Z,Billie Jean,Michael Jackson,Thriller,293802,https://i.scdn.co/image/ab67616d00001e0232a7d87248d1b75463483df5
 2026-12-10T15:01:32.852Z,The Hills,The Weeknd,Beauty Behind The Madness,242253,https://i.scdn.co/image/ab67616d00001e027fcead687e99583072cc217b
+2026-12-10T15:05:37.243Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243836,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
+2026-12-10T15:08:56.637Z,God's Plan,Drake,Scorpion,198973,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
+2026-12-10T15:17:40.751Z,Presente de um Beija-Flor - Natiruts Reggae Brasil - Ao Vivo,Natiruts,Natiruts Reggae Brasil (Ao Vivo) [Deluxe],244506,https://i.scdn.co/image/ab67616d00001e020daf301e61d59772c40e7ee8
+2026-12-10T15:50:00.809Z,Não Deixe O Samba Morrer - Ao Vivo,"Ferrugem, Alcione",Legado: Ferrugem Canta Alcione (Ao Vivo),234892,https://i.scdn.co/image/ab67616d00001e023de551dbc8f4805702110011
+2026-12-10T15:54:03.758Z,Além da Cama - Ao Vivo,Ferrugem,Legado: Ferrugem Canta Alcione (Ao Vivo),242946,https://i.scdn.co/image/ab67616d00001e023de551dbc8f4805702110011
+2026-12-10T16:03:35.241Z,O Que Eu Faço Amanhã - Ao Vivo,Ferrugem,Legado: Ferrugem Canta Alcione (Ao Vivo),307755,https://i.scdn.co/image/ab67616d00001e023de551dbc8f4805702110011
+2026-12-10T16:07:36.436Z,Sufoco - Ao Vivo,Ferrugem,Legado: Ferrugem Canta Alcione (Ao Vivo),241151,https://i.scdn.co/image/ab67616d00001e023de551dbc8f4805702110011
+2026-12-10T16:13:17.024Z,Queda de Braço - Ao Vivo,Ferrugem,Legado: Ferrugem Canta Alcione (Ao Vivo),224614,https://i.scdn.co/image/ab67616d00001e023de551dbc8f4805702110011
+2026-12-10T16:17:17.699Z,Meu Vício É Você - Ao Vivo,Ferrugem,Legado: Ferrugem Canta Alcione (Ao Vivo),204026,https://i.scdn.co/image/ab67616d00001e023de551dbc8f4805702110011
+2026-12-10T16:21:29.639Z,Você Me Vira A Cabeça (Me Tira do Sério) - Ao Vivo,Ferrugem,Legado: Ferrugem Canta Alcione (Ao Vivo),251976,https://i.scdn.co/image/ab67616d00001e023de551dbc8f4805702110011
+2026-12-10T16:27:16.051Z,Estranha Loucura - Ao Vivo,Ferrugem,Legado: Ferrugem Canta Alcione (Ao Vivo),237511,https://i.scdn.co/image/ab67616d00001e023de551dbc8f4805702110011
+2026-12-10T16:32:42.295Z,Queda de Braço - Ao Vivo,Ferrugem,Legado: Ferrugem Canta Alcione (Ao Vivo),224614,https://i.scdn.co/image/ab67616d00001e023de551dbc8f4805702110011
+2026-12-10T16:35:42.292Z,Gostoso Veneno - Ao Vivo,Ferrugem,Legado: Ferrugem Canta Alcione (Ao Vivo),180007,https://i.scdn.co/image/ab67616d00001e023de551dbc8f4805702110011
+2026-12-10T16:42:33.754Z,A Loba - Ao Vivo,Ferrugem,Legado: Ferrugem Canta Alcione (Ao Vivo),277195,https://i.scdn.co/image/ab67616d00001e023de551dbc8f4805702110011
+2026-12-10T16:46:21.441Z,Obrigada - Ao Vivo,Ferrugem,Legado: Ferrugem Canta Alcione (Ao Vivo),227692,https://i.scdn.co/image/ab67616d00001e023de551dbc8f4805702110011
+2026-12-10T16:50:03.144Z,Um Ser De Luz - Ao Vivo,Ferrugem,Legado: Ferrugem Canta Alcione (Ao Vivo),220126,https://i.scdn.co/image/ab67616d00001e023de551dbc8f4805702110011
