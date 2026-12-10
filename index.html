@@ -676,7 +676,13 @@ function extrairArtistas(str) {
       const totalMs = dados.reduce((acc, d) => acc + d.duracao, 0);
       const minutos = Math.round(totalMs / 60000);
       const artistasUnicos = new Set(dados.flatMap(d => extrairArtistas(d.artista)));
-      const musicasUnicas = new Set(dados.map(d => `${d.musica} - ${d.artista}`));
+      const musicasUnicas = new Set(dados.map(d => {
+        const artP = (typeof extrairArtistas === 'function'
+          ? extrairArtistas(d.artista)[0]
+          : d.artista.split(',')[0]
+        ).trim().toLowerCase();
+        return `${d.musica.trim().toLowerCase()} - ${artP}`;
+      }));
 
       // Média diária (minutos / total de dias no período)
       const diasPeriodo = Math.max(1, Math.round((fim - inicio) / MS_DIA) + (periodoAtual === 'custom' || periodoAtual === 'all' ? 1 : 0));
@@ -1004,8 +1010,18 @@ function extrairArtistas(str) {
       if (abaAtual === 'musicas') {
         const mapa = {};
         dados.forEach(d => {
-          const chave = `${d.musica}|||${d.artista}`;
-          if (!mapa[chave]) mapa[chave] = { musica: d.musica, artista: d.artista, capa: d.capa_url, plays: 0, ms: 0 };
+          const artistaPrincipal = (typeof extrairArtistas === 'function'
+            ? extrairArtistas(d.artista)[0]
+            : d.artista.split(',')[0]
+          ).trim();
+          const chave = `${d.musica.trim().toLowerCase()}|||${artistaPrincipal.toLowerCase()}`;
+          if (!mapa[chave]) {
+            mapa[chave] = { musica: d.musica.trim(), artista: d.artista.trim(), capa: d.capa_url, plays: 0, ms: 0 };
+          }
+          // Se uma das entradas tiver a lista completa de feats, prioriza ela na exibição
+          if (d.artista.trim().length > mapa[chave].artista.length) {
+            mapa[chave].artista = d.artista.trim();
+          }
           if (!mapa[chave].capa && d.capa_url) mapa[chave].capa = d.capa_url;
           mapa[chave].plays++;
           mapa[chave].ms += d.duracao;
