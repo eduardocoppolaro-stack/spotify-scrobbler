@@ -2150,7 +2150,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2021-01-15T02:19:56Z,Pursuit Of Happiness (Nightmare),Kid Cudi,Man On The Moon: The End Of Day,295293,
 2021-01-15T03:05:16Z,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243837,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2021-01-15T03:09:37Z,Laugh Now Cry Later (feat. Lil Durk),Drake,Laugh Now Cry Later (feat. Lil Durk),261493,
-2021-01-15T03:13:11Z,beibs in the trap,Travis Scott,Birds In The Trap Sing McKnight,213863,
+2021-01-15T03:13:11Z,beibs in the trap,Travis Scott,Birds In The Trap Sing McKnight,213863,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2021-01-15T03:15:45Z,No Idea,Don Toliver,Heaven Or Hell,154424,
 2021-01-15T03:19:54Z,NO BYSTANDERS,Travis Scott,ASTROWORLD,218283,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2021-01-15T14:43:20Z,WHAT TO DO? (feat. Don Toliver),JACKBOYS,JACKBOYS,30089,https://i.scdn.co/image/ab67616d00001e02b920fc01c37be38130418a34
@@ -16616,7 +16616,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-03-12T14:33:15Z,Come Get Her,Rae Sremmurd,SremmLife,43450,
 2024-03-12T14:36:53Z,GATTI,JACKBOYS,JACKBOYS,175230,
 2024-03-12T14:51:36Z,pick up the phone,Young Thug,Birds In The Trap Sing McKnight,127620,
-2024-03-12T14:53:02Z,beibs in the trap,Travis Scott,Birds In The Trap Sing McKnight,85320,
+2024-03-12T14:53:02Z,beibs in the trap,Travis Scott,Birds In The Trap Sing McKnight,85320,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-03-12T14:57:32Z,Creepin' (with The Weeknd & 21 Savage),Metro Boomin,HEROES & VILLAINS,204275,https://i.scdn.co/image/ab67616d00001e02c4fee55d7b51479627c31f89
 2024-03-12T15:00:06Z,Superhero (Heroes & Villains) [with Future & Chris Brown],Metro Boomin,HEROES & VILLAINS,155873,https://i.scdn.co/image/ab67616d00001e02c4fee55d7b51479627c31f89
 2024-03-12T15:02:33Z,née-nah,21 Savage,american dream,146800,
@@ -16774,7 +16774,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-03-15T14:11:46Z,Nightcrawler (feat. Swae Lee & Chief Keef),Travis Scott,Rodeo,48480,https://i.scdn.co/image/ab67616d00001e02f8000675abb4d2d1f4543fc4
 2024-03-15T14:13:09Z,Antidote,Travis Scott,Rodeo,82630,https://i.scdn.co/image/ab67616d00001e02f8000675abb4d2d1f4543fc4
 2024-03-15T14:13:44Z,pick up the phone,Young Thug,pick up the phone,34040,
-2024-03-15T14:14:40Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,54640,
+2024-03-15T14:14:40Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,54640,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-03-15T14:16:10Z,wonderful,Travis Scott,Birds In The Trap Sing McKnight,42900,
 2024-03-15T14:17:05Z,"Go Off (with Lil Uzi Vert, Quavo & Travis Scott)",Lil Uzi Vert,Go Off,54530,
 2024-03-15T14:18:48Z,HOUSTONFORNICATION,Travis Scott,ASTROWORLD,72700,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
@@ -17342,7 +17342,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-03-27T17:38:08Z,Rich And Blind,Juice WRLD,Rich And Blind,228720,https://i.scdn.co/image/ab67616d00001e029bc762efb2fc7252289b2a26
 2024-03-27T17:56:56Z,Wasted (feat. Lil Uzi Vert),Juice WRLD,Goodbye & Good Riddance,111386,https://i.scdn.co/image/ab67616d00001e02f7db43292a6a99b21b51d5b4
 2024-03-27T21:27:08Z,Wasted (feat. Lil Uzi Vert),Juice WRLD,Goodbye & Good Riddance,245753,https://i.scdn.co/image/ab67616d00001e02f7db43292a6a99b21b51d5b4
-2024-03-27T21:31:54Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,286235,
+2024-03-27T21:31:54Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,286235,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-03-27T21:34:59Z,Look Alive (feat. Drake),BlocBoy JB,Look Alive (feat. Drake),181263,
 2024-03-27T21:47:12Z,Mask Off,Future,FUTURE,143193,
 2024-03-27T21:50:26Z,Trance (with Travis Scott & Young Thug),Metro Boomin,HEROES & VILLAINS,194786,https://i.scdn.co/image/ab67616d00001e02c4fee55d7b51479627c31f89
@@ -17362,8 +17362,8 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-03-28T01:12:16Z,GATTI,JACKBOYS,JACKBOYS,119504,
 2024-03-28T03:16:55Z,From My Window,Juice WRLD,Fighting Demons,122110,
 2024-03-28T18:41:08Z,Young Metro,Future,WE DON'T TRUST YOU,205346,https://i.scdn.co/image/ab67616d00001e02cec3fc072352b5f4f637d9fa
-2024-03-28T18:45:52Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,286235,
-2024-03-28T18:51:01Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,286235,
+2024-03-28T18:45:52Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,286235,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
+2024-03-28T18:51:01Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,286235,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-03-28T18:54:44Z,"Go Off (with Lil Uzi Vert, Quavo & Travis Scott)",Lil Uzi Vert,Go Off,217560,
 2024-03-28T18:59:12Z,STARGAZING,Travis Scott,ASTROWORLD,270714,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-03-28T19:03:05Z,No Heart,21 Savage,Savage Mode,235040,https://i.scdn.co/image/ab67616d00001e022dd1ac4a61495080ef8f78ca
@@ -17371,7 +17371,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-03-29T00:06:25Z,High Fashion (feat. Mustard),Roddy Ricch,Please Excuse Me for Being Antisocial,220486,
 2024-03-29T00:10:13Z,Wanted You (feat. Lil Uzi Vert),NAV,RECKLESS,228386,
 2024-03-29T00:12:58Z,21,Polo G,THE GOAT,163797,
-2024-03-29T00:19:02Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,362276,
+2024-03-29T00:19:02Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,362276,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-03-29T00:21:27Z,WHATS POPPIN,Jack Harlow,Nail Tech,139741,
 2024-03-29T00:25:10Z,Claustrophobic,Future,WE DON'T TRUST YOU,222053,https://i.scdn.co/image/ab67616d00001e02cec3fc072352b5f4f637d9fa
 2024-03-29T00:28:25Z,Slimed In,Future,WE DON'T TRUST YOU,194906,https://i.scdn.co/image/ab67616d00001e02cec3fc072352b5f4f637d9fa
@@ -17491,8 +17491,8 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-04-01T08:38:44Z,Conversations,Juice WRLD,Legends Never Die,181661,https://i.scdn.co/image/ab67616d00001e023e0698e4ae5ffb82a005aeeb
 2024-04-01T08:42:07Z,Ric Flair Drip (with Metro Boomin),Offset,Without Warning,202120,https://i.scdn.co/image/ab67616d00001e020db43130a9aaa7bae56967ed
 2024-04-01T08:44:20Z,5% TINT,Travis Scott,ASTROWORLD,118963,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
-2024-04-01T11:41:26Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,346603,
-2024-04-01T12:38:25Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,71725,
+2024-04-01T11:41:26Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,346603,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
+2024-04-01T12:38:25Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,71725,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-04-01T12:41:15Z,Armed And Dangerous,Juice WRLD,Goodbye & Good Riddance,169999,https://i.scdn.co/image/ab67616d00001e02f7db43292a6a99b21b51d5b4
 2024-04-01T12:45:33Z,Way 2 Sexy (with Future & Young Thug),Drake,Certified Lover Boy,257604,
 2024-04-01T12:48:22Z,Back To Back,Drake,Back To Back,170637,
@@ -17774,7 +17774,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-04-07T08:53:41Z,Mad Stalkers,21 Savage,Without Warning,193612,
 2024-04-07T08:55:24Z,Get Dripped (feat. Playboi Carti),Lil Yachty,Nuthin' 2 Prove,103165,
 2024-04-07T08:59:06Z,Like That,Future,WE DON'T TRUST YOU,222196,https://i.scdn.co/image/ab67616d00001e02cec3fc072352b5f4f637d9fa
-2024-04-07T09:03:52Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,286129,
+2024-04-07T09:03:52Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,286129,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-04-07T09:07:18Z,Hide (feat. Seezyn),Juice WRLD,Spider-Man: Into the Spider-Verse,205791,
 2024-04-07T09:10:33Z,Wishing Well,Juice WRLD,Legends Never Die,194573,https://i.scdn.co/image/ab67616d00001e023e0698e4ae5ffb82a005aeeb
 2024-04-07T09:13:46Z,Legends,Juice WRLD,Legends,191784,
@@ -17939,7 +17939,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-04-09T02:04:22Z,Wasted (feat. Lil Uzi Vert),Juice WRLD,Goodbye & Good Riddance,258469,https://i.scdn.co/image/ab67616d00001e02f7db43292a6a99b21b51d5b4
 2024-04-09T02:07:07Z,What They Want,Russ,There's Really A Wolf,164582,
 2024-04-09T02:11:00Z,Scared of the Dark (feat. XXXTENTACION),Lil Wayne,Spider-Man: Into the Spider-Verse,232909,
-2024-04-09T02:14:34Z,beibs in the trap,Travis Scott,Birds In The Trap Sing McKnight,213811,
+2024-04-09T02:14:34Z,beibs in the trap,Travis Scott,Birds In The Trap Sing McKnight,213811,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-04-09T02:18:53Z,Die For You,The Weeknd,Starboy,258910,
 2024-04-09T02:23:21Z,Ghostface Killers (feat. Travis Scott),21 Savage,Without Warning,268804,
 2024-04-09T02:26:14Z,Bacc Seat (feat. Ty Dolla $ign),Roddy Ricch,Please Excuse Me for Being Antisocial,172204,
@@ -18381,7 +18381,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-04-12T23:15:35Z,Heartless,Kanye West,808s & Heartbreak,211000,
 2024-04-12T23:18:10Z,Tyler Herro,Jack Harlow,Thats What They All Say,156578,
 2024-04-12T23:21:04Z,Titanic,Juice WRLD,Legends Never Die,176649,https://i.scdn.co/image/ab67616d00001e023e0698e4ae5ffb82a005aeeb
-2024-04-12T23:24:35Z,beibs in the trap,Travis Scott,Birds In The Trap Sing McKnight,213862,
+2024-04-12T23:24:35Z,beibs in the trap,Travis Scott,Birds In The Trap Sing McKnight,213862,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-04-12T23:27:41Z,Bandit (with YoungBoy Never Broke Again),Juice WRLD,Death Race For Love,189322,
 2024-04-12T23:31:20Z,Creepin' (with The Weeknd & 21 Savage),Metro Boomin,HEROES & VILLAINS,221520,https://i.scdn.co/image/ab67616d00001e02c4fee55d7b51479627c31f89
 2024-04-12T23:34:03Z,All Girls Are The Same,Juice WRLD,Goodbye & Good Riddance,165819,https://i.scdn.co/image/ab67616d00001e02f7db43292a6a99b21b51d5b4
@@ -19019,7 +19019,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-04-21T05:26:41Z,Titanic,Juice WRLD,Legends Never Die,176649,https://i.scdn.co/image/ab67616d00001e023e0698e4ae5ffb82a005aeeb
 2024-04-21T05:30:22Z,I Fall Apart,Post Malone,Stoney - Deluxe,223346,
 2024-04-21T05:34:14Z,Moth To A Flame (with The Weeknd),Swedish House Mafia,Moth To A Flame,234000,
-2024-04-21T05:38:58Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,286235,
+2024-04-21T05:38:58Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,286235,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-04-21T05:42:21Z,Calling My Phone,Lil Tjay,Destined 2 Win,205458,
 2024-04-21T05:45:47Z,Fast,Juice WRLD,Death Race For Love,208517,
 2024-04-21T05:48:57Z,7 Am Freestyle,Future,Future & Juice WRLD Present... WRLD ON DRUGS,192906,
@@ -19344,7 +19344,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-04-23T00:02:29Z,Lock On Me (with Travis Scott & Future),Metro Boomin,HEROES & VILLAINS,174706,
 2024-04-23T00:06:35Z,On BS,Drake,Her Loss,243811,
 2024-04-23T00:10:46Z,pick up the phone,Young Thug,Birds In The Trap Sing McKnight,252256,
-2024-04-23T00:15:33Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,286235,
+2024-04-23T00:15:33Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,286235,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-04-23T00:19:03Z,Memories (feat. Kid Cudi),David Guetta,One More Love,210093,https://i.scdn.co/image/ab67616d00001e021813115ff10c5f5ae028321d
 2024-04-23T00:24:01Z,Rebel Yell,Billy Idol,Rebel Yell,288533,https://i.scdn.co/image/ab67616d00001e02ea07dca8b4ca808c1e5b17fb
 2024-04-23T00:29:01Z,Eyes Without A Face,Billy Idol,Rebel Yell,299240,https://i.scdn.co/image/ab67616d00001e02ea07dca8b4ca808c1e5b17fb
@@ -21119,7 +21119,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-05-13T01:32:57Z,No Friends In The Industry,Drake,Certified Lover Boy,204346,
 2024-05-13T01:36:06Z,Time Flies,Drake,Dark Lane Demo Tapes,192931,
 2024-05-13T01:38:21Z,TOES (feat. Lil Baby & Moneybagg Yo),DaBaby,KIRK,136366,
-2024-05-13T01:43:05Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,286235,
+2024-05-13T01:43:05Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,286235,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-05-13T01:45:56Z,Somebody,Internet Money,B4 The Storm,174333,
 2024-05-13T01:48:45Z,The Light,Juice WRLD,The Light,172218,
 2024-05-13T01:51:33Z,Cinderella,Future,WE DON'T TRUST YOU,169840,https://i.scdn.co/image/ab67616d00001e02cec3fc072352b5f4f637d9fa
@@ -21594,7 +21594,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-05-19T23:09:55Z,Knife Talk (with 21 Savage ft. Project Pat),Drake,Certified Lover Boy,242685,
 2024-05-19T23:13:36Z,née-nah,21 Savage,american dream,220545,
 2024-05-19T23:17:14Z,Chicago Freestyle (feat. Giveon),Drake,Dark Lane Demo Tapes,218397,
-2024-05-19T23:22:00Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,286129,
+2024-05-19T23:22:00Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,286129,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-05-19T23:24:30Z,ESCAPE PLAN,Travis Scott,ESCAPE PLAN / MAFIA,149570,
 2024-05-19T23:29:42Z,SICKO MODE,Travis Scott,ASTROWORLD,312754,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-05-19T23:32:48Z,Cooped Up (with Roddy Ricch),Post Malone,Twelve Carat Toothache,185813,
@@ -21620,7 +21620,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-05-20T00:40:03Z,Rap Saved Me (feat. Quavo),21 Savage,Without Warning,257490,
 2024-05-20T00:43:29Z,Sum 2 Prove,Lil Baby,My Turn,205701,
 2024-05-20T00:47:39Z,Party Monster,The Weeknd,Starboy,249169,
-2024-05-20T00:51:12Z,beibs in the trap,Travis Scott,Birds In The Trap Sing McKnight,213811,
+2024-05-20T00:51:12Z,beibs in the trap,Travis Scott,Birds In The Trap Sing McKnight,213811,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-05-20T00:54:24Z,7 Am Freestyle,Future,Future & Juice WRLD Present... WRLD ON DRUGS,191798,
 2024-05-20T08:39:06Z,Superhero (Heroes & Villains) [with Future & Chris Brown],Metro Boomin,HEROES & VILLAINS,145269,https://i.scdn.co/image/ab67616d00001e02c4fee55d7b51479627c31f89
 2024-05-20T08:40:25Z,WHATS POPPIN,Jack Harlow,Nail Tech,78888,
@@ -21691,7 +21691,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-05-20T22:58:56Z,SKELETONS,Travis Scott,ASTROWORLD,145588,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-05-20T23:02:43Z,Type Shit,Future,WE DON'T TRUST YOU,228266,https://i.scdn.co/image/ab67616d00001e02cec3fc072352b5f4f637d9fa
 2024-05-20T23:05:55Z,Wishing Well,Juice WRLD,Legends Never Die,194621,https://i.scdn.co/image/ab67616d00001e023e0698e4ae5ffb82a005aeeb
-2024-05-20T23:09:25Z,beibs in the trap,Travis Scott,Birds In The Trap Sing McKnight,213862,
+2024-05-20T23:09:25Z,beibs in the trap,Travis Scott,Birds In The Trap Sing McKnight,213862,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-05-20T23:13:01Z,"Go Off (with Lil Uzi Vert, Quavo & Travis Scott)",Lil Uzi Vert,Go Off,217560,
 2024-05-20T23:16:38Z,Chicago Freestyle (feat. Giveon),Drake,Dark Lane Demo Tapes,220487,
 2024-05-20T23:20:02Z,Sum 2 Prove,Lil Baby,My Turn,205760,
@@ -21889,7 +21889,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-05-24T01:44:31Z,The Light,Juice WRLD,The Light,172218,
 2024-05-24T01:47:14Z,THE SCOTTS,THE SCOTTS,THE SCOTTS,165977,
 2024-05-24T01:50:39Z,Nail Tech,Jack Harlow,Nail Tech,206385,
-2024-05-24T01:53:00Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,142774,
+2024-05-24T01:53:00Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,142774,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-05-24T08:39:11Z,Bank Account,21 Savage,Issa Album,231826,
 2024-05-24T08:42:08Z,Falling Down - Bonus Track,Lil Peep,"Come Over When You're Sober, Pt. 2",140275,
 2024-05-24T11:43:35Z,Lean Wit Me,Juice WRLD,Goodbye & Good Riddance,96722,https://i.scdn.co/image/ab67616d00001e02f7db43292a6a99b21b51d5b4
@@ -21899,7 +21899,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-05-24T12:00:02Z,Heartless,Kanye West,808s & Heartbreak,211000,
 2024-05-24T12:03:41Z,Watch (feat. Lil Uzi Vert & Kanye West),Travis Scott,Watch (feat. Lil Uzi Vert & Kanye West),217405,
 2024-05-24T12:06:23Z,Red Opps,21 Savage,Red Opps,163340,
-2024-05-24T13:13:37Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,143447,
+2024-05-24T13:13:37Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,143447,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-05-24T13:16:55Z,Ice Attack,Future,WE DON'T TRUST YOU,199253,https://i.scdn.co/image/ab67616d00001e02cec3fc072352b5f4f637d9fa
 2024-05-24T13:19:26Z,Pure Cocaine,Lil Baby,Street Gossip,154023,
 2024-05-24T13:22:18Z,Metro Spider (with Young Thug),Metro Boomin,HEROES & VILLAINS,174560,https://i.scdn.co/image/ab67616d00001e02c4fee55d7b51479627c31f89
@@ -21925,7 +21925,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-05-24T14:26:50Z,Pop Out (feat. Lil Tjay),Polo G,Die A Legend,166560,
 2024-05-24T14:29:49Z,Look Alive (feat. Drake),BlocBoy JB,Look Alive (feat. Drake),181263,
 2024-05-24T14:32:36Z,Way Out (feat. Big Sean),Jack Harlow,Thats What They All Say,168906,
-2024-05-24T14:36:08Z,beibs in the trap,Travis Scott,Birds In The Trap Sing McKnight,213862,
+2024-05-24T14:36:08Z,beibs in the trap,Travis Scott,Birds In The Trap Sing McKnight,213862,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-05-24T14:39:53Z,Wanted You (feat. Lil Uzi Vert),NAV,RECKLESS,228386,
 2024-05-24T14:43:07Z,Lemonade (feat. NAV),Internet Money,B4 The Storm,195428,
 2024-05-24T14:46:08Z,GO (feat. Juice WRLD),The Kid LAROI,GO (feat. Juice WRLD),183947,
@@ -22118,7 +22118,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-05-25T21:09:20Z,Money In The Grave (Drake ft. Rick Ross),Drake,The Best In The World Pack,205225,
 2024-05-25T21:13:10Z,Ain't Livin Right (feat. Gunna),Future,Future & Juice WRLD Present... WRLD ON DRUGS,229516,
 2024-05-25T21:16:42Z,INDUSTRY BABY (feat. Jack Harlow),Lil Nas X,MONTERO,212351,
-2024-05-25T21:21:28Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,286129,
+2024-05-25T21:21:28Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,286129,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-05-25T21:24:18Z,Cinderella,Future,WE DON'T TRUST YOU,169745,https://i.scdn.co/image/ab67616d00001e02cec3fc072352b5f4f637d9fa
 2024-05-25T21:27:11Z,Dark Queen,Lil Uzi Vert,Luv Is Rage 2,173382,
 2024-05-25T21:32:36Z,Wicked Games,The Weeknd,House Of Balloons,325229,
@@ -25509,7 +25509,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-07-26T08:43:57Z,Niagara Falls (Foot or 2) [with Travis Scott & 21 Savage],Metro Boomin,HEROES & VILLAINS,207306,https://i.scdn.co/image/ab67616d00001e02c4fee55d7b51479627c31f89
 2024-07-26T10:17:11Z,Bank Account,21 Savage,Issa Album,213480,
 2024-07-26T10:39:58Z,Conversations,Juice WRLD,Legends Never Die,156884,https://i.scdn.co/image/ab67616d00001e023e0698e4ae5ffb82a005aeeb
-2024-07-26T10:44:43Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,286235,
+2024-07-26T10:44:43Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,286235,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-07-26T10:50:46Z,5% TINT,Travis Scott,ASTROWORLD,123842,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2024-07-26T18:03:50Z,"Olá, Moça",Mc IG,Todo Mundo Odeia o IG,164138,
 2024-07-26T18:06:45Z,Vou Buscar,MC Hariel,Vou Buscar,178259,
@@ -26366,7 +26366,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-08-12T23:31:13Z,On BS,Drake,Her Loss,261528,
 2024-08-12T23:34:58Z,Hard Work Pays Off,Future,Future & Juice WRLD Present... WRLD ON DRUGS,224428,
 2024-08-12T23:37:50Z,Bacc Seat (feat. Ty Dolla $ign),Roddy Ricch,Please Excuse Me for Being Antisocial,172204,
-2024-08-12T23:42:36Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,286129,
+2024-08-12T23:42:36Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,286129,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-08-12T23:46:57Z,Laugh Now Cry Later (feat. Lil Durk),Drake,Laugh Now Cry Later (feat. Lil Durk),261423,
 2024-08-12T23:48:28Z,I Can't Save You (Interlude) [with Future & feat. Don Toliver],Metro Boomin,HEROES & VILLAINS,90670,https://i.scdn.co/image/ab67616d00001e02c4fee55d7b51479627c31f89
 2024-08-12T23:49:59Z,Formula,Labrinth,Euphoria (Original Score from the HBO Series),90658,
@@ -26417,7 +26417,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-08-13T02:22:25Z,What’s Next,Drake,Scary Hours 2,178067,
 2024-08-13T02:27:17Z,Fair Trade (with Travis Scott),Drake,Certified Lover Boy,291172,https://i.scdn.co/image/ab67616d00001e02cd945b4e3de57edd28481a3f
 2024-08-13T02:31:05Z,Held Me Down,NAV,Perfect Timing,227923,
-2024-08-13T02:34:38Z,beibs in the trap,Travis Scott,Birds In The Trap Sing McKnight,213811,
+2024-08-13T02:34:38Z,beibs in the trap,Travis Scott,Birds In The Trap Sing McKnight,213811,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-08-13T02:37:55Z,Smile (with The Weeknd),Juice WRLD,Legends Never Die,196062,https://i.scdn.co/image/ab67616d00001e023e0698e4ae5ffb82a005aeeb
 2024-08-13T02:40:40Z,All Girls Are The Same,Juice WRLD,Goodbye & Good Riddance,165818,https://i.scdn.co/image/ab67616d00001e02f7db43292a6a99b21b51d5b4
 2024-08-13T02:43:55Z,ball w/o you,21 Savage,i am > i was,194985,
@@ -26884,8 +26884,8 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-08-20T21:21:37Z,LOOOVE (feat. Kid Cudi),Travis Scott,UTOPIA,226715,https://i.scdn.co/image/ab67616d00001e0204481c826dd292e5e4983b3f
 2024-08-20T21:25:05Z,No Friends In The Industry,Drake,Certified Lover Boy,204346,
 2024-08-20T21:27:52Z,Piss On Your Grave (feat. Kanye West),Travis Scott,Rodeo,166320,https://i.scdn.co/image/ab67616d00001e02f8000675abb4d2d1f4543fc4
-2024-08-20T21:35:01Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,194100,
-2024-08-20T22:34:15Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,92135,
+2024-08-20T21:35:01Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,194100,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
+2024-08-20T22:34:15Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,92135,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-08-20T22:36:53Z,Toosie Slide,Drake,Dark Lane Demo Tapes,156689,
 2024-08-20T22:44:36Z,Money Trees,Kendrick Lamar,"good kid, m.A.A.d city",459458,
 2024-08-20T22:50:43Z,Cigarettes,Juice WRLD,Fighting Demons,355860,
@@ -27264,7 +27264,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-08-27T23:00:43Z,Numb,21 Savage,Issa Album,271306,
 2024-08-27T23:03:07Z,Fantasy,Bazzi,COSMIC,148229,
 2024-08-27T23:07:05Z,Hurricane,Kanye West,Hurricane,238182,
-2024-08-27T23:11:48Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,286235,
+2024-08-27T23:11:48Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,286235,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-08-27T23:12:55Z,Neon Guts (feat. Pharrell Williams),Lil Uzi Vert,Luv Is Rage 2,64629,
 2024-08-27T23:16:19Z,Neon Guts (feat. Pharrell Williams),Lil Uzi Vert,Luv Is Rage 2,195162,
 2024-08-27T23:21:35Z,Rap Saved Me (feat. Quavo),21 Savage,Without Warning,179841,
@@ -27354,7 +27354,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-08-29T01:06:19Z,MAFIA,Travis Scott,ESCAPE PLAN / MAFIA,240000,
 2024-08-29T01:09:02Z,Yacht Club (feat. Juice WRLD),Lil Yachty,Nuthin' 2 Prove,166343,
 2024-08-29T01:11:55Z,HIGHEST IN THE ROOM,Travis Scott,HIGHEST IN THE ROOM,175720,https://i.scdn.co/image/ab67616d00001e02cc7bfe087a97a09f54c92b28
-2024-08-29T01:15:26Z,beibs in the trap,Travis Scott,Birds In The Trap Sing McKnight,213863,
+2024-08-29T01:15:26Z,beibs in the trap,Travis Scott,Birds In The Trap Sing McKnight,213863,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-08-29T01:19:11Z,"WHATS POPPIN (feat. DaBaby, Tory Lanez & Lil Wayne) - Remix",Jack Harlow,"WHATS POPPIN (feat. DaBaby, Tory Lanez & Lil Wayne)",227478,
 2024-08-29T01:21:56Z,After Party,Don Toliver,Heaven Or Hell,167915,
 2024-08-29T01:24:53Z,CAROUSEL,Travis Scott,ASTROWORLD,180182,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
@@ -27528,7 +27528,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-08-30T05:23:40Z,Scared of the Dark (feat. XXXTENTACION),Lil Wayne,Spider-Man: Into the Spider-Verse,233000,
 2024-08-30T05:27:20Z,TOPIA TWINS (feat. Rob49 & 21 Savage),Travis Scott,UTOPIA,223173,https://i.scdn.co/image/ab67616d00001e0204481c826dd292e5e4983b3f
 2024-08-30T05:30:50Z,MIDDLE CHILD,J. Cole,MIDDLE CHILD,213593,
-2024-08-30T05:35:34Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,286235,
+2024-08-30T05:35:34Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,286235,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-08-30T05:39:46Z,Zombies,Travis Scott,DAYS BEFORE RODEO,254092,
 2024-08-30T05:43:51Z,Empty,Juice WRLD,Death Race For Love,248431,
 2024-08-30T05:47:02Z,Jesus Walks,Kanye West,The College Dropout,193733,https://i.scdn.co/image/ab67616d00001e0225b055377757b3cdd6f26b78
@@ -27731,7 +27731,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-08-31T18:34:27Z,Legends,Juice WRLD,Legends,191784,
 2024-08-31T18:38:03Z,Save Your Tears,The Weeknd,After Hours,215587,
 2024-08-31T18:41:22Z,God's Plan,Drake,Scorpion,198741,https://i.scdn.co/image/ab67616d00001e02f907de96b9a4fbc04accc0d5
-2024-08-31T18:44:55Z,beibs in the trap,Travis Scott,Birds In The Trap Sing McKnight,213811,
+2024-08-31T18:44:55Z,beibs in the trap,Travis Scott,Birds In The Trap Sing McKnight,213811,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-08-31T18:49:04Z,Skandalouz (ft. Nate Dogg),2Pac,All Eyez On Me,248644,
 2024-08-31T18:51:51Z,All The Money (with Gunna) [Bonus],Metro Boomin,HEROES & VILLAINS,166837,
 2024-08-31T18:54:16Z,Back On,Quality Control,Quality Control: Control The Streets Volume 2,145213,
@@ -30696,7 +30696,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-10-04T03:53:26Z,GOD'S COUNTRY,Travis Scott,UTOPIA,127952,https://i.scdn.co/image/ab67616d00001e0204481c826dd292e5e4983b3f
 2024-10-04T03:57:57Z,Backyard,Travis Scott,DAYS BEFORE RODEO,270372,
 2024-10-04T04:01:16Z,Wolves (feat. Post Malone),Big Sean,Detroit 2,199702,
-2024-10-04T04:06:02Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,286129,
+2024-10-04T04:06:02Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,286129,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-10-04T04:09:38Z,Circles,Post Malone,Hollywood's Bleeding,215268,
 2024-10-04T04:12:36Z,What’s Next,Drake,Scary Hours 2,178067,
 2024-10-04T04:15:58Z,Feeling,Juice WRLD,Death Race For Love,201890,
@@ -31072,7 +31072,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-10-07T21:45:30Z,GOD'S COUNTRY,Travis Scott,UTOPIA,127991,https://i.scdn.co/image/ab67616d00001e0204481c826dd292e5e4983b3f
 2024-10-07T21:49:57Z,Backyard,Travis Scott,DAYS BEFORE RODEO,270441,
 2024-10-07T21:53:14Z,Wolves (feat. Post Malone),Big Sean,Detroit 2,199758,
-2024-10-07T21:57:57Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,286235,
+2024-10-07T21:57:57Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,286235,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-10-07T22:01:30Z,Circles,Post Malone,Hollywood's Bleeding,215280,
 2024-10-07T22:04:25Z,What’s Next,Drake,Scary Hours 2,178153,
 2024-10-07T22:10:19Z,Feeling,Juice WRLD,Death Race For Love,356694,
@@ -31295,7 +31295,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-10-12T20:34:06Z,Money Longer,Lil Uzi Vert,Lil Uzi Vert vs. The World,198944,
 2024-10-12T20:37:29Z,Feeling,Juice WRLD,Death Race For Love,201920,
 2024-10-12T20:41:16Z,coordinate,Travis Scott,Birds In The Trap Sing McKnight,226397,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
-2024-10-12T20:46:02Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,286235,
+2024-10-12T20:46:02Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,286235,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2024-10-12T20:49:35Z,Terapia,Mc Kevin,Terapia,212166,https://i.scdn.co/image/ab67616d00001e0230221d7fa0f07da1198dad93
 2024-10-12T20:53:17Z,Conexões de Máfia (feat. Rich The Kid),Matuê,Conexões de Máfia (feat. Rich The Kid),221538,
 2024-10-12T20:57:58Z,Hot (Remix) [feat. Gunna and Travis Scott],Young Thug,Hot (Remix) [feat. Gunna and Travis Scott],279906,https://i.scdn.co/image/ab67616d00001e02ca6f324c3d115c09ef657687
@@ -37899,7 +37899,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-04-11T23:04:23Z,On My Own,Jaden,ERYS,293103,
 2025-04-11T23:08:03Z,What's Up Danger (with Black Caviar),Blackway,Spider-Man: Into the Spider-Verse,222306,
 2025-04-11T23:11:41Z,Day 'N' Nite (Nightmare),Kid Cudi,Man On The Moon: The End Of Day,221240,
-2025-04-11T23:16:24Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,286235,
+2025-04-11T23:16:24Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,286235,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2025-04-11T23:21:46Z,Reborn,KIDS SEE GHOSTS,KIDS SEE GHOSTS,323680,
 2025-04-11T23:25:51Z,Kids See Ghosts,KIDS SEE GHOSTS,KIDS SEE GHOSTS,245098,
 2025-04-11T23:29:11Z,Old English,King Chip,44108,202684,
@@ -51618,7 +51618,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-06-13T17:55:43Z,Hate The Other Side (with Marshmello & The Kid Laroi),Juice WRLD,Legends Never Die,160212,https://i.scdn.co/image/ab67616d00001e023e0698e4ae5ffb82a005aeeb
 2026-06-13T17:57:18Z,BAD!,XXXTENTACION,SKINS,94246,
 2026-06-13T18:01:33Z,Immortal,21 Savage,Immortal,254723,
-2026-06-13T18:06:20Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,286236,
+2026-06-13T18:06:20Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,286236,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2026-06-13T18:09:03Z,End Of The Road,Juice WRLD,Goodbye & Good Riddance,162981,https://i.scdn.co/image/ab67616d00001e02f7db43292a6a99b21b51d5b4
 2026-06-13T18:12:46Z,HYAENA,Travis Scott,UTOPIA,222085,https://i.scdn.co/image/ab67616d00001e0204481c826dd292e5e4983b3f
 2026-06-13T18:15:41Z,Blastoff (feat. Juice WRLD),Internet Money,B4 The Storm,174730,
@@ -51740,7 +51740,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-06-15T02:21:23Z,Heartless (feat. Mustard),Polo G,THE GOAT,204000,
 2026-06-15T02:22:54Z,I Can't Save You (Interlude) [with Future & feat. Don Toliver],Metro Boomin,HEROES & VILLAINS,90720,https://i.scdn.co/image/ab67616d00001e02c4fee55d7b51479627c31f89
 2026-06-15T02:25:48Z,I Want It,Juice WRLD,Legends Never Die,173114,https://i.scdn.co/image/ab67616d00001e023e0698e4ae5ffb82a005aeeb
-2026-06-15T02:30:15Z,beibs in the trap,Travis Scott,Birds In The Trap Sing McKnight,213863,
+2026-06-15T02:30:15Z,beibs in the trap,Travis Scott,Birds In The Trap Sing McKnight,213863,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2026-06-15T02:32:41Z,Drip Too Hard (Lil Baby & Gunna),Lil Baby,Drip Harder,145543,
 2026-06-15T02:37:56Z,TIL FURTHER NOTICE (feat. James Blake & 21 Savage),Travis Scott,UTOPIA,314836,https://i.scdn.co/image/ab67616d00001e0204481c826dd292e5e4983b3f
 2026-06-15T02:44:03Z,Celebrate (with Offset),Juice WRLD,The Party Never Ends 2.0,180065,
@@ -52274,7 +52274,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-06-30T09:52:43Z,Stay High,Juice WRLD,Legends Never Die,168685,
 2026-06-30T09:55:31Z,After Party,Don Toliver,Heaven Or Hell,167916,
 2026-06-30T09:58:58Z,Nail Tech,Jack Harlow,Come Home The Kids Miss You,206385,
-2026-06-30T10:03:44Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,286236,
+2026-06-30T10:03:44Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,286236,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2026-06-30T10:07:00Z,Champion (feat. Travis Scott),NAV,RECKLESS,195053,
 2026-06-30T10:10:42Z,The Way Life Goes (feat. Oh Wonder),Lil Uzi Vert,Luv Is Rage 2,221747,
 2026-06-30T17:52:31Z,Every Season,Roddy Ricch,Feed Tha Streets II,67222,
@@ -52353,7 +52353,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-07-03T10:10:50Z,TIL FURTHER NOTICE (feat. James Blake & 21 Savage),Travis Scott,UTOPIA,314836,https://i.scdn.co/image/ab67616d00001e0204481c826dd292e5e4983b3f
 2026-07-03T17:41:03Z,Zombies,Travis Scott,DAYS BEFORE RODEO,254092,
 2026-07-03T17:44:29Z,Sum 2 Prove,Lil Baby,My Turn,205760,
-2026-07-03T17:48:03Z,beibs in the trap,Travis Scott,Birds In The Trap Sing McKnight,213863,
+2026-07-03T17:48:03Z,beibs in the trap,Travis Scott,Birds In The Trap Sing McKnight,213863,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2026-07-03T17:52:25Z,On BS,Drake,Her Loss,261544,
 2026-07-03T17:56:15Z,That’s It,Future,Pluto x Baby Pluto,228796,
 2026-07-03T19:10:57Z,the ends,Travis Scott,Birds In The Trap Sing McKnight,102697,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
@@ -61945,3 +61945,8 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-12-14T17:41:11.920Z,Slow Down (feat. Jorja Smith) - Vintage Culture & Slow Motion Remix,"Maverick Sabre, Jorja Smith, Vintage Culture, Slow Motion",Slow Down (feat. Jorja Smith) [Vintage Culture & Slow Motion Remix],181306,https://i.scdn.co/image/ab67616d00001e02fb6906ff39ee5ec9f230e05d
 2026-12-14T17:45:44.877Z,way back,Travis Scott,Birds In The Trap Sing McKnight,272500,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
 2026-12-14T17:49:31.267Z,coordinate,Travis Scott,Birds In The Trap Sing McKnight,226397,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
+2026-12-14T22:37:28.327Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,286235,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
+2026-12-14T22:38:24.869Z,A Horse with No Name,"America, George Martin",America,252239,https://i.scdn.co/image/ab67616d00001e02cc2ef2810c85fde8ec60cbc4
+2026-12-14T22:38:24.910Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,286235,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
+2026-12-14T22:43:43.393Z,through the late night,Travis Scott,Birds In The Trap Sing McKnight,286235,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
+2026-12-14T22:47:17.219Z,beibs in the trap,Travis Scott,Birds In The Trap Sing McKnight,213863,https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53
