@@ -112,7 +112,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2019-11-02T20:25:52Z,7/4 Shoreline,Broken Social Scene,Broken Social Scene,295655,
 2019-11-02T20:28:27Z,The Denial Twist,The White Stripes,Get Behind Me Satan,155760,
 2019-11-02T20:33:14Z,Giving Up The Gun,Vampire Weekend,Contra,286160,
-2019-11-02T20:38:04Z,Electric Feel,MGMT,Oracular Spectacular,229640,
+2019-11-02T20:38:04Z,Electric Feel,MGMT,Oracular Spectacular,229640,https://i.scdn.co/image/ab67616d00001e02abdf7749aeb5229dbf305f03
 2019-11-02T20:43:36Z,Halfway Home,TV On The Radio,Dear Science,331693,
 2019-11-02T20:47:03Z,Miss Murder,AFI,DECEMBERUNDERGROUND,206587,
 2019-11-02T20:52:21Z,Weird Fishes/ Arpeggi,Radiohead,In Rainbows,318187,
@@ -261,7 +261,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2020-04-27T17:04:59Z,7/4 Shoreline,Broken Social Scene,Broken Social Scene,295655,
 2020-04-27T17:07:35Z,The Denial Twist,The White Stripes,Get Behind Me Satan,155760,
 2020-04-27T17:12:22Z,Giving Up The Gun,Vampire Weekend,Contra,286160,
-2020-04-27T17:17:20Z,Electric Feel,MGMT,Oracular Spectacular,229640,
+2020-04-27T17:17:20Z,Electric Feel,MGMT,Oracular Spectacular,229640,https://i.scdn.co/image/ab67616d00001e02abdf7749aeb5229dbf305f03
 2020-04-27T17:22:52Z,Halfway Home,TV On The Radio,Dear Science,331693,
 2020-04-27T17:26:18Z,Miss Murder,AFI,DECEMBERUNDERGROUND,206587,
 2020-04-27T17:31:36Z,Weird Fishes/ Arpeggi,Radiohead,In Rainbows,318187,
@@ -384,7 +384,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2020-06-06T02:38:32Z,Dawn Of The Dead,"Does It Offend You, Yeah?",You Have No Idea What You're Getting Yourself Into,207653,
 2020-06-06T02:42:56Z,Take a Walk,Passion Pit,Gossamer,264493,
 2020-06-06T02:47:01Z,Somebody That I Used To Know,Gotye,Making Mirrors,244885,
-2020-06-06T02:50:51Z,Electric Feel,MGMT,Oracular Spectacular,229640,
+2020-06-06T02:50:51Z,Electric Feel,MGMT,Oracular Spectacular,229640,https://i.scdn.co/image/ab67616d00001e02abdf7749aeb5229dbf305f03
 2020-06-06T02:55:34Z,Dog Days Are Over,Florence + The Machine,Lungs,252819,
 2020-06-06T02:59:36Z,Lisztomania,Phoenix,Wolfgang Amadeus Phoenix,241547,
 2020-06-06T03:04:45Z,Stars And Sons,Broken Social Scene,You Forgot It In People,308947,
@@ -573,7 +573,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2020-06-08T22:19:05Z,Wasted,Kasabian,For Crying Out Loud (Deluxe),247171,
 2020-06-08T22:23:11Z,Somebody That I Used To Know,Gotye,Making Mirrors,244681,
 2020-06-08T22:23:11Z,Somebody That I Used To Know,Gotye,Making Mirrors,244681,
-2020-06-08T22:27:10Z,Electric Feel,MGMT,Oracular Spectacular,229432,
+2020-06-08T22:27:10Z,Electric Feel,MGMT,Oracular Spectacular,229432,https://i.scdn.co/image/ab67616d00001e02abdf7749aeb5229dbf305f03
 2020-06-08T22:30:38Z,Dawn Of The Dead,"Does It Offend You, Yeah?",You Have No Idea What You're Getting Yourself Into,207654,
 2020-06-08T22:30:38Z,Dawn Of The Dead,"Does It Offend You, Yeah?",You Have No Idea What You're Getting Yourself Into,207654,
 2020-06-08T22:34:42Z,Lisztomania,Phoenix,Wolfgang Amadeus Phoenix,241181,
@@ -643,7 +643,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2020-08-05T04:45:00Z,Sleepyhead,Passion Pit,Manners,174760,
 2020-08-05T04:49:13Z,Mr. Brightside,The Killers,Hot Fuss,222107,
 2020-08-05T04:54:26Z,Careful You,TV On The Radio,Seeds,312241,
-2020-08-05T04:58:15Z,Electric Feel,MGMT,Oracular Spectacular,229640,
+2020-08-05T04:58:15Z,Electric Feel,MGMT,Oracular Spectacular,229640,https://i.scdn.co/image/ab67616d00001e02abdf7749aeb5229dbf305f03
 2020-08-05T05:01:19Z,Soma,The Strokes,Is This It,153933,
 2020-08-05T05:05:56Z,Young Folks,Peter Bjorn and John,Writer's Block,276693,
 2020-08-09T23:07:28Z,Giving Up The Gun,Vampire Weekend,Contra,30081,
@@ -656,7 +656,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2020-08-13T20:45:03Z,Warriors,Imagine Dragons,Smoke + Mirrors,171040,
 2020-08-13T20:49:27Z,Take a Walk,Passion Pit,Gossamer,264493,
 2020-08-13T22:17:36Z,Hounds of Love,The Futureheads,The Futureheads,58237,
-2020-08-13T22:21:27Z,Electric Feel,MGMT,Oracular Spectacular,229640,
+2020-08-13T22:21:27Z,Electric Feel,MGMT,Oracular Spectacular,229640,https://i.scdn.co/image/ab67616d00001e02abdf7749aeb5229dbf305f03
 2020-08-13T22:24:16Z,From The Night,Stars,No One Is Lost,168420,
 2020-08-13T22:28:35Z,Girls & Boys,Blur,Blur: The Best Of,259387,
 2020-08-13T22:31:41Z,Evening Sun,The Strokes,First Impressions Of Earth,186000,
@@ -889,8 +889,8 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2020-09-15T21:33:17Z,Stars And Sons,Broken Social Scene,You Forgot It In People,308948,
 2020-09-15T21:36:07Z,Bag of Hammers,Thao,We Brave Bee Stings and All,169467,
 2020-09-15T21:36:08Z,Bag of Hammers,Thao,We Brave Bee Stings and All,169467,
-2020-09-15T21:39:58Z,Electric Feel,MGMT,Oracular Spectacular,229446,
-2020-09-15T21:39:58Z,Electric Feel,MGMT,Oracular Spectacular,229446,
+2020-09-15T21:39:58Z,Electric Feel,MGMT,Oracular Spectacular,229446,https://i.scdn.co/image/ab67616d00001e02abdf7749aeb5229dbf305f03
+2020-09-15T21:39:58Z,Electric Feel,MGMT,Oracular Spectacular,229446,https://i.scdn.co/image/ab67616d00001e02abdf7749aeb5229dbf305f03
 2020-09-15T21:43:54Z,I Summon You,Spoon,Gimme Fiction,235436,
 2020-09-15T21:46:36Z,Little Games,The Colourist,Lido,161938,
 2020-09-15T21:46:36Z,Little Games,The Colourist,Lido,161938,
@@ -2726,7 +2726,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2021-03-13T04:55:54Z,Reign Fall,Midnight To Monaco,Reign Fall,208080,
 2021-03-13T04:59:45Z,Generous,Olivia Holt,Generous,230385,
 2021-03-13T05:04:10Z,Bad Blood,Ryan Adams,1989,235120,
-2021-03-13T05:08:00Z,Dancing Queen,ABBA,Arrival,230400,
+2021-03-13T05:08:00Z,Dancing Queen,ABBA,Arrival,230400,https://i.scdn.co/image/ab67616d00001e0270f7a1b35d5165c85b95a0e0
 2021-03-13T05:11:21Z,Get Ugly,Jason Derulo,Get Ugly,200492,
 2021-03-13T05:14:46Z,Good For Me,Giorgio Moroder,Good For Me,205147,
 2021-03-13T05:19:03Z,Hold My Hand,Jess Glynne,Hold My Hand,227344,
@@ -18080,7 +18080,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-04-10T14:46:11Z,I Want to Know What Love Is - 1999 Remaster,Foreigner,Agent Provocateur,105913,
 2024-04-10T14:46:50Z,Everybody Wants To Rule The World,Tears For Fears,Songs From The Big Chair,38960,
 2024-04-10T14:50:29Z,T.N.T.,AC/DC,High Voltage,214666,
-2024-04-10T14:52:12Z,Dancing Queen,ABBA,Arrival,81200,
+2024-04-10T14:52:12Z,Dancing Queen,ABBA,Arrival,81200,https://i.scdn.co/image/ab67616d00001e0270f7a1b35d5165c85b95a0e0
 2024-04-10T14:56:45Z,Maneater,Daryl Hall & John Oates,H2O,273173,
 2024-04-10T14:59:53Z,You Make My Dreams (Come True),Daryl Hall & John Oates,Voices,190626,
 2024-04-10T15:04:04Z,Every Breath You Take,The Police,Synchronicity - Remastered 2003,253920,
@@ -30947,9 +30947,9 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-10-06T04:32:08Z,Sign of the Times,Harry Styles,Harry Styles,324325,
 2024-10-06T04:34:30Z,We Found Love,Rihanna,Talk That Talk,141259,
 2024-10-06T04:37:47Z,Problem,Ariana Grande,My Everything - Deluxe,193644,
-2024-10-06T04:43:40Z,Last Night (feat. Keyshia Cole),Diddy,Press Play,352414,
+2024-10-06T04:43:40Z,Last Night (feat. Keyshia Cole),Diddy,Press Play,352414,https://i.scdn.co/image/ab67616d00001e0260c99c564024a5432e81eb5f
 2024-10-06T04:48:26Z,That's My Girl,Fifth Harmony,7/27,202012,
-2024-10-06T04:51:33Z,Promiscuous,Nelly Furtado,Loose,187539,
+2024-10-06T04:51:33Z,Promiscuous,Nelly Furtado,Loose,187539,https://i.scdn.co/image/ab67616d00001e02a6f439c8957170652f9410e2
 2024-10-06T04:53:53Z,Don't Start Now,Dua Lipa,Future Nostalgia,139929,
 2024-10-06T04:56:14Z,George Floyd,Jon Jupiter,George Floyd,139922,
 2024-10-06T04:57:10Z,"Bump, Bump, Bump (feat. P. Diddy)",B2K,Pandemonium!,56839,
@@ -31764,8 +31764,8 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-10-21T20:04:19Z,Chicago Freestyle (feat. Giveon),Drake,Dark Lane Demo Tapes,220487,
 2024-10-21T20:10:34Z,Around Me (feat. Don Toliver),Metro Boomin,HEROES & VILLAINS,363972,https://i.scdn.co/image/ab67616d00001e02c4fee55d7b51479627c31f89
 2024-10-21T20:17:18Z,Sum 2 Prove,Lil Baby,My Turn,196126,
-2024-10-21T22:54:56Z,Last Night (feat. Keyshia Cole),Diddy,Press Play,127560,
-2024-10-22T01:37:11Z,Last Night (feat. Keyshia Cole),Diddy,Press Play,149442,
+2024-10-21T22:54:56Z,Last Night (feat. Keyshia Cole),Diddy,Press Play,127560,https://i.scdn.co/image/ab67616d00001e0260c99c564024a5432e81eb5f
+2024-10-22T01:37:11Z,Last Night (feat. Keyshia Cole),Diddy,Press Play,149442,https://i.scdn.co/image/ab67616d00001e0260c99c564024a5432e81eb5f
 2024-10-22T01:37:55Z,LAST NIGHT VERSÃO BH,DJ BIEL PRADO,LAST NIGHT VERSÃO BH,44764,
 2024-10-22T01:48:09Z,Sky,Playboi Carti,Whole Lotta Red,221404,
 2024-10-22T01:48:50Z,Mtg Last Night,Mello DJ,Mtg Last Night,39945,
@@ -32033,7 +32033,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-10-30T16:28:48Z,Runaway,Bon Jovi,Bon Jovi,230666,
 2024-10-30T16:32:59Z,Eye of the Tiger,Survivor,Eye Of The Tiger,243773,
 2024-10-30T19:37:01Z,Dude (Looks Like A Lady),Aerosmith,Permanent Vacation,68464,
-2024-10-30T19:41:13Z,Last Night (feat. Keyshia Cole),Diddy,Press Play,251582,
+2024-10-30T19:41:13Z,Last Night (feat. Keyshia Cole),Diddy,Press Play,251582,https://i.scdn.co/image/ab67616d00001e0260c99c564024a5432e81eb5f
 2024-10-30T19:45:26Z,Cartel do 900,DJ 900,Cartel do 900,222114,https://i.scdn.co/image/ab67616d00001e029ef063df41ef26d6639dc178
 2024-10-30T19:49:29Z,Migo ou Vida?,Mc IG,Migo ou Vida?,242552,
 2024-10-30T19:51:06Z,Saint Laurent,Lil Kid 777,Saint Laurent,94319,
@@ -34204,7 +34204,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-12-13T04:22:46Z,Animals,Maroon 5,V,231013,
 2024-12-13T04:27:11Z,A Sky Full of Stars,Coldplay,Ghost Stories,267866,
 2024-12-13T04:30:42Z,Can't Feel My Face,The Weeknd,Beauty Behind The Madness,213520,
-2024-12-13T04:35:07Z,Nothin' on You (feat. Bruno Mars),B.o.B,B.o.B Presents: The Adventures of Bobby Ray,268320,
+2024-12-13T04:35:07Z,Nothin' on You (feat. Bruno Mars),B.o.B,B.o.B Presents: The Adventures of Bobby Ray,268320,https://i.scdn.co/image/ab67616d00001e02caa23612279c2d059a0d3a82
 2024-12-13T04:39:06Z,Leave The Door Open,Bruno Mars,An Evening With Silk Sonic,242096,
 2024-12-13T04:41:54Z,Dancing With A Stranger (with Normani),Sam Smith,Love Goes,171029,
 2024-12-13T04:45:13Z,"Moves Like Jagger - Studio Recording From ""The Voice"" Performance",Maroon 5,Hands All Over,201493,
@@ -34259,7 +34259,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-12-13T18:27:45Z,It Will Rain,Bruno Mars,It Will Rain,257720,
 2024-12-13T18:32:04Z,Wayfaring Stranger,Ashley Johnson,The Last of Us Part II: Covers and Rarities,261972,
 2024-12-13T19:03:20Z,Love The Way You Lie,Eminem,Recovery,263373,
-2024-12-13T19:07:49Z,Where Is The Love?,Black Eyed Peas,Elephunk,272533,
+2024-12-13T19:07:49Z,Where Is The Love?,Black Eyed Peas,Elephunk,272533,https://i.scdn.co/image/ab67616d00001e025db09bde92cc685403d7068f
 2024-12-13T19:11:21Z,Happier,Marshmello,Happier,214289,
 2024-12-13T19:14:33Z,Sure Thing,Miguel,All I Want Is You,195373,
 2024-12-13T19:35:36Z,Smokin Out The Window,Bruno Mars,An Evening With Silk Sonic,197442,
@@ -36682,7 +36682,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-03-12T00:19:16Z,Boom Boom Pow,Black Eyed Peas,THE E.N.D. (THE ENERGY NEVER DIES),251440,
 2025-03-12T00:22:46Z,Don't You Worry Child - Radio Edit,Swedish House Mafia,Don't You Worry Child,212862,
 2025-03-12T00:31:49Z,So Sick,Ne-Yo,In My Own Words,207186,
-2025-03-12T00:36:18Z,Where Is The Love?,Black Eyed Peas,Elephunk,272533,
+2025-03-12T00:36:18Z,Where Is The Love?,Black Eyed Peas,Elephunk,272533,https://i.scdn.co/image/ab67616d00001e025db09bde92cc685403d7068f
 2025-03-12T00:40:10Z,Hey Baby (Drop It to the Floor) (feat. T-Pain),Pitbull,Planet Pit (Deluxe Version),234453,
 2025-03-12T00:44:05Z,Hotel Room Service,Pitbull,Pitbull Starring In Rebelution,237600,https://i.scdn.co/image/ab67616d00001e02a511f69870fa68e7ba78c099
 2025-03-12T10:02:15Z,Tá Facin,Mc IG,Ninguém Tá Puro!,406686,https://i.scdn.co/image/ab67616d00001e028300cdbeea20648d9f664823
@@ -36778,7 +36778,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-03-17T21:00:07Z,Don't Worry (with Ray Dalton) - Radio Edit,Madcon,Don't Worry (feat. Ray Dalton),220353,
 2025-03-17T21:03:46Z,Trap Queen,Fetty Wap,Fetty Wap,222093,
 2025-03-17T21:07:37Z,Cold (feat. Future),Maroon 5,Red Pill Blues,234308,
-2025-03-17T21:11:37Z,Promiscuous,Nelly Furtado,Loose,242293,
+2025-03-17T21:11:37Z,Promiscuous,Nelly Furtado,Loose,242293,https://i.scdn.co/image/ab67616d00001e02a6f439c8957170652f9410e2
 2025-03-17T21:15:43Z,Stereo Love - Original,Edward Maya,Stereo Love,248666,
 2025-03-17T21:18:11Z,Moon Rock,Huncho Jack,"Huncho Jack, Jack Huncho",151183,
 2025-03-17T21:22:20Z,Where U From,Huncho Jack,"Huncho Jack, Jack Huncho",250968,
@@ -36948,7 +36948,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-03-24T14:19:48Z,Se o Mundo Acabar Amanhã,Mc Kako,Coisas Que Eu Já Devia Ter Dito Há Um Tempo,228837,
 2025-03-24T14:22:28Z,Vive Esse Momento,MC LUUKY,Menor do Desacato,159367,
 2025-03-24T18:16:54Z,Gimme! Gimme! Gimme! (A Man After Midnight),ABBA,Voulez-Vous,323781,https://i.scdn.co/image/ab67616d00001e02aa22899360d8ba6704732dec
-2025-03-24T18:20:42Z,Dancing Queen,ABBA,Arrival,230400,
+2025-03-24T18:20:42Z,Dancing Queen,ABBA,Arrival,230400,https://i.scdn.co/image/ab67616d00001e0270f7a1b35d5165c85b95a0e0
 2025-03-24T18:25:26Z,Zóio De Lula,Charlie Brown Jr.,"Preço Curto, Prazo Longo",252226,
 2025-03-24T18:34:55Z,"Dias De Luta, Dias De Gloria",Charlie Brown Jr.,Imunidade Musical,122929,
 2025-03-24T18:39:06Z,Zóio De Lula,Charlie Brown Jr.,"Preço Curto, Prazo Longo",252226,
@@ -37037,7 +37037,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-03-26T19:41:30Z,Don't Worry (with Ray Dalton) - Radio Edit,Madcon,Don't Worry (feat. Ray Dalton),214789,
 2025-03-26T19:45:10Z,Trap Queen,Fetty Wap,Fetty Wap,222093,
 2025-03-26T19:49:01Z,Cold (feat. Future),Maroon 5,Red Pill Blues,234308,
-2025-03-26T19:53:01Z,Promiscuous,Nelly Furtado,Loose,242293,
+2025-03-26T19:53:01Z,Promiscuous,Nelly Furtado,Loose,242293,https://i.scdn.co/image/ab67616d00001e02a6f439c8957170652f9410e2
 2025-03-26T19:57:06Z,Stereo Love - Original,Edward Maya,Stereo Love,248666,
 2025-03-26T20:02:26Z,Lose Yourself,Eminem,Just Lose It,322226,
 2025-03-26T20:06:23Z,Only Girl (In The World),Rihanna,Loud,235493,
@@ -40610,9 +40610,9 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-06-29T01:04:25Z,TiK ToK,Kesha,Animal (Expanded Edition),199562,
 2025-06-29T01:08:08Z,"Feels (feat. Pharrell Williams, Katy Perry & Big Sean)",Calvin Harris,Funk Wav Bounces Vol.1,223253,
 2025-06-29T01:11:48Z,Just Can’t Get Enough,Black Eyed Peas,The Beginning,219401,https://i.scdn.co/image/ab67616d00001e029efc623f9c64c8efb583b186
-2025-06-29T01:16:15Z,Nothin' on You (feat. Bruno Mars),B.o.B,B.o.B Presents: The Adventures of Bobby Ray,267182,
+2025-06-29T01:16:15Z,Nothin' on You (feat. Bruno Mars),B.o.B,B.o.B Presents: The Adventures of Bobby Ray,267182,https://i.scdn.co/image/ab67616d00001e02caa23612279c2d059a0d3a82
 2025-06-29T01:20:04Z,Time of Our Lives,Pitbull,Globalization,229293,
-2025-06-29T01:24:14Z,Yeah! (feat. Lil Jon & Ludacris),USHER,Confessions (Expanded Edition),250243,
+2025-06-29T01:24:14Z,Yeah! (feat. Lil Jon & Ludacris),USHER,Confessions (Expanded Edition),250243,https://i.scdn.co/image/ab67616d00001e02365b3fb800c19f7ff72602da
 2025-06-29T01:28:21Z,Good Feeling,Flo Rida,Wild Ones,247120,
 2025-06-29T01:32:04Z,Summer,Calvin Harris,Motion,222405,
 2025-06-29T01:34:50Z,Light It Up (feat. Nyla & Fuse ODG) [Remix],Major Lazer,Peace Is The Mission : Extended,166036,
@@ -40699,7 +40699,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-07-04T23:18:30Z,Don't Worry (with Ray Dalton) - Radio Edit,Madcon,Don't Worry (feat. Ray Dalton),214772,
 2025-07-04T23:23:35Z,Lady - Hear Me Tonight,Modjo,Modjo,304801,
 2025-07-04T23:27:16Z,A Boca Dela,Mc Kevin,A Boca Dela,209036,
-2025-07-04T23:31:43Z,Nothin' on You (feat. Bruno Mars),B.o.B,B.o.B Presents: The Adventures of Bobby Ray,267182,
+2025-07-04T23:31:43Z,Nothin' on You (feat. Bruno Mars),B.o.B,B.o.B Presents: The Adventures of Bobby Ray,267182,https://i.scdn.co/image/ab67616d00001e02caa23612279c2d059a0d3a82
 2025-07-04T23:35:34Z,Last Friday Night (T.G.I.F.),Katy Perry,Teenage Dream,230729,
 2025-07-04T23:39:21Z,Outside (feat. Ellie Goulding),Calvin Harris,Motion,227174,
 2025-07-04T23:43:33Z,Give Me Everything (feat. Nayer),Pitbull,Planet Pit (Deluxe Version),252220,https://i.scdn.co/image/ab67616d00001e021dc7483a9fcfce54822a2f19
@@ -40896,7 +40896,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-07-14T02:42:08Z,Love Me Again,John Newman,Tribute,239849,
 2025-07-14T02:45:29Z,Sorry,Justin Bieber,Purpose,200712,
 2025-07-14T02:49:16Z,Outside (feat. Ellie Goulding),Calvin Harris,Motion,227174,
-2025-07-14T02:53:43Z,Nothin' on You (feat. Bruno Mars),B.o.B,B.o.B Presents: The Adventures of Bobby Ray,267182,
+2025-07-14T02:53:43Z,Nothin' on You (feat. Bruno Mars),B.o.B,B.o.B Presents: The Adventures of Bobby Ray,267182,https://i.scdn.co/image/ab67616d00001e02caa23612279c2d059a0d3a82
 2025-07-14T02:57:33Z,Time of Our Lives,Pitbull,Globalization,229293,
 2025-07-14T03:01:26Z,Cold (feat. Future),Maroon 5,Red Pill Blues,233527,
 2025-07-14T03:05:17Z,Last Friday Night (T.G.I.F.),Katy Perry,Teenage Dream,230729,
@@ -41277,7 +41277,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-07-26T04:26:21Z,Lobo da Morte,MHRAP,Lobo da Morte,45577,
 2025-07-26T04:27:08Z,rain in reykjavik,pluvia,rain in reykjavik,47132,
 2025-07-26T04:32:24Z,Muleque De Vila - Ao Vivo,Projota,3Fs,266463,
-2025-07-26T04:35:23Z,Ela Só Quer Paz,Projota,Ela Só Quer Paz,174299,
+2025-07-26T04:35:23Z,Ela Só Quer Paz,Projota,Ela Só Quer Paz,174299,https://i.scdn.co/image/ab67616d00001e02b501713bca9876ca4a1e5fe6
 2025-07-26T04:36:29Z,Outra Vida,Armandinho,Semente,66697,
 2025-07-26T04:39:56Z,Levo Comigo,Restart,Restart,206557,
 2025-07-26T04:43:37Z,Razões E Emoções,NX Zero,NX Zero,221604,
@@ -41544,7 +41544,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-08-03T07:35:22Z,Safe and Sound,Capital Cities,In A Tidal Wave of Mystery,192765,https://i.scdn.co/image/ab67616d00001e02b03e92f4e7dcd9db3a06c869
 2025-08-03T07:38:17Z,Demons,Imagine Dragons,Night Visions,175184,
 2025-08-03T07:41:54Z,Talking to the Moon,Bruno Mars,Doo-Wops & Hooligans,216768,
-2025-08-03T07:46:21Z,Nothin' on You (feat. Bruno Mars),B.o.B,B.o.B Presents: The Adventures of Bobby Ray,267182,
+2025-08-03T07:46:21Z,Nothin' on You (feat. Bruno Mars),B.o.B,B.o.B Presents: The Adventures of Bobby Ray,267182,https://i.scdn.co/image/ab67616d00001e02caa23612279c2d059a0d3a82
 2025-08-03T07:49:46Z,This Love,Maroon 5,Songs About Jane: 10th Anniversary Edition,205428,
 2025-08-03T07:53:06Z,What Makes You Beautiful,One Direction,Up All Night,199374,
 2025-08-03T07:57:12Z,Love Never Felt So Good,Michael Jackson,XSCAPE,245892,
@@ -43130,7 +43130,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-09-23T03:11:11Z,AHHHH,Blanco y Sancho,AHHHH,72003,
 2025-09-23T03:12:40Z,Formula,Labrinth,Euphoria (Original Score from the HBO Series),91869,
 2025-09-23T03:16:39Z,Just Dance,Lady Gaga,The Fame,241933,
-2025-09-23T03:20:38Z,Promiscuous,Nelly Furtado,Loose,242293,
+2025-09-23T03:20:38Z,Promiscuous,Nelly Furtado,Loose,242293,https://i.scdn.co/image/ab67616d00001e02a6f439c8957170652f9410e2
 2025-09-23T03:23:53Z,God is a woman,Ariana Grande,Sweetener,197546,
 2025-09-23T03:28:28Z,Let The Light In (feat. Father John Misty),Lana Del Rey,Did you know that there's a tunnel under Ocean Blvd,278126,
 2025-09-23T03:32:02Z,Don't Mine At Night - Minecraft Parody,Brad Knauber,Don't Mine At Night - Minecraft Parody,217156,
@@ -43183,7 +43183,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-09-24T03:25:56Z,Girls Just Want to Have Fun,Cyndi Lauper,She's So Unusual,124402,
 2025-09-24T03:30:38Z,Lay All Your Love On Me,ABBA,Super Trouper,274435,
 2025-09-24T03:31:35Z,I Wanna Dance with Somebody (Who Loves Me),Whitney Houston,Whitney,56996,
-2025-09-24T03:32:13Z,Dancing Queen,ABBA,Arrival,37180,
+2025-09-24T03:32:13Z,Dancing Queen,ABBA,Arrival,37180,https://i.scdn.co/image/ab67616d00001e0270f7a1b35d5165c85b95a0e0
 2025-09-24T03:37:10Z,"Stayin' Alive - From ""Saturday Night Fever"" Soundtrack",Bee Gees,Greatest,284487,
 2025-09-24T03:42:25Z,Hot Stuff,Donna Summer,Bad Girls,314696,
 2025-09-24T03:46:55Z,I Will Always Love You,Whitney Houston,The Bodyguard - Original Soundtrack Album,270935,
@@ -45481,7 +45481,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-11-05T15:59:45Z,Andei Só - Ao Vivo,Natiruts,Natiruts Acústico no Rio de Janeiro (Ao Vivo),173894,https://i.scdn.co/image/ab67616d00001e02f0b26efb4f60c433c7915d07
 2025-11-05T16:01:16Z,Andei Só - Ao Vivo,Natiruts,Natiruts Acústico no Rio de Janeiro (Ao Vivo),89213,https://i.scdn.co/image/ab67616d00001e02f0b26efb4f60c433c7915d07
 2025-11-05T16:02:27Z,Quer os Amigos Que Ta de Pt,DJ Brenin,Quer os Amigos Que Ta de Pt,69089,
-2025-11-05T16:08:48Z,Promiscuous,Nelly Furtado,Loose,242293,
+2025-11-05T16:08:48Z,Promiscuous,Nelly Furtado,Loose,242293,https://i.scdn.co/image/ab67616d00001e02a6f439c8957170652f9410e2
 2025-11-05T16:21:29Z,para de falar,Delacruz,Vinho,156063,
 2025-11-05T16:44:22Z,Bumbum Bate,Mc Pedrinho,Bumbum Bate,130779,
 2025-11-05T18:16:32Z,Tira de Giro,MC Hariel,Tira de Giro,206372,
@@ -45664,7 +45664,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-11-10T01:10:22Z,Like Him (feat. Lola Young),"Tyler, The Creator",CHROMAKOPIA,43105,
 2025-11-10T01:13:51Z,Habits (Stay High),Tove Lo,Queen Of The Clouds,208978,
 2025-11-10T01:16:49Z,Crazy,Gnarls Barkley,St. Elsewhere,177846,
-2025-11-10T01:21:20Z,Promiscuous,Nelly Furtado,Loose,241069,
+2025-11-10T01:21:20Z,Promiscuous,Nelly Furtado,Loose,241069,https://i.scdn.co/image/ab67616d00001e02a6f439c8957170652f9410e2
 2025-11-10T01:25:24Z,"One Of The Girls (with JENNIE, Lily Rose Depp)",The Weeknd,The Idol Episode 4,244583,
 2025-11-10T01:28:24Z,See You Again (feat. Kali Uchis),"Tyler, The Creator",Flower Boy,180296,
 2025-11-10T01:36:34Z,telepatía,Kali Uchis,Sin Miedo (del Amor y Otros Demonios) ∞,160065,
@@ -45704,7 +45704,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-11-10T12:18:30Z,Big Poppa - 2007 Remaster,The Notorious B.I.G.,Greatest Hits,249867,
 2025-11-10T12:25:07Z,Under the Bridge,Red Hot Chili Peppers,Blood Sugar Sex Magik,158549,
 2025-11-10T15:06:32Z,Under the Bridge,Red Hot Chili Peppers,Blood Sugar Sex Magik,106014,
-2025-11-10T15:09:26Z,Ela Só Quer Paz,Projota,Ela Só Quer Paz,174382,
+2025-11-10T15:09:26Z,Ela Só Quer Paz,Projota,Ela Só Quer Paz,174382,https://i.scdn.co/image/ab67616d00001e02b501713bca9876ca4a1e5fe6
 2025-11-10T15:13:39Z,Lancinho - Ao Vivo,Turma do Pagode,O Som das Multidões (Ao Vivo),227413,
 2025-11-10T15:17:23Z,In The End - Mellen Gi Remix,Tommee Profitt,In The End,218189,
 2025-11-10T15:21:20Z,Just the Two of Us (feat. Bill Withers) - Edit,"Grover Washington, Jr.",Lean on Me: The Best of Bill Withers,237373,https://i.scdn.co/image/ab67616d00001e02f8560af696925c50080dcc35
@@ -45863,7 +45863,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-11-12T23:49:39Z,Magnata,Mc Paiva ZS,Magnata,119458,
 2025-11-12T23:53:04Z,4Tal,Matuê,333,204923,
 2025-11-12T23:56:29Z,Milionário Delinquente,Kako,Coisas Que Eu Já Devia Ter Dito Há Um Tempo,204590,
-2025-11-13T00:01:55Z,Ela Só Quer Paz,Projota,Ela Só Quer Paz,174382,
+2025-11-13T00:01:55Z,Ela Só Quer Paz,Projota,Ela Só Quer Paz,174382,https://i.scdn.co/image/ab67616d00001e02b501713bca9876ca4a1e5fe6
 2025-11-13T00:04:45Z,The Days,Chrystal,The Days,169413,
 2025-11-13T00:12:40Z,Confident,Justin Bieber,Journals,248133,
 2025-11-13T00:14:48Z,"Canción del Mariachi (Ilia Topuria ""El Matador"" Anthem)",Antonio Banderas,Mexico and Mariachis,127227,
@@ -46227,7 +46227,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-11-19T17:23:37Z,Largado Às Traças - Ao Vivo,Zé Neto & Cristiano,Esquece o Mundo Lá Fora,207381,
 2025-11-19T17:26:34Z,Vagalumes,POLLO,Vim pra Dominar o Mundo,170767,
 2025-11-19T17:30:33Z,Linda,Projota,A Milenar Arte De Meter O Louco,175270,
-2025-11-19T17:33:27Z,Ela Só Quer Paz,Projota,Ela Só Quer Paz,174382,
+2025-11-19T17:33:27Z,Ela Só Quer Paz,Projota,Ela Só Quer Paz,174382,https://i.scdn.co/image/ab67616d00001e02b501713bca9876ca4a1e5fe6
 2025-11-19T17:37:59Z,Empire State Of Mind,JAY-Z,The Blueprint 3,270241,
 2025-11-19T17:41:00Z,Observando Essa Salada,MC Cebezinho,Observando Essa Salada,181644,
 2025-11-19T17:44:00Z,Morena,NATTAN,Com Você ou Sem,179235,
@@ -47653,8 +47653,8 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-01-19T23:19:00Z,Heaven,Bryan Adams,Reckless,307273,
 2026-01-19T23:22:37Z,Summer Of '69,Bryan Adams,Reckless,216053,
 2026-01-19T23:26:32Z,(Everything I Do) I Do It For You,Bryan Adams,Waking Up The Neighbours,234724,
-2026-01-19T23:29:28Z,Last Night (feat. Keyshia Cole),Diddy,Press Play,240003,
-2026-01-19T23:35:20Z,Last Night (feat. Keyshia Cole),Diddy,Press Play,335234,
+2026-01-19T23:29:28Z,Last Night (feat. Keyshia Cole),Diddy,Press Play,240003,https://i.scdn.co/image/ab67616d00001e0260c99c564024a5432e81eb5f
+2026-01-19T23:35:20Z,Last Night (feat. Keyshia Cole),Diddy,Press Play,335234,https://i.scdn.co/image/ab67616d00001e0260c99c564024a5432e81eb5f
 2026-01-19T23:39:09Z,The Touch,Stan Bush,Transformers The Movie,229164,
 2026-01-19T23:40:42Z,The Final Countdown,Europe,The Final Countdown (Expanded Edition),95932,
 2026-01-19T23:42:55Z,Poison,Alice Cooper,Trash,132003,
@@ -47814,7 +47814,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-01-26T01:52:00Z,Saturno,BIN,Saturno,186947,
 2026-01-26T01:56:19Z,Sorrisos (feat. Lourena),L7NNON,Podium,240000,
 2026-01-26T02:03:42Z,Cartel do 900,DJ 900,Cartel do 900,443077,https://i.scdn.co/image/ab67616d00001e029ef063df41ef26d6639dc178
-2026-01-26T02:06:37Z,Ela Só Quer Paz,Projota,Ela Só Quer Paz,174382,
+2026-01-26T02:06:37Z,Ela Só Quer Paz,Projota,Ela Só Quer Paz,174382,https://i.scdn.co/image/ab67616d00001e02b501713bca9876ca4a1e5fe6
 2026-01-26T02:10:21Z,Barcelona (Papasessions #2),Pk,Barcelona (Papasessions #2),223200,
 2026-01-26T02:12:56Z,MINHA CURA,MC Cabelinho,LITTLE LOVE,154694,
 2026-01-26T02:16:17Z,Céu Azul - Ao Vivo,Charlie Brown Jr.,Música Popular Caiçara: Edição Luxo,200072,
@@ -48024,7 +48024,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-02-01T20:42:35Z,Ms. Jackson,Outkast,Stankonia,270507,
 2026-02-01T20:44:25Z,Hoje o Dia Tá Bonito,MC Marks,Hoje o Dia Tá Bonito,109571,
 2026-02-01T20:47:12Z,Balanço da Rede,Matheus Fernandes,Balanço da Rede,166436,
-2026-02-01T20:51:15Z,Promiscuous,Nelly Furtado,Loose,242293,
+2026-02-01T20:51:15Z,Promiscuous,Nelly Furtado,Loose,242293,https://i.scdn.co/image/ab67616d00001e02a6f439c8957170652f9410e2
 2026-02-01T20:55:00Z,21 Questions,50 Cent,Get Rich Or Die Tryin',224440,
 2026-02-01T20:57:55Z,One,Harry Nilsson,Aerial Ballet,174993,
 2026-02-01T21:01:25Z,Nevada,Vicetone,Nevada,208562,
@@ -48172,7 +48172,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-02-12T20:50:44Z,Poison,Bell Biv DeVoe,Poison,75237,
 2026-02-12T20:52:14Z,Meu Pedaço de Pecado,João Gomes,Meu Pedaço de Pecado,89583,
 2026-02-12T20:55:58Z,Beautiful Girls,Sean Kingston,Beautiful Girls,225373,https://i.scdn.co/image/ab67616d00001e026a45d20e414fbc456ecea553
-2026-02-12T21:03:26Z,Promiscuous,Nelly Furtado,Loose,435862,
+2026-02-12T21:03:26Z,Promiscuous,Nelly Furtado,Loose,435862,https://i.scdn.co/image/ab67616d00001e02a6f439c8957170652f9410e2
 2026-02-13T18:00:31Z,Waiting For Love,Avicii,Stories,191332,
 2026-02-13T19:36:28Z,Aye (feat. Travis Scott),Lil Uzi Vert,Pink Tape,207836,
 2026-02-13T19:39:03Z,Blood On My Jeans,Juice WRLD,Legends Never Die,154767,https://i.scdn.co/image/ab67616d00001e023e0698e4ae5ffb82a005aeeb
@@ -48259,7 +48259,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-02-15T15:29:32Z,Lush Life,Zara Larsson,So Good,30152,
 2026-02-15T15:31:11Z,Lush Life,Zara Larsson,So Good,81728,
 2026-02-15T15:34:44Z,Die Young,Kesha,Warrior (Expanded Edition),211920,
-2026-02-15T15:40:30Z,Promiscuous,Nelly Furtado,Loose,346097,
+2026-02-15T15:40:30Z,Promiscuous,Nelly Furtado,Loose,346097,https://i.scdn.co/image/ab67616d00001e02a6f439c8957170652f9410e2
 2026-02-15T15:43:59Z,Paparazzi,Lady Gaga,The Fame,208307,
 2026-02-15T16:31:36Z,Kings & Queens,Ava Max,Heaven & Hell,157594,
 2026-02-15T16:34:57Z,Lush Life,Zara Larsson,So Good,200647,
@@ -48765,7 +48765,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-03-14T13:58:41Z,Quero Ser Feliz Também - Ao Vivo,Natiruts,Natiruts Acústico no Rio de Janeiro (Ao Vivo),33779,
 2026-03-14T14:02:23Z,Amor de Chocolate,Naldo Benny,Amor de Chocolate,222422,
 2026-03-14T14:04:35Z,Oh Garota Eu Quero Você Só Pra Mim.,Oruam,Oh Garota Eu Quero Você Só Pra Mim.,42923,
-2026-03-14T14:10:41Z,Last Night (feat. Keyshia Cole),Diddy,Press Play,340892,
+2026-03-14T14:10:41Z,Last Night (feat. Keyshia Cole),Diddy,Press Play,340892,https://i.scdn.co/image/ab67616d00001e0260c99c564024a5432e81eb5f
 2026-03-14T14:18:09Z,0-0-11 Formação da Sexta Feira,DJ Zigão,0-0-11 Formação da Sexta Feira,113290,
 2026-03-14T14:39:23Z,Asas,Maskavo,Asas,53857,
 2026-03-14T14:41:41Z,BACKSTAGE,Matuê,XTRANHO,139062,
@@ -48782,7 +48782,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-03-14T15:26:17Z,Enjoy The Silence,Santi,Enjoy The Silence,110327,
 2026-03-14T16:19:42Z,Eye of the Tiger,Survivor,Rocky IV,68814,
 2026-03-14T21:26:31Z,Gimme! Gimme! Gimme! (A Man After Midnight),ABBA,Voulez-Vous,292613,https://i.scdn.co/image/ab67616d00001e02aa22899360d8ba6704732dec
-2026-03-14T21:30:22Z,Dancing Queen,ABBA,Arrival,230400,
+2026-03-14T21:30:22Z,Dancing Queen,ABBA,Arrival,230400,https://i.scdn.co/image/ab67616d00001e0270f7a1b35d5165c85b95a0e0
 2026-03-14T21:31:25Z,Give It To Me,Timbaland,Shock Value,62105,
 2026-03-14T21:37:16Z,TiK ToK,Kesha,Animal (Expanded Edition),199693,
 2026-03-14T21:51:03Z,Poker Face,Lady Gaga,The Fame,237200,
@@ -48793,7 +48793,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-03-14T22:06:37Z,Boyfriend,Justin Bieber,Believe,171333,
 2026-03-14T22:13:51Z,Collide (feat. Tyga),Justine Skye,Collide (feat. Tyga),139603,
 2026-03-14T22:48:17Z,Umbrella,Rihanna,Good Girl Gone Bad: Reloaded,275987,
-2026-03-14T22:52:59Z,Promiscuous,Nelly Furtado,Loose,281458,
+2026-03-14T22:52:59Z,Promiscuous,Nelly Furtado,Loose,281458,https://i.scdn.co/image/ab67616d00001e02a6f439c8957170652f9410e2
 2026-03-14T22:57:19Z,Collide (feat. Tyga),Justine Skye,Collide (feat. Tyga),260170,
 2026-03-14T22:59:38Z,Get Into It (Yuh),Doja Cat,Planet Her,138293,
 2026-03-14T23:00:34Z,We Are Never Ever Getting Back Together,Taylor Swift,Red,54040,
@@ -49058,8 +49058,8 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-03-22T21:06:14Z,I Took A Pill In Ibiza - Seeb Remix,Mike Posner,"At Night, Alone.",197933,
 2026-03-22T21:09:47Z,How Deep Is Your Love,Calvin Harris,96 Months,212496,
 2026-03-22T21:13:06Z,Walking On A Dream,Empire Of The Sun,Walking On A Dream,198440,
-2026-03-22T21:17:09Z,Promiscuous,Nelly Furtado,Loose,242293,
-2026-03-22T21:21:17Z,Promiscuous,Nelly Furtado,Loose,242293,
+2026-03-22T21:17:09Z,Promiscuous,Nelly Furtado,Loose,242293,https://i.scdn.co/image/ab67616d00001e02a6f439c8957170652f9410e2
+2026-03-22T21:21:17Z,Promiscuous,Nelly Furtado,Loose,242293,https://i.scdn.co/image/ab67616d00001e02a6f439c8957170652f9410e2
 2026-03-22T21:25:26Z,Good Feeling,Flo Rida,Wild Ones,248133,
 2026-03-22T21:29:06Z,Sugar (feat. Francesco Yates),Robin Schulz,Sugar,219043,
 2026-03-22T21:32:26Z,TiK ToK,Kesha,Animal (Expanded Edition),199693,
@@ -49084,8 +49084,8 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-03-24T02:12:41Z,Talk Dirty To Me,Poison,Look What The Cat Dragged In - 20th Anniversary Edition,188720,
 2026-03-24T02:13:20Z,Talk Dirty To Me,Poison,Look What The Cat Dragged In - 20th Anniversary Edition,35013,
 2026-03-24T02:20:57Z,Eyes Without A Face,Billy Idol,Rebel Yell,303095,https://i.scdn.co/image/ab67616d00001e02ea07dca8b4ca808c1e5b17fb
-2026-03-24T02:22:38Z,Promiscuous,Nelly Furtado,Loose,99271,
-2026-03-24T02:24:32Z,Promiscuous,Nelly Furtado,Loose,113890,
+2026-03-24T02:22:38Z,Promiscuous,Nelly Furtado,Loose,99271,https://i.scdn.co/image/ab67616d00001e02a6f439c8957170652f9410e2
+2026-03-24T02:24:32Z,Promiscuous,Nelly Furtado,Loose,113890,https://i.scdn.co/image/ab67616d00001e02a6f439c8957170652f9410e2
 2026-03-24T02:56:53Z,Eyes Without A Face,Billy Idol,Rebel Yell,421773,https://i.scdn.co/image/ab67616d00001e02ea07dca8b4ca808c1e5b17fb
 2026-03-24T03:00:59Z,"Purple Rain - 7"" Single Edit; 2017 Remaster",Prince,Purple Rain,245373,
 2026-03-24T03:06:33Z,Save a Prayer - 2009 Remaster,Duran Duran,Rio,333307,
@@ -49093,7 +49093,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-03-24T03:15:19Z,Don't Dream It's Over,Crowded House,Crowded House,236933,https://i.scdn.co/image/ab67616d00001e023ce3e2272e25916844f10d86
 2026-03-24T03:20:00Z,Sultans Of Swing,Dire Straits,Dire Straits,280030,https://i.scdn.co/image/ab67616d00001e02b49d49cc95564aede7998bb8
 2026-03-24T12:49:56Z,Otherside,Red Hot Chili Peppers,Californication,255373,
-2026-03-24T12:58:08Z,Promiscuous,Nelly Furtado,Loose,456073,
+2026-03-24T12:58:08Z,Promiscuous,Nelly Furtado,Loose,456073,https://i.scdn.co/image/ab67616d00001e02a6f439c8957170652f9410e2
 2026-03-24T13:00:50Z,Eyes Without A Face,Billy Idol,Rebel Yell,158508,https://i.scdn.co/image/ab67616d00001e02ea07dca8b4ca808c1e5b17fb
 2026-03-24T18:06:23Z,Eyes Without A Face,Billy Idol,Rebel Yell,140989,https://i.scdn.co/image/ab67616d00001e02ea07dca8b4ca808c1e5b17fb
 2026-03-24T18:09:59Z,Scar Tissue,Red Hot Chili Peppers,Californication,214961,
@@ -49229,7 +49229,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-03-29T03:06:14Z,Cumade e Cumpade,Leandro & Leonardo,Um Sonhador,196190,
 2026-03-29T03:07:23Z,Sem Medo de Ser Feliz,Zezé Di Camargo & Luciano,Zezé Di Camargo & Luciano 1995,69565,
 2026-03-29T03:12:08Z,Meet Me Halfway,Black Eyed Peas,THE E.N.D. (THE ENERGY NEVER DIES),284373,
-2026-03-29T03:19:39Z,Promiscuous,Nelly Furtado,Loose,451337,
+2026-03-29T03:19:39Z,Promiscuous,Nelly Furtado,Loose,451337,https://i.scdn.co/image/ab67616d00001e02a6f439c8957170652f9410e2
 2026-03-29T03:24:02Z,Adventure of a Lifetime,Coldplay,A Head Full of Dreams,263728,
 2026-03-29T03:57:25Z,We Are The People,Empire Of The Sun,Walking On A Dream,267330,
 2026-03-29T04:00:43Z,Meu Coração Deu PT - Ao Vivo,Wesley Safadão,Meu Coração Deu Pt,182565,
@@ -49289,7 +49289,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-03-30T01:35:07Z,LET'S GO,Jaden Bojsen,LET'S GO,193092,
 2026-03-30T01:37:58Z,Bad (feat. Vassy) - Radio Edit,David Guetta,Listen,170625,
 2026-03-30T01:54:56Z,My Way,Calvin Harris,96 Months,167780,
-2026-03-30T04:44:20Z,Electric Feel,MGMT,Oracular Spectacular,96149,
+2026-03-30T04:44:20Z,Electric Feel,MGMT,Oracular Spectacular,96149,https://i.scdn.co/image/ab67616d00001e02abdf7749aeb5229dbf305f03
 2026-03-30T04:46:06Z,Kids,MGMT,Oracular Spectacular,105685,
 2026-03-30T04:48:06Z,Can't Stop,Red Hot Chili Peppers,By the Way,118226,
 2026-03-30T04:49:22Z,Dani California,Red Hot Chili Peppers,Stadium Arcadium,36214,
@@ -49335,7 +49335,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-03-31T18:52:37Z,Dreams (feat. Lanie Gardner),David Guetta,Dreams (feat. Lanie Gardner),204103,
 2026-03-31T18:56:20Z,Summer,Calvin Harris,Motion,222533,
 2026-03-31T18:59:53Z,Cooler Than Me - Single Mix,Mike Posner,31 Minutes to Takeoff,213293,
-2026-03-31T19:04:22Z,Nothin' on You (feat. Bruno Mars),B.o.B,B.o.B Presents: The Adventures of Bobby Ray,268320,
+2026-03-31T19:04:22Z,Nothin' on You (feat. Bruno Mars),B.o.B,B.o.B Presents: The Adventures of Bobby Ray,268320,https://i.scdn.co/image/ab67616d00001e02caa23612279c2d059a0d3a82
 2026-03-31T19:08:20Z,The Rhythm Of The Night,Corona,The Rhythm of the Night,236870,
 2026-03-31T19:31:13Z,Delírios,FBC,BAILE,162523,https://i.scdn.co/image/ab67616d00001e02c271d7a3bea39f24885be0af
 2026-03-31T19:34:01Z,Delírios,FBC,BAILE,162523,https://i.scdn.co/image/ab67616d00001e02c271d7a3bea39f24885be0af
@@ -49506,7 +49506,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-04-05T04:23:38Z,Innerbloom,RÜFÜS DU SOL,Bloom,120206,
 2026-04-05T04:27:34Z,After the Thrill Is Gone - 2013 Remaster,Eagles,One of These Nights,236590,
 2026-04-05T04:31:09Z,Don't Worry (with Ray Dalton) - Radio Edit,Madcon,Don't Worry (feat. Ray Dalton),214772,
-2026-04-05T04:39:20Z,Last Night (feat. Keyshia Cole),Diddy,Press Play,491166,
+2026-04-05T04:39:20Z,Last Night (feat. Keyshia Cole),Diddy,Press Play,491166,https://i.scdn.co/image/ab67616d00001e0260c99c564024a5432e81eb5f
 2026-04-05T04:44:14Z,"Vida Loka, Pt. 2",Racionais MC's,"Nada Como um Dia Após o Outro Dia, Vol. 1 & 2",293512,
 2026-04-05T04:48:19Z,Ela Só Pensa em Beijar (Se Ela Dança Eu Danço) Rmx DJ Marlboro,MC Leozinho,Funk Brasil 08 Bem Funk by DJ Marlboro,245402,https://i.scdn.co/image/ab67616d00001e02312da8955838cee3fe39abd8
 2026-04-05T04:51:21Z,Observando Essa Salada,MC Cebezinho,Observando Essa Salada,181544,
@@ -49535,7 +49535,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-04-06T16:26:23Z,Sarà perché ti amo,Ricchi E Poveri,The Collection,33932,
 2026-04-06T18:25:27Z,Sarà perché ti amo,Ricchi E Poveri,The Collection,362579,
 2026-04-06T18:30:37Z,Have You Ever Seen The Rain,Creedence Clearwater Revival,Pendulum,310622,
-2026-04-06T18:34:27Z,Electric Feel,MGMT,Oracular Spectacular,229640,
+2026-04-06T18:34:27Z,Electric Feel,MGMT,Oracular Spectacular,229640,https://i.scdn.co/image/ab67616d00001e02abdf7749aeb5229dbf305f03
 2026-04-06T18:35:41Z,Bang Bang,K'NAAN,Troubadour,72465,
 2026-04-06T19:02:11Z,Shot Me Down (feat. Skylar Grey) - Radio Edit,David Guetta,Listen,191412,
 2026-04-06T19:12:46Z,Brandy (You're a Fine Girl),Looking Glass,Looking Glass,189045,https://i.scdn.co/image/ab67616d00001e027d12d6d8dcffd1594123b3bd
@@ -49723,7 +49723,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-04-15T20:04:11Z,Hypnotize - 2014 Remaster,The Notorious B.I.G.,Life After Death,52938,
 2026-04-15T20:07:02Z,Tempo Perdido,MC Hariel,Tempo Perdido,172300,
 2026-04-16T01:38:41Z,Lapada Dela - Ao Vivo,Grupo Menos É Mais,Confia,153727,
-2026-04-16T01:42:44Z,Promiscuous,Nelly Furtado,Loose,242293,
+2026-04-16T01:42:44Z,Promiscuous,Nelly Furtado,Loose,242293,https://i.scdn.co/image/ab67616d00001e02a6f439c8957170652f9410e2
 2026-04-16T01:45:15Z,Não Precisa Negar,Josué Bom de Faixa,O Bom é Ser Bom,146309,
 2026-04-16T01:49:00Z,I Don't Know What to Do - Radio Edit,Tiko's Groove,I Don't Know What to Do,224520,
 2026-04-16T01:56:56Z,Beautiful Girls,Sean Kingston,Beautiful Girls,42972,https://i.scdn.co/image/ab67616d00001e026a45d20e414fbc456ecea553
@@ -49749,7 +49749,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-04-17T22:51:54Z,Linda,Projota,A Milenar Arte De Meter O Louco,229169,
 2026-04-17T22:56:03Z,Brandy (You're a Fine Girl),Looking Glass,Looking Glass,189045,https://i.scdn.co/image/ab67616d00001e027d12d6d8dcffd1594123b3bd
 2026-04-17T22:58:24Z,Fortunate Son,Creedence Clearwater Revival,Willy And The Poor Boys,140773,
-2026-04-17T23:02:30Z,Electric Feel,MGMT,Oracular Spectacular,229640,
+2026-04-17T23:02:30Z,Electric Feel,MGMT,Oracular Spectacular,229640,https://i.scdn.co/image/ab67616d00001e02abdf7749aeb5229dbf305f03
 2026-04-17T23:04:51Z,Céu Azul - Ao Vivo,Charlie Brown Jr.,Música Popular Caiçara: Edição Luxo,92835,
 2026-04-17T23:08:51Z,Fiquei Só,Mc Davi,Fiquei Só,198552,
 2026-04-18T00:50:41Z,Mirrors,Justin Timberlake,The 20/20 Experience (Deluxe Version),407035,
@@ -49986,7 +49986,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-04-22T19:05:26Z,Jorge da Capadócia,Racionais MC's,Sobrevivendo no Inferno,167733,
 2026-04-23T01:47:46Z,Presente De Um Beija-Flor,Natiruts,Natiruts,328428,
 2026-04-23T01:49:53Z,Presente De Um Beija-Flor,Natiruts,Natiruts,59605,
-2026-04-23T01:54:34Z,Last Night (feat. Keyshia Cole),Diddy,Press Play,198447,
+2026-04-23T01:54:34Z,Last Night (feat. Keyshia Cole),Diddy,Press Play,198447,https://i.scdn.co/image/ab67616d00001e0260c99c564024a5432e81eb5f
 2026-04-23T01:59:27Z,Tennessee Whiskey,Chris Stapleton,Traveller,293293,
 2026-04-23T02:03:27Z,Se For Amor,João Gomes,Eu Tenho a Senha,239928,
 2026-04-23T03:14:46Z,Bigodin Finin 🍀,Mc IG,Feliz no Simples 🍀,166730,
@@ -50551,7 +50551,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-05-17T22:00:01Z,You Know How We Do It,Ice Cube,Lethal Injection,232773,
 2026-05-17T22:05:01Z,All Of The Lights,Kanye West,My Beautiful Dark Twisted Fantasy,299613,https://i.scdn.co/image/ab67616d00001e02d9194aa18fa4c9362b47464f
 2026-05-17T22:56:46Z,Ms. Jackson,Outkast,Stankonia,270507,
-2026-05-17T23:00:49Z,Promiscuous,Nelly Furtado,Loose,242293,
+2026-05-17T23:00:49Z,Promiscuous,Nelly Furtado,Loose,242293,https://i.scdn.co/image/ab67616d00001e02a6f439c8957170652f9410e2
 2026-05-17T23:12:03Z,"Everyday (feat. Rod Stewart, Miguel & Mark Ronson)",A$AP Rocky,AT.LONG.LAST.A$AP,368251,
 2026-05-17T23:16:17Z,Big Poppa - 2005 Remaster,The Notorious B.I.G.,Ready to Die,252747,
 2026-05-17T23:19:41Z,Homecoming,Kanye West,Graduation,203493,https://i.scdn.co/image/ab67616d00001e0226f7f19c7f0381e56156c94a
@@ -50636,7 +50636,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-05-19T01:03:58Z,My Love (feat. T.I.),Justin Timberlake,FutureSex/LoveSounds Deluxe Edition,187923,
 2026-05-19T01:11:22Z,Boy Besta,MC Joãozinho VT,Boy Besta,168285,
 2026-05-19T01:14:12Z,My Love (feat. T.I.),Justin Timberlake,FutureSex/LoveSounds Deluxe Edition,190817,
-2026-05-19T01:18:14Z,Promiscuous,Nelly Furtado,Loose,242293,
+2026-05-19T01:18:14Z,Promiscuous,Nelly Furtado,Loose,242293,https://i.scdn.co/image/ab67616d00001e02a6f439c8957170652f9410e2
 2026-05-19T01:21:58Z,All Falls Down,Kanye West,The College Dropout,223507,https://i.scdn.co/image/ab67616d00001e0225b055377757b3cdd6f26b78
 2026-05-19T01:25:52Z,Six Days - Remix,DJ Shadow,Six Days,232533,
 2026-05-19T01:29:17Z,Dracula,Tame Impala,Dracula,205309,
@@ -50957,7 +50957,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-05-30T14:35:19Z,Não Desacredita,Mc IG,Não Desacredita,137872,
 2026-05-30T14:39:34Z,Jack & Diane,John Mellencamp,American Fool,254493,
 2026-05-30T14:42:36Z,Naquela Mesa,Nelson Gonçalves,Passado E Presente,182293,
-2026-05-30T14:46:44Z,Electric Feel,MGMT,Oracular Spectacular,229640,
+2026-05-30T14:46:44Z,Electric Feel,MGMT,Oracular Spectacular,229640,https://i.scdn.co/image/ab67616d00001e02abdf7749aeb5229dbf305f03
 2026-05-30T14:51:37Z,Tennessee Whiskey,Chris Stapleton,Traveller,293293,
 2026-05-30T14:54:38Z,Esqueci / Amor à Três - Ao Vivo,Bruno & Marrone,Pela Porta da Frente,180640,
 2026-05-30T14:58:56Z,Lei do Retorno,MC Hariel,Lei do Retorno,257280,https://i.scdn.co/image/ab67616d00001e022b4a5ba1bf88eb09eafd0b24
@@ -51146,7 +51146,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-06-04T20:02:40Z,"So Fresh, So Clean",Outkast,Stankonia,240027,
 2026-06-04T20:06:53Z,Big Poppa - 2005 Remaster,The Notorious B.I.G.,Ready to Die,252747,
 2026-06-04T20:12:06Z,Hit 'Em Up - Single Version,2Pac,Greatest Hits,312627,
-2026-06-04T20:16:17Z,Yeah! (feat. Lil Jon & Ludacris),USHER,Confessions (Expanded Edition),250373,
+2026-06-04T20:16:17Z,Yeah! (feat. Lil Jon & Ludacris),USHER,Confessions (Expanded Edition),250373,https://i.scdn.co/image/ab67616d00001e02365b3fb800c19f7ff72602da
 2026-06-04T20:20:18Z,Gangsta's Paradise,Coolio,Gangsta's Paradise,240693,
 2026-06-04T20:24:17Z,Just Can’t Get Enough,Black Eyed Peas,The Beginning,219427,https://i.scdn.co/image/ab67616d00001e029efc623f9c64c8efb583b186
 2026-06-04T20:31:42Z,Waiting in the Weeds,Eagles,Long Road out of Eden,448581,
@@ -51176,7 +51176,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-06-04T22:22:36Z,Billie Jean,Michael Jackson,Thriller,281835,https://i.scdn.co/image/ab67616d00001e0232a7d87248d1b75463483df5
 2026-06-04T22:28:45Z,Let's Groove,"Earth, Wind & Fire",Raise!,299747,
 2026-06-04T23:25:59Z,Too Fast,Sonder,Into,64430,
-2026-06-04T23:32:12Z,Yeah! (feat. Lil Jon & Ludacris),USHER,Confessions (Expanded Edition),240161,
+2026-06-04T23:32:12Z,Yeah! (feat. Lil Jon & Ludacris),USHER,Confessions (Expanded Edition),240161,https://i.scdn.co/image/ab67616d00001e02365b3fb800c19f7ff72602da
 2026-06-04T23:36:43Z,STARGAZING,Travis Scott,ASTROWORLD,270715,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
 2026-06-04T23:39:39Z,HIGHEST IN THE ROOM,Travis Scott,HIGHEST IN THE ROOM,175721,https://i.scdn.co/image/ab67616d00001e02cc7bfe087a97a09f54c92b28
 2026-06-04T23:43:18Z,ICE AGE (FEAT. TRAVIS SCOTT),Don Toliver,HARDSTONE PSYCHO,218200,
@@ -51582,7 +51582,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-06-12T22:20:06Z,Fly Away,Lenny Kravitz,5,221333,https://i.scdn.co/image/ab67616d00001e02f1157b7dcd21bae0c2c75d89
 2026-06-12T22:24:16Z,"Baby, I Love Your Way",Big Mountain,Unity,249520,
 2026-06-12T23:32:47Z,The Spins,Mac Miller,K.I.D.S. (Deluxe),195873,
-2026-06-12T23:37:20Z,Where Is The Love?,Black Eyed Peas,Elephunk,272533,
+2026-06-12T23:37:20Z,Where Is The Love?,Black Eyed Peas,Elephunk,272533,https://i.scdn.co/image/ab67616d00001e025db09bde92cc685403d7068f
 2026-06-12T23:42:30Z,Can't Get You out of My Head,Kylie Minogue,Fever,230640,
 2026-06-12T23:46:08Z,Nothing Breaks Like a Heart (feat. Miley Cyrus),Mark Ronson,Late Night Feelings,217099,
 2026-06-12T23:49:52Z,"Feels (feat. Pharrell Williams, Katy Perry & Big Sean)",Calvin Harris,Funk Wav Bounces Vol.1,223413,
@@ -51602,7 +51602,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-06-13T15:39:58Z,Adventure of a Lifetime,Coldplay,A Head Full of Dreams,75410,
 2026-06-13T15:48:42Z,Adventure of a Lifetime,Coldplay,A Head Full of Dreams,266771,
 2026-06-13T16:13:10Z,Pocketful of Sunshine,Natasha Bedingfield,Pocketful Of Sunshine,202907,
-2026-06-13T16:21:32Z,Electric Feel,MGMT,Oracular Spectacular,411870,
+2026-06-13T16:21:32Z,Electric Feel,MGMT,Oracular Spectacular,411870,https://i.scdn.co/image/ab67616d00001e02abdf7749aeb5229dbf305f03
 2026-06-13T16:25:29Z,Dancing in the Moonlight,Toploader,Onka's Big Moka,232693,https://i.scdn.co/image/ab67616d00001e02e16a6534cd5a968a5b725d03
 2026-06-13T16:28:53Z,Sex on Fire,Kings of Leon,Only By The Night,203347,
 2026-06-13T16:32:35Z,Creepin' (with The Weeknd & 21 Savage),Metro Boomin,HEROES & VILLAINS,221520,https://i.scdn.co/image/ab67616d00001e02c4fee55d7b51479627c31f89
@@ -51980,7 +51980,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-06-19T23:38:25Z,Meu Pedaço de Pecado,João Gomes,Meu Pedaço de Pecado,203573,
 2026-06-19T23:42:03Z,In The End - Mellen Gi Remix,Tommee Profitt,In The End,218189,
 2026-06-19T23:46:16Z,"Oba, Lá Vem Ela",Jorge Ben Jor,Força Bruta,252507,https://i.scdn.co/image/ab67616d00001e02cfacf4141520fdf2aefd8c1c
-2026-06-19T23:50:27Z,Yeah! (feat. Lil Jon & Ludacris),USHER,Confessions (Expanded Edition),250373,
+2026-06-19T23:50:27Z,Yeah! (feat. Lil Jon & Ludacris),USHER,Confessions (Expanded Edition),250373,https://i.scdn.co/image/ab67616d00001e02365b3fb800c19f7ff72602da
 2026-06-19T23:54:48Z,Se For Amor,Mãeana,mãeana canta JG,260348,
 2026-06-19T23:57:28Z,Arrasta Pra Cima,DDP Diretoria,Arrasta Pra Cima,159401,
 2026-06-20T00:00:22Z,Nosso Quadro,AgroPlay,Agroplay Verão,173698,
@@ -52953,7 +52953,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-07-18T07:52:31Z,Bala Alojada,Gusttavo Lima,Bala Alojada,170615,
 2026-07-18T13:16:20Z,Tentei Te Esquecer - Ao Vivo,Matogrosso & Mathias,Matogrosso & Mathias,233685,
 2026-07-18T18:11:37Z,Gimme! Gimme! Gimme! (A Man After Midnight),ABBA,Voulez-Vous,343333,https://i.scdn.co/image/ab67616d00001e02aa22899360d8ba6704732dec
-2026-07-18T21:03:03Z,Dancing Queen,ABBA,Arrival,116619,
+2026-07-18T21:03:03Z,Dancing Queen,ABBA,Arrival,116619,https://i.scdn.co/image/ab67616d00001e0270f7a1b35d5165c85b95a0e0
 2026-07-19T05:12:11Z,Boate Azul - Ao Vivo,Bruno & Marrone,Acústico - Ao Vivo,38166,
 2026-07-19T05:14:54Z,Decide Aí - Na Praia / Ao Vivo,Matheus & Kauan,Na Praia,162965,
 2026-07-19T05:17:18Z,Namorando Ou Não - Ao Vivo,Clayton & Romário,No Mineirão,78832,
@@ -53114,7 +53114,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-07-24T17:46:56Z,Hit the Road Jack (Remastered),Ray Charles,Las 66 Favoritas de Jose María Íñigo y José Ramón Pardo. Vol. 1 (1958-1961) [Remastered]],117493,
 2026-07-24T17:50:09Z,Embarrassed (feat. Travis Scott),Don Toliver,Love Sick,192693,
 2026-07-24T17:53:52Z,Is This Love,Bob Marley & The Wailers,Kaya,217751,
-2026-07-24T18:04:53Z,Promiscuous,Nelly Furtado,Loose,290097,
+2026-07-24T18:04:53Z,Promiscuous,Nelly Furtado,Loose,290097,https://i.scdn.co/image/ab67616d00001e02a6f439c8957170652f9410e2
 2026-07-24T18:07:12Z,BACKSTAGE,Matuê,XTRANHO,139062,
 2026-07-24T18:10:16Z,Príncipe do Guetto,MC Paulin da Capital,Príncipe do Guetto,182985,
 2026-07-24T18:13:25Z,Brandy (You're a Fine Girl),Looking Glass,Looking Glass,189045,https://i.scdn.co/image/ab67616d00001e027d12d6d8dcffd1594123b3bd
@@ -53308,7 +53308,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-07-30T20:35:26Z,Pursuit Of Happiness - Extended Steve Aoki Remix,Kid Cudi,Pursuit Of Happiness,373627,
 2026-07-30T20:39:01Z,Vienna,Billy Joel,The Stranger (Legacy Edition),214240,
 2026-07-30T20:41:41Z,Lapada Dela - Ao Vivo,Grupo Menos É Mais,Confia,159323,
-2026-07-30T20:48:10Z,Last Night (feat. Keyshia Cole),Diddy,Press Play,388226,
+2026-07-30T20:48:10Z,Last Night (feat. Keyshia Cole),Diddy,Press Play,388226,https://i.scdn.co/image/ab67616d00001e0260c99c564024a5432e81eb5f
 2026-07-30T20:50:24Z,FAMOSINHA,Dj Caio Vieira,FAMOSINHA,133384,
 2026-07-30T20:55:02Z,Like Him (feat. Lola Young),"Tyler, The Creator",CHROMAKOPIA,278015,
 2026-07-30T20:59:05Z,Rave Na Praia,Menor Teteu,Rave Na Praia,203636,
@@ -53336,7 +53336,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-07-31T00:20:49Z,No Idea,Don Toliver,Heaven Or Hell,154424,
 2026-07-31T00:24:44Z,The Thrill,Wiz Khalifa,The Thrill,234334,
 2026-07-31T00:27:15Z,Como Faz Com Ela - Ao Vivo,Marília Mendonça,Marília Mendonça,150349,
-2026-07-31T00:30:17Z,Ela Só Quer Paz,Projota,Ela Só Quer Paz,174382,
+2026-07-31T00:30:17Z,Ela Só Quer Paz,Projota,Ela Só Quer Paz,174382,https://i.scdn.co/image/ab67616d00001e02b501713bca9876ca4a1e5fe6
 2026-07-31T00:33:29Z,Drops of Jupiter (Tell Me),Train,Drops Of Jupiter,191304,
 2026-07-31T00:36:40Z,Como Eu Quero - Live,Kid Abelha,Acústico,183438,
 2026-07-31T00:40:57Z,Favorite Girl,Justin Bieber,My World,256800,
@@ -53350,7 +53350,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-07-31T02:41:11Z,Woman,Doja Cat,Planet Her,108762,
 2026-07-31T02:45:42Z,Lembranças,Hungria,Lembranças,270597,
 2026-07-31T02:48:41Z,7 rings,Ariana Grande,"thank u, next",178627,
-2026-07-31T02:52:44Z,Promiscuous,Nelly Furtado,Loose,242293,
+2026-07-31T02:52:44Z,Promiscuous,Nelly Furtado,Loose,242293,https://i.scdn.co/image/ab67616d00001e02a6f439c8957170652f9410e2
 2026-07-31T02:54:04Z,Bilhete 2.0,Rashid,Crise,56489,https://i.scdn.co/image/ab67616d00001e02e3976f349fe9979cb2a9ccc5
 2026-07-31T02:55:18Z,Long Train Runnin',The Doobie Brothers,The Captain and Me,61510,
 2026-07-31T02:59:40Z,"Everyday (feat. Rod Stewart, Miguel & Mark Ronson)",A$AP Rocky,AT.LONG.LAST.A$AP,260991,
@@ -53394,14 +53394,14 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-07-31T18:00:01Z,Acenda o farol,Tim Maia,Brazilian Café,192027,https://i.scdn.co/image/ab67616d00001e02cfc9c0d3db640ea6bcf385f9
 2026-07-31T18:02:09Z,"Canción del Mariachi (Ilia Topuria ""El Matador"" Anthem)",Antonio Banderas,Mexico and Mariachis,127227,
 2026-07-31T19:56:12Z,Pra Você,Onze:20,Pra Você,134229,
-2026-07-31T20:03:31Z,Last Night (feat. Keyshia Cole),Diddy,Press Play,388226,
+2026-07-31T20:03:31Z,Last Night (feat. Keyshia Cole),Diddy,Press Play,388226,https://i.scdn.co/image/ab67616d00001e0260c99c564024a5432e81eb5f
 2026-07-31T20:07:27Z,Boa Sorte / Good Luck (feat. Ben Harper),Vanessa Da Mata,Sim,235600,
 2026-07-31T20:11:00Z,Tudo Vai Mudar,Tim Maia,Tim Maia 1980,212422,https://i.scdn.co/image/ab67616d00001e024fea586cefe2a4235a03b892
 2026-07-31T20:14:20Z,Pense em mim,Leandro & Leonardo,Sonho por Sonho,199320,
 2026-07-31T20:16:48Z,Ma Meilleure Ennemie (from the series Arcane League of Legends),Stromae,Ma Meilleure Ennemie (from the series Arcane League of Legends),147973,
 2026-07-31T20:20:14Z,Dracula,Tame Impala,Dracula,205309,
-2026-07-31T21:32:39Z,Ela Só Quer Paz,Projota,Ela Só Quer Paz,110986,
-2026-08-01T00:27:34Z,Ela Só Quer Paz,Projota,Ela Só Quer Paz,63396,
+2026-07-31T21:32:39Z,Ela Só Quer Paz,Projota,Ela Só Quer Paz,110986,https://i.scdn.co/image/ab67616d00001e02b501713bca9876ca4a1e5fe6
+2026-08-01T00:27:34Z,Ela Só Quer Paz,Projota,Ela Só Quer Paz,63396,https://i.scdn.co/image/ab67616d00001e02b501713bca9876ca4a1e5fe6
 2026-08-01T00:30:15Z,I Love You So,The Walters,I Love You So,160240,
 2026-08-01T00:32:58Z,Sem Sal - Ao Vivo,Marília Mendonça,"Todos Os Cantos, Vol. 1",162751,
 2026-08-01T00:36:19Z,O Destino Não Quis,Maneva,#Somosmaneva,200789,
@@ -53480,7 +53480,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-08-01T23:11:24Z,The Winner Takes It All,ABBA,Super Trouper,294720,
 2026-08-01T23:18:42Z,I Think We're Alone Now,Tiffany,Tiffany,436886,
 2026-08-01T23:22:14Z,"Night Fever - From ""Saturday Night Fever"" Soundtrack",Bee Gees,Greatest,212253,
-2026-08-01T23:26:05Z,Dancing Queen,ABBA,Arrival,230400,
+2026-08-01T23:26:05Z,Dancing Queen,ABBA,Arrival,230400,https://i.scdn.co/image/ab67616d00001e0270f7a1b35d5165c85b95a0e0
 2026-08-01T23:30:18Z,Heart Of Glass,Blondie,Greatest Hits: Blondie,252187,
 2026-08-01T23:34:01Z,Brother Louie,Modern Talking,Ready For Romance,222667,
 2026-08-01T23:37:59Z,Girls Just Want to Have Fun,Cyndi Lauper,She's So Unusual,238120,
@@ -53518,7 +53518,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-08-02T04:54:23Z,Shot Me Down (feat. Skylar Grey) - Radio Edit,David Guetta,Listen,191412,
 2026-08-02T04:56:49Z,Não Precisa Negar,Ricardo Valente,Não Precisa Negar,146277,
 2026-08-02T05:00:56Z,Am I Wrong,Nico & Vinz,Black Star Elephant,245867,https://i.scdn.co/image/ab67616d00001e02eb3c078694b007169dab4a4f
-2026-08-02T05:08:48Z,Promiscuous,Nelly Furtado,Loose,472096,
+2026-08-02T05:08:48Z,Promiscuous,Nelly Furtado,Loose,472096,https://i.scdn.co/image/ab67616d00001e02a6f439c8957170652f9410e2
 2026-08-02T05:12:13Z,Right Round,Flo Rida,R.O.O.T.S. (Route of Overcoming the Struggle),204640,
 2026-08-02T05:14:20Z,Senta Olhando Pra Mim,DJ Arana,M.B.D.T,119720,
 2026-08-02T05:16:37Z,Não Me Deixe Sozinho,Nego do Borel,Nego Resolve,128099,
@@ -53549,7 +53549,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-08-02T07:26:29Z,Forró e Desmantelo,Manim Vaqueiro,SENTIMENTO,162647,
 2026-08-02T07:29:38Z,Vou Ter Que Superar - Ao Vivo,Matheus & Kauan,Tem Moda Pra Tudo,189059,
 2026-08-02T07:32:38Z,Balanço da Rede,Matheus Fernandes,Balanço da Rede,178993,
-2026-08-02T07:35:58Z,Dancing Queen,ABBA,Arrival,200105,
+2026-08-02T07:35:58Z,Dancing Queen,ABBA,Arrival,200105,https://i.scdn.co/image/ab67616d00001e0270f7a1b35d5165c85b95a0e0
 2026-08-02T07:38:29Z,Love Me Not,Ravyn Lenae,Love Me Not / Love Is Blind,146838,
 2026-08-02T07:44:25Z,Gimme! Gimme! Gimme! (A Man After Midnight),ABBA,Voulez-Vous,151928,https://i.scdn.co/image/ab67616d00001e02aa22899360d8ba6704732dec
 2026-08-02T19:37:14Z,Gimme! Gimme! Gimme! (A Man After Midnight),ABBA,Voulez-Vous,140941,https://i.scdn.co/image/ab67616d00001e02aa22899360d8ba6704732dec
@@ -53776,7 +53776,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-08-08T06:51:23Z,Brandy (You're a Fine Girl),Looking Glass,Looking Glass,189045,https://i.scdn.co/image/ab67616d00001e027d12d6d8dcffd1594123b3bd
 2026-08-08T21:51:49Z,Hit 'Em Up - Single Version,2Pac,Greatest Hits,226366,
 2026-08-08T21:53:49Z,Hit 'Em Up - Single Version,2Pac,Greatest Hits,86261,
-2026-08-08T21:57:52Z,Promiscuous,Nelly Furtado,Loose,242293,
+2026-08-08T21:57:52Z,Promiscuous,Nelly Furtado,Loose,242293,https://i.scdn.co/image/ab67616d00001e02a6f439c8957170652f9410e2
 2026-08-08T22:16:13Z,Renegade,Styx,Pieces Of Eight,242202,
 2026-08-08T22:19:32Z,Stand By Me,Ben E. King,Don't Play That Song,180056,
 2026-08-08T22:25:12Z,Let's Groove,"Earth, Wind & Fire",Raise!,339018,
@@ -53833,7 +53833,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-08-12T00:06:37Z,Convite de Casamento,Gian & Giovani,Boate Azul,253277,
 2026-08-12T00:08:45Z,"Canción del Mariachi (Ilia Topuria ""El Matador"" Anthem)",Antonio Banderas,Mexico and Mariachis,127227,
 2026-08-12T09:50:25Z,WY@,Brent Faiyaz,WY@,208038,
-2026-08-12T09:56:54Z,Last Night (feat. Keyshia Cole),Diddy,Press Play,388226,
+2026-08-12T09:56:54Z,Last Night (feat. Keyshia Cole),Diddy,Press Play,388226,https://i.scdn.co/image/ab67616d00001e0260c99c564024a5432e81eb5f
 2026-08-12T10:01:30Z,Se For Amor,João Gomes,Eu Tenho a Senha,239928,
 2026-08-12T10:11:38Z,Let's Groove,"Earth, Wind & Fire",Raise!,164764,
 2026-08-12T17:47:46Z,Let's Groove,"Earth, Wind & Fire",Raise!,341015,
@@ -53869,7 +53869,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-08-14T10:11:50Z,Lisboa,ANAVITÓRIA,COR,219303,
 2026-08-14T10:12:55Z,Aqui Em BH Ninguém É de Ninguém,Dj Scar,Aqui Em BH Ninguém É de Ninguém,64102,
 2026-08-14T17:47:16Z,Nada Nada (Ao Vivo),Henrique & Juliano,Novas Histórias (Ao Vivo),156722,
-2026-08-14T17:52:06Z,Dancing Queen,ABBA,Arrival,230400,
+2026-08-14T17:52:06Z,Dancing Queen,ABBA,Arrival,230400,https://i.scdn.co/image/ab67616d00001e0270f7a1b35d5165c85b95a0e0
 2026-08-14T18:02:09Z,Giro Loko,DJ BOY,Giro Loko,451765,
 2026-08-14T18:05:05Z,Ô Queiroz - Ao Vivo,Grupo Revelação,Ô Queiroz,175488,
 2026-08-14T18:21:32Z,Delírios,FBC,BAILE,218985,https://i.scdn.co/image/ab67616d00001e02c271d7a3bea39f24885be0af
@@ -54196,7 +54196,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-08-21T23:33:00Z,Não Sei Se Comento,Doazin,Não Sei Se Comento,180000,
 2026-08-22T17:01:01Z,I Don't Know What to Do - Radio Edit,Tiko's Groove,I Don't Know What to Do,172544,
 2026-08-22T17:07:11Z,Eterno Amor,Sampa Crew,Sampa Crew,34496,
-2026-08-22T17:09:19Z,Promiscuous,Nelly Furtado,Loose,64917,
+2026-08-22T17:09:19Z,Promiscuous,Nelly Furtado,Loose,64917,https://i.scdn.co/image/ab67616d00001e02a6f439c8957170652f9410e2
 2026-08-22T17:15:06Z,Pique da Ritmada,Nick,Pique da Ritmada,131051,https://i.scdn.co/image/ab67616d00001e021f6e49d4137c4050c9c2fe29
 2026-08-22T17:16:20Z,Pé na Areia 🍀,Mc IG,Pé na Areia 🍀,73472,
 2026-08-22T17:17:29Z,The Days,Chrystal,The Days,59797,
@@ -54268,7 +54268,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-08-24T01:45:44Z,back to friends,sombr,I Barely Know Her,49000,
 2026-08-24T01:49:30Z,Training Season,Dua Lipa,Radical Optimism,209370,
 2026-08-24T01:52:51Z,Cold Heart - PNAU Remix,Elton John,The Lockdown Sessions,201655,
-2026-08-24T01:56:40Z,Electric Feel,MGMT,Oracular Spectacular,228541,
+2026-08-24T01:56:40Z,Electric Feel,MGMT,Oracular Spectacular,228541,https://i.scdn.co/image/ab67616d00001e02abdf7749aeb5229dbf305f03
 2026-08-24T02:00:15Z,One Kiss (with Dua Lipa),Calvin Harris,96 Months,214734,
 2026-08-24T02:03:18Z,Don't Start Now,Dua Lipa,Future Nostalgia,182824,
 2026-08-24T02:06:40Z,Levitating (feat. DaBaby),Dua Lipa,Future Nostalgia,202973,
@@ -54382,7 +54382,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-08-29T15:02:38Z,Photograph,Def Leppard,Pyromania,247962,
 2026-08-29T15:05:38Z,Stand By Me,Ben E. King,Don't Play That Song,180056,
 2026-08-29T15:08:54Z,Pirocada Quente,MC Jvila,Pirocada Quente,195692,https://i.scdn.co/image/ab67616d00001e024845b542d9b350a085aff720
-2026-08-29T19:40:04Z,Yeah! (feat. Lil Jon & Ludacris),USHER,Confessions (Expanded Edition),102305,
+2026-08-29T19:40:04Z,Yeah! (feat. Lil Jon & Ludacris),USHER,Confessions (Expanded Edition),102305,https://i.scdn.co/image/ab67616d00001e02365b3fb800c19f7ff72602da
 2026-08-29T20:44:11Z,Lancei Meu Foguetão,MC Vinny,Lancei Meu Foguetão,173364,
 2026-08-29T20:52:09Z,Medley Relíquia,TOMAS,Medley Relíquia,477090,
 2026-08-29T22:57:56Z,Medley Relíquia,TOMAS,Medley Relíquia,253498,
@@ -54419,13 +54419,13 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-08-31T17:59:57Z,BEBIDA DROGA E SEXO,Mc Neguinho do Morro,BEBIDA DROGA E SEXO,162461,
 2026-08-31T18:03:13Z,Pirocada Quente,MC Jvila,Pirocada Quente,195692,https://i.scdn.co/image/ab67616d00001e024845b542d9b350a085aff720
 2026-08-31T18:10:42Z,Hotel Room Service,Pitbull,Pitbull Starring In Rebelution,224091,https://i.scdn.co/image/ab67616d00001e02a511f69870fa68e7ba78c099
-2026-08-31T23:57:29Z,Electric Feel,MGMT,Oracular Spectacular,229640,
+2026-08-31T23:57:29Z,Electric Feel,MGMT,Oracular Spectacular,229640,https://i.scdn.co/image/ab67616d00001e02abdf7749aeb5229dbf305f03
 2026-09-01T00:02:03Z,Gauchinha,DJ Japa NK,Beat Que Te Deixa Alerta,273327,
 2026-09-01T00:05:24Z,O Destino Não Quis,Maneva,#Somosmaneva,200789,
 2026-09-01T00:08:31Z,Bang Bang,K'NAAN,Troubadour,186533,
 2026-09-01T00:11:23Z,FANTASMA (versão GORDÃO DO PC),GORDÃO DO PC,FANTASMA (versão GORDÃO DO PC),171163,
-2026-09-01T09:45:46Z,Promiscuous,Nelly Furtado,Loose,96056,
-2026-09-01T09:50:20Z,Promiscuous,Nelly Furtado,Loose,243291,
+2026-09-01T09:45:46Z,Promiscuous,Nelly Furtado,Loose,96056,https://i.scdn.co/image/ab67616d00001e02a6f439c8957170652f9410e2
+2026-09-01T09:50:20Z,Promiscuous,Nelly Furtado,Loose,243291,https://i.scdn.co/image/ab67616d00001e02a6f439c8957170652f9410e2
 2026-09-01T09:54:37Z,Many Men (Wish Death),50 Cent,Get Rich Or Die Tryin',256240,
 2026-09-01T09:58:10Z,Malokeiro Sorridente,Mc Kevin,Malokeiro Sorridente,212000,
 2026-09-01T10:01:13Z,Dois Corações,Melim,Melim,182993,
@@ -54434,7 +54434,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-09-01T10:10:03Z,Tá Escrito,Grupo Revelação,Ao Vivo No Morro,233387,
 2026-09-01T17:35:36Z,Homecoming,Kanye West,Graduation,166296,https://i.scdn.co/image/ab67616d00001e0226f7f19c7f0381e56156c94a
 2026-09-01T17:36:16Z,Homecoming,Kanye West,Graduation,37197,https://i.scdn.co/image/ab67616d00001e0226f7f19c7f0381e56156c94a
-2026-09-01T17:40:07Z,Dancing Queen,ABBA,Arrival,230400,
+2026-09-01T17:40:07Z,Dancing Queen,ABBA,Arrival,230400,https://i.scdn.co/image/ab67616d00001e0270f7a1b35d5165c85b95a0e0
 2026-09-01T17:42:59Z,Putaria Com as Piranhas do Helipa,MC Guh SR,Putaria Com as Piranhas do Helipa,171025,
 2026-09-01T17:46:58Z,Tentei Te Esquecer,Matogrosso & Mathias,Mistério,239101,
 2026-09-01T17:50:08Z,Keep On Rising (feat. Michelle Shellers),Ian Carey,Keep On Rising (feat. Michelle Shellers),189240,
@@ -54458,7 +54458,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-09-02T10:46:55Z,I Believe to My Soul,Ray Charles,The Genius Sings the Blues,181373,
 2026-09-02T10:52:24Z,Jorge da Capadócia,Racionais MC's,Sobrevivendo no Inferno,167733,
 2026-09-02T11:01:17Z,Waiting in the Weeds,Eagles,Long Road out of Eden,466453,
-2026-09-02T11:05:24Z,Dancing Queen,ABBA,Arrival,230400,
+2026-09-02T11:05:24Z,Dancing Queen,ABBA,Arrival,230400,https://i.scdn.co/image/ab67616d00001e0270f7a1b35d5165c85b95a0e0
 2026-09-02T11:09:31Z,I Think We're Alone Now,Tiffany,Tiffany,228840,
 2026-09-02T11:12:34Z,"Holding Out for a Hero - From ""Footloose"" Soundtrack",Bonnie Tyler,Secret Dreams and Forbidden Fire,183247,
 2026-09-02T11:17:07Z,Lay All Your Love On Me,ABBA,ABBA Gold,272507,
@@ -54612,8 +54612,8 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-09-03T14:55:14Z,He's the Greatest Dancer - 1995 Remaster,Sister Sledge,We Are Family,375400,
 2026-09-03T14:59:24Z,Out of Touch,Daryl Hall & John Oates,The Very Best Of,249040,https://i.scdn.co/image/ab67616d00001e020320feb23e4090969b931fac
 2026-09-03T15:02:30Z,That's the Way (I Like It) - 2004 Remaster,KC & The Sunshine Band,KC & the Sunshine Band,185107,
-2026-09-03T15:38:54Z,Electric Feel,MGMT,Oracular Spectacular,176327,
-2026-09-03T15:40:14Z,Electric Feel,MGMT,Oracular Spectacular,53313,
+2026-09-03T15:38:54Z,Electric Feel,MGMT,Oracular Spectacular,176327,https://i.scdn.co/image/ab67616d00001e02abdf7749aeb5229dbf305f03
+2026-09-03T15:40:14Z,Electric Feel,MGMT,Oracular Spectacular,53313,https://i.scdn.co/image/ab67616d00001e02abdf7749aeb5229dbf305f03
 2026-09-03T15:47:46Z,Ainda Gosto Dela,Skank,#1 Hits,313107,
 2026-09-03T16:20:11Z,Sunrise,Simply Red,Home,199040,
 2026-09-03T16:28:35Z,One More Time,Daft Punk,Discovery,172194,
@@ -54687,7 +54687,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-09-04T13:02:08Z,Inner Light,Elderbrook,Inner Light,257985,
 2026-09-04T13:06:09Z,Be My Lover,La Bouche,Sweet Dreams,241133,
 2026-09-04T13:15:01Z,"Night Fever - From ""Saturday Night Fever"" Soundtrack",Bee Gees,Greatest,212253,
-2026-09-04T13:18:52Z,Dancing Queen,ABBA,Arrival,230400,
+2026-09-04T13:18:52Z,Dancing Queen,ABBA,Arrival,230400,https://i.scdn.co/image/ab67616d00001e0270f7a1b35d5165c85b95a0e0
 2026-09-04T13:26:43Z,Funkytown,Lipps Inc.,Mouth To Mouth,470347,
 2026-09-04T13:29:30Z,Hazy Shade of Winter,The Bangles,The Essential Bangles,167160,
 2026-09-04T13:34:28Z,Stand Back,Stevie Nicks,Timespace - The Best Of Stevie Nicks,297093,
@@ -54753,7 +54753,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-09-05T17:30:12Z,Beautiful,Akon,Freedom,312876,
 2026-09-05T17:34:06Z,Girls Just Want to Have Fun,Cyndi Lauper,She's So Unusual,234204,
 2026-09-05T17:38:07Z,Time After Time,Cyndi Lauper,She's So Unusual,240882,
-2026-09-05T17:41:57Z,Dancing Queen,ABBA,Arrival,230326,
+2026-09-05T17:41:57Z,Dancing Queen,ABBA,Arrival,230326,https://i.scdn.co/image/ab67616d00001e0270f7a1b35d5165c85b95a0e0
 2026-09-05T17:45:58Z,Be My Lover,La Bouche,Sweet Dreams,241068,
 2026-09-05T17:50:46Z,Boogie Wonderland (with The Emotions),"Earth, Wind & Fire",I Am,287987,
 2026-09-05T17:54:19Z,"Night Fever - From ""Saturday Night Fever"" Soundtrack",Bee Gees,Greatest,212156,
@@ -54877,7 +54877,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-09-06T22:35:31Z,Fancy Footwork,Chromeo,Fancy Footwork,197978,
 2026-09-06T22:39:02Z,All That She Wants,Ace of Base,The Sign,211175,
 2026-09-06T22:42:45Z,Say It Right,Nelly Furtado,Loose,223073,
-2026-09-06T22:46:47Z,Promiscuous,Nelly Furtado,Loose,242180,
+2026-09-06T22:46:47Z,Promiscuous,Nelly Furtado,Loose,242180,https://i.scdn.co/image/ab67616d00001e02a6f439c8957170652f9410e2
 2026-09-06T22:50:25Z,Let's Get It Started - Spike Mix,Black Eyed Peas,Elephunk,217453,
 2026-09-06T22:54:49Z,Champagne Showers,LMFAO,Sorry For Party Rocking,264088,
 2026-09-06T22:59:00Z,"Me, Myself & I",G-Eazy,When It's Dark Out,251355,
@@ -55010,8 +55010,8 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-09-08T13:54:18Z,Blame (feat. John Newman),Calvin Harris,Motion,212960,
 2026-09-08T13:57:38Z,TiK ToK,Kesha,Animal (Expanded Edition),199693,
 2026-09-08T14:01:03Z,Right Round,Flo Rida,R.O.O.T.S. (Route of Overcoming the Struggle),204640,
-2026-09-08T14:05:06Z,Promiscuous,Nelly Furtado,Loose,242293,
-2026-09-08T14:09:09Z,Promiscuous,Nelly Furtado,Loose,242293,
+2026-09-08T14:05:06Z,Promiscuous,Nelly Furtado,Loose,242293,https://i.scdn.co/image/ab67616d00001e02a6f439c8957170652f9410e2
+2026-09-08T14:09:09Z,Promiscuous,Nelly Furtado,Loose,242293,https://i.scdn.co/image/ab67616d00001e02a6f439c8957170652f9410e2
 2026-09-08T14:12:25Z,Sexy Bitch (feat. Akon),David Guetta,One More Love,195853,https://i.scdn.co/image/ab67616d00001e021813115ff10c5f5ae028321d
 2026-09-08T14:15:22Z,The Nights,Avicii,The Days / Nights,176658,https://i.scdn.co/image/ab67616d00001e020ae4f4d42e4a09f3a29f64ad
 2026-09-08T14:20:20Z,International Love (feat. Chris Brown),Pitbull,Planet Pit (Deluxe Version),227280,
@@ -55141,7 +55141,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-09-09T14:53:46Z,Hollaback Girl,Gwen Stefani,Love. Angel. Music. Baby.,199853,
 2026-09-09T14:57:44Z,SOS,Rihanna,A Girl Like Me,238920,
 2026-09-09T15:02:30Z,On The Floor,Jennifer Lopez,Love?,284867,
-2026-09-09T15:06:35Z,4 Minutes (feat. Justin Timberlake and Timbaland),Madonna,Hard Candy,245080,
+2026-09-09T15:06:35Z,4 Minutes (feat. Justin Timberlake and Timbaland),Madonna,Hard Candy,245080,https://i.scdn.co/image/ab67616d00001e020254cb69386bd62f83f90c6b
 2026-09-09T15:11:32Z,Shut Up,Black Eyed Peas,Elephunk,296187,
 2026-09-09T15:14:53Z,Bye Bye Bye,*NSYNC,No Strings Attached,200400,
 2026-09-09T15:19:01Z,The Sweet Escape,Gwen Stefani,The Sweet Escape,246467,
@@ -55185,7 +55185,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-09-09T17:43:37Z,Feeling Myself,Nicki Minaj,The Pinkprint,122016,
 2026-09-09T17:48:31Z,Bad Romance,Lady Gaga,The Fame Monster,294573,
 2026-09-09T17:52:39Z,Obsessed,Mariah Carey,Memoirs of an imperfect Angel,242200,
-2026-09-09T17:56:42Z,Promiscuous,Nelly Furtado,Loose,242293,
+2026-09-09T17:56:42Z,Promiscuous,Nelly Furtado,Loose,242293,https://i.scdn.co/image/ab67616d00001e02a6f439c8957170652f9410e2
 2026-09-09T18:06:08Z,Levitating,Dua Lipa,Future Nostalgia,198781,
 2026-09-10T01:29:10Z,O Verão Está Chegando,Mc Davi,O Verão Está Chegando,149300,
 2026-09-10T01:33:43Z,Last Train to London,Electric Light Orchestra,Discovery,272649,https://i.scdn.co/image/ab67616d00001e0237e78b6638f7737adee73d6f
@@ -55197,7 +55197,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-09-10T09:54:16Z,menina solta,GIULIA BE,menina solta,150026,
 2026-09-10T09:56:24Z,a última dança,Link do Zap,a última dança,126511,
 2026-09-10T09:59:00Z,Vou Te Assumir,Lipe Lucena,Sentimento E Ousadia,155595,
-2026-09-10T10:03:10Z,Yeah! (feat. Lil Jon & Ludacris),USHER,Confessions (Expanded Edition),250373,
+2026-09-10T10:03:10Z,Yeah! (feat. Lil Jon & Ludacris),USHER,Confessions (Expanded Edition),250373,https://i.scdn.co/image/ab67616d00001e02365b3fb800c19f7ff72602da
 2026-09-10T10:06:52Z,Pé Na Areia,Diogo Nogueira,Pé Na Areia,220866,
 2026-09-10T10:11:19Z,Don't Stop The Music,Rihanna,Good Girl Gone Bad: Reloaded,267080,
 2026-09-10T10:24:44Z,Vou Ter Que Superar - Ao Vivo,Matheus & Kauan,Tem Moda Pra Tudo,189059,
@@ -55346,7 +55346,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-09-11T10:57:55Z,Saudades do Tempo,Maneva,Tempo de Paz,238889,https://i.scdn.co/image/ab67616d00001e027e88068f20be39f102e19b43
 2026-09-11T11:00:31Z,Amanhã Pinote,Mc Rodrigo do CN,Amanhã Pinote,155541,
 2026-09-11T11:04:34Z,Say It Right,Nelly Furtado,Loose,223080,
-2026-09-11T11:09:34Z,Yeah! (feat. Lil Jon & Ludacris),USHER,Confessions (Expanded Edition),250373,
+2026-09-11T11:09:34Z,Yeah! (feat. Lil Jon & Ludacris),USHER,Confessions (Expanded Edition),250373,https://i.scdn.co/image/ab67616d00001e02365b3fb800c19f7ff72602da
 2026-09-11T11:29:29Z,Lembranças,Hungria,Lembranças,270597,
 2026-09-11T11:52:06Z,Bebê Vem Me Procurar,Os Barões Da Pisadinha,Batom de Ouro,131206,https://i.scdn.co/image/ab67616d00001e02cebd12fd46a298c3321f4358
 2026-09-11T11:55:43Z,Love Me Not,Ravyn Lenae,Love Me Not / Love Is Blind,213466,
@@ -55391,7 +55391,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-09-11T15:52:06Z,Shut Up,Black Eyed Peas,Elephunk,155786,
 2026-09-11T15:53:24Z,Miserlou,Dick Dale & His Del-Tones,Surfer's Choice,78049,
 2026-09-11T15:57:32Z,Pump It,Black Eyed Peas,Monkey Business,213066,
-2026-09-11T16:02:05Z,Where Is The Love?,Black Eyed Peas,Elephunk,272533,
+2026-09-11T16:02:05Z,Where Is The Love?,Black Eyed Peas,Elephunk,272533,https://i.scdn.co/image/ab67616d00001e025db09bde92cc685403d7068f
 2026-09-11T16:06:24Z,Just the Two of Us (feat. Bill Withers) - Edit,"Grover Washington, Jr.",Lean on Me: The Best of Bill Withers,237373,https://i.scdn.co/image/ab67616d00001e02f8560af696925c50080dcc35
 2026-09-11T16:11:22Z,Just the Two of Us (feat. Bill Withers) - Edit,"Grover Washington, Jr.",Lean on Me: The Best of Bill Withers,296722,https://i.scdn.co/image/ab67616d00001e02f8560af696925c50080dcc35
 2026-09-11T16:15:21Z,Just the Two of Us (feat. Bill Withers) - Edit,"Grover Washington, Jr.",Lean on Me: The Best of Bill Withers,233581,https://i.scdn.co/image/ab67616d00001e02f8560af696925c50080dcc35
@@ -55463,7 +55463,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-09-13T01:34:54Z,Feel So Close - Radio Edit,Calvin Harris,18 Months,206404,
 2026-09-13T01:38:57Z,SexyBack (feat. Timbaland),Justin Timberlake,FutureSex/LoveSounds,242548,
 2026-09-13T01:42:49Z,Rain Over Me (feat. Marc Anthony),Pitbull,Planet Pit (Deluxe Version),231525,
-2026-09-13T01:46:54Z,4 Minutes (feat. Justin Timberlake and Timbaland),Madonna,Hard Candy,244972,
+2026-09-13T01:46:54Z,4 Minutes (feat. Justin Timberlake and Timbaland),Madonna,Hard Candy,244972,https://i.scdn.co/image/ab67616d00001e020254cb69386bd62f83f90c6b
 2026-09-13T01:52:25Z,Rhythm Is a Dancer,SNAP!,The Madman's Return,330868,
 2026-09-13T03:00:19Z,Out of Touch,Daryl Hall & John Oates,The Very Best Of,89475,https://i.scdn.co/image/ab67616d00001e020320feb23e4090969b931fac
 2026-09-13T03:03:00Z,Out of Touch,Daryl Hall & John Oates,The Very Best Of,158907,https://i.scdn.co/image/ab67616d00001e020320feb23e4090969b931fac
@@ -55529,7 +55529,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-09-13T19:06:17Z,Renegade,Styx,Pieces Of Eight,257226,
 2026-09-13T19:09:21Z,Basta Você Me Ligar - Ao Vivo,Os Barões Da Pisadinha,DVD Novo dos Barões da Pisadinha Ao Vivo,182976,
 2026-09-13T19:13:05Z,My Boo,USHER,Confessions (Expanded Edition),223440,
-2026-09-13T19:19:42Z,Last Night (feat. Keyshia Cole),Diddy,Press Play,388226,
+2026-09-13T19:19:42Z,Last Night (feat. Keyshia Cole),Diddy,Press Play,388226,https://i.scdn.co/image/ab67616d00001e0260c99c564024a5432e81eb5f
 2026-09-13T19:24:55Z,Ainda Gosto Dela,Skank,#1 Hits,313106,
 2026-09-13T19:28:26Z,Garçon,Reginaldo Rossi,Teu Melhor Amigo,210066,
 2026-09-13T19:30:33Z,a última dança,Link do Zap,a última dança,126511,
@@ -55664,7 +55664,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-09-14T17:37:03Z,Wake Me Up Before You Go-Go,Wham!,Make It Big,231333,
 2026-09-14T17:40:27Z,Pirocada Quente,MC Jvila,Pirocada Quente,195692,https://i.scdn.co/image/ab67616d00001e024845b542d9b350a085aff720
 2026-09-14T17:43:27Z,Adorei - Ao Vivo,Grupo Menos É Mais,Plano Piloto,179452,
-2026-09-14T17:47:17Z,Electric Feel,MGMT,Oracular Spectacular,229640,
+2026-09-14T17:47:17Z,Electric Feel,MGMT,Oracular Spectacular,229640,https://i.scdn.co/image/ab67616d00001e02abdf7749aeb5229dbf305f03
 2026-09-14T17:49:54Z,Vou Te Assumir,Lipe Lucena,Sentimento E Ousadia,155595,
 2026-09-14T17:52:09Z,Edge of Desire,Jonas Blue,Edge of Desire,134905,
 2026-09-14T17:55:25Z,Bbzão da Boca Inchada,Mc Negão Original,Bbzão da Boca Inchada,195692,
@@ -55683,14 +55683,14 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-09-15T10:02:16Z,Palco,Gilberto Gil,Luar,425608,
 2026-09-15T10:05:43Z,Grease - 2007 Remaster,Frankie Valli,Frankie Valli...Is The Word,207306,
 2026-09-15T10:10:23Z,Would I Lie To You?,Charles & Eddie,Duophonic,279600,
-2026-09-15T10:20:05Z,Where Is The Love?,Black Eyed Peas,Elephunk,272533,
+2026-09-15T10:20:05Z,Where Is The Love?,Black Eyed Peas,Elephunk,272533,https://i.scdn.co/image/ab67616d00001e025db09bde92cc685403d7068f
 2026-09-15T10:24:35Z,OMG (feat. will.i.am),USHER,Raymond v Raymond (Expanded Edition),269493,
 2026-09-15T10:28:29Z,Give It To Me,Timbaland,Shock Value,234026,
 2026-09-15T10:31:56Z,This Love,Maroon 5,Songs About Jane: 10th Anniversary Edition,206200,
 2026-09-15T10:34:54Z,Crazy,Gnarls Barkley,St. Elsewhere,177933,
 2026-09-15T10:38:38Z,My Boo,USHER,Confessions (Expanded Edition),223440,
 2026-09-15T10:54:10Z,Latch,Disclosure,Settle,310667,
-2026-09-15T10:58:39Z,Nothin' on You (feat. Bruno Mars),B.o.B,B.o.B Presents: The Adventures of Bobby Ray,268320,
+2026-09-15T10:58:39Z,Nothin' on You (feat. Bruno Mars),B.o.B,B.o.B Presents: The Adventures of Bobby Ray,268320,https://i.scdn.co/image/ab67616d00001e02caa23612279c2d059a0d3a82
 2026-09-15T11:03:06Z,Yellow,Coldplay,Parachutes,266773,
 2026-09-15T11:14:47Z,"Young, Wild & Free (feat. Bruno Mars)",Snoop Dogg,Mac and Devin Go to High School (Music from and Inspired by the Movie),216449,
 2026-09-15T11:17:37Z,Várias Queixas,Gilsons,Várias Queixas,170109,
@@ -56043,7 +56043,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-09-19T23:01:49Z,Não Me Deixe Só,Vanessa Da Mata,Vanessa da Mata,189604,
 2026-09-19T23:02:19Z,Amor Meu Grande Amor,Angela Ro Ro,Angela Roro,30009,
 2026-09-20T00:20:22Z,Pump It,Black Eyed Peas,Monkey Business,274424,
-2026-09-20T00:21:07Z,Where Is The Love?,Black Eyed Peas,Elephunk,43463,
+2026-09-20T00:21:07Z,Where Is The Love?,Black Eyed Peas,Elephunk,43463,https://i.scdn.co/image/ab67616d00001e025db09bde92cc685403d7068f
 2026-09-20T00:26:02Z,Shut Up,Black Eyed Peas,Elephunk,294810,
 2026-09-20T00:27:08Z,The Time (Dirty Bit),Black Eyed Peas,The Beginning,31083,
 2026-09-20T00:29:55Z,Chove Chuva,Jorge Ben Jor,Samba Esquema Novo,88640,
@@ -56135,7 +56135,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-09-21T11:36:56Z,Jolene,Dolly Parton,Jolene,161533,
 2026-09-21T11:41:59Z,Smalltown Boy,Bronski Beat,The Age of Consent,302413,
 2026-09-21T11:44:44Z,California Dreamin' - Mono Version,The Mamas & The Papas,If You Can Believe Your Eyes And Ears,164560,
-2026-09-21T11:49:38Z,Dancing Queen,ABBA,Arrival,230400,
+2026-09-21T11:49:38Z,Dancing Queen,ABBA,Arrival,230400,https://i.scdn.co/image/ab67616d00001e0270f7a1b35d5165c85b95a0e0
 2026-09-21T11:53:41Z,La Isla Bonita,Madonna,True Blue,242733,
 2026-09-21T11:54:32Z,Rock with You - Single Version,Michael Jackson,Off the Wall,49105,
 2026-09-21T13:21:43Z,Rock with You - Single Version,Michael Jackson,Off the Wall,169753,
@@ -56464,7 +56464,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-09-24T23:54:50Z,Like a Prayer,Madonna,Like a Prayer,340866,
 2026-09-24T23:58:36Z,Fantasy - Single Version,"Earth, Wind & Fire","The Best Of Earth, Wind & Fire Vol. 1",225501,
 2026-09-25T00:03:11Z,Lay All Your Love On Me,ABBA,Super Trouper,274466,
-2026-09-25T00:07:02Z,Dancing Queen,ABBA,Arrival,230400,
+2026-09-25T00:07:02Z,Dancing Queen,ABBA,Arrival,230400,https://i.scdn.co/image/ab67616d00001e0270f7a1b35d5165c85b95a0e0
 2026-09-25T00:11:14Z,"Take My Breath Away - Love Theme from ""Top Gun""",Berlin,TOP GUN/SOUNDTRACK,251733,
 2026-09-25T00:16:10Z,The Winner Takes It All,ABBA,Super Trouper,294720,
 2026-09-25T00:20:15Z,Love Is A Battlefield,Pat Benatar,The Collection,245400,
@@ -56530,7 +56530,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-09-25T14:13:55Z,Balada Louca [feat. João Neto & Frederico] - Ao Vivo,Munhoz & Mariano,Ao Vivo Em Campo Grande - Vol. II,197773,
 2026-09-25T14:17:37Z,Day 'N' Nite (Nightmare),Kid Cudi,Man On The Moon: The End Of Day,221240,
 2026-09-25T14:20:00Z,ASTROTHUNDER,Travis Scott,ASTROWORLD,142969,https://i.scdn.co/image/ab67616d00001e02daec894c14c0ca42d76eeb32
-2026-09-25T14:23:50Z,Electric Feel,MGMT,Oracular Spectacular,229640,
+2026-09-25T14:23:50Z,Electric Feel,MGMT,Oracular Spectacular,229640,https://i.scdn.co/image/ab67616d00001e02abdf7749aeb5229dbf305f03
 2026-09-25T14:28:14Z,Andei Só - Ao Vivo,Natiruts,Natiruts Acústico no Rio de Janeiro (Ao Vivo),263107,https://i.scdn.co/image/ab67616d00001e02f0b26efb4f60c433c7915d07
 2026-09-25T14:31:14Z,Adorei - Ao Vivo,Grupo Menos É Mais,Plano Piloto,179452,
 2026-09-25T14:33:30Z,This is My Time,Lecrae,This is My Time,135760,
@@ -56720,7 +56720,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-09-28T23:07:23Z,Heads Will Roll - A-Trak Remix,Yeah Yeah Yeahs,Heads Will Roll,133704,
 2026-09-29T04:09:10Z,Pursuit Of Happiness - Extended Steve Aoki Remix,Kid Cudi,Pursuit Of Happiness,216614,
 2026-09-29T09:47:29Z,Pursuit Of Happiness - Extended Steve Aoki Remix,Kid Cudi,Pursuit Of Happiness,237248,
-2026-09-29T09:51:18Z,Electric Feel,MGMT,Oracular Spectacular,229640,
+2026-09-29T09:51:18Z,Electric Feel,MGMT,Oracular Spectacular,229640,https://i.scdn.co/image/ab67616d00001e02abdf7749aeb5229dbf305f03
 2026-09-29T09:56:12Z,Tennessee Whiskey,Chris Stapleton,Traveller,293293,
 2026-09-29T09:59:07Z,The Great Gig in the Sky,Pink Floyd,The Dark Side of the Moon,162842,
 2026-09-29T10:03:00Z,Everybody (Backstreet's Back) - Radio Edit,Backstreet Boys,Backstreet's Back,225360,
@@ -56823,7 +56823,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-09-29T17:42:58Z,Crystal,Fleetwood Mac,Fleetwood Mac,314267,https://i.scdn.co/image/ab67616d00001e024fb043195e8d07e72edc7226
 2026-09-29T17:46:26Z,Gold Digger,Kanye West,Late Registration,207627,https://i.scdn.co/image/ab67616d00001e02428d2255141c2119409a31b2
 2026-09-29T17:50:37Z,WHAT TO DO? (feat. Don Toliver),JACKBOYS,JACKBOYS,250142,https://i.scdn.co/image/ab67616d00001e02b920fc01c37be38130418a34
-2026-09-29T17:51:43Z,Ela Só Quer Paz,Projota,Ela Só Quer Paz,66241,
+2026-09-29T17:51:43Z,Ela Só Quer Paz,Projota,Ela Só Quer Paz,66241,https://i.scdn.co/image/ab67616d00001e02b501713bca9876ca4a1e5fe6
 2026-09-29T22:22:26Z,Andei Só - Ao Vivo,Natiruts,Natiruts Acústico no Rio de Janeiro (Ao Vivo),196789,https://i.scdn.co/image/ab67616d00001e02f0b26efb4f60c433c7915d07
 2026-09-29T22:26:45Z,"Só Era Pix, Não Era Amor",Mc IG,O Que O Igor Guilherme Anda Pensando ?,251570,https://i.scdn.co/image/ab67616d00001e0264edffc1d6b3c59761f87963
 2026-09-29T22:31:08Z,You're So Vain,Carly Simon,No Secrets,258411,
@@ -56841,7 +56841,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-09-30T02:25:47Z,Talking Body,Tove Lo,Queen Of The Clouds,36891,
 2026-09-30T02:30:49Z,In the Closet,Michael Jackson,Dangerous,392176,
 2026-09-30T02:35:31Z,My Lovin' (You're Never Gonna Get It),En Vogue,Funky Divas,281613,
-2026-09-30T02:37:25Z,4 Minutes (feat. Justin Timberlake and Timbaland),Madonna,Hard Candy,113186,
+2026-09-30T02:37:25Z,4 Minutes (feat. Justin Timberlake and Timbaland),Madonna,Hard Candy,113186,https://i.scdn.co/image/ab67616d00001e020254cb69386bd62f83f90c6b
 2026-09-30T09:49:46Z,The Door,Teddy Swims,I've Tried Everything But Therapy (Part 1),212649,
 2026-09-30T09:53:52Z,Ela Só Pensa em Beijar (Se Ela Dança Eu Danço) Rmx DJ Marlboro,MC Leozinho,Funk Brasil 08 Bem Funk by DJ Marlboro,245467,https://i.scdn.co/image/ab67616d00001e02312da8955838cee3fe39abd8
 2026-09-30T09:56:35Z,Delírios,FBC,BAILE,162523,https://i.scdn.co/image/ab67616d00001e02c271d7a3bea39f24885be0af
@@ -56851,7 +56851,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-09-30T10:09:21Z,Esqueci / Amor à Três - Ao Vivo,Bruno & Marrone,Pela Porta da Frente,180640,
 2026-09-30T10:16:28Z,Fortunate Son,Creedence Clearwater Revival,Willy And The Poor Boys,41349,
 2026-09-30T10:19:59Z,Fortunate Son,Creedence Clearwater Revival,Willy And The Poor Boys,99679,
-2026-09-30T10:28:02Z,4 Minutes (feat. Justin Timberlake and Timbaland),Madonna,Hard Candy,245080,
+2026-09-30T10:28:02Z,4 Minutes (feat. Justin Timberlake and Timbaland),Madonna,Hard Candy,245080,https://i.scdn.co/image/ab67616d00001e020254cb69386bd62f83f90c6b
 2026-09-30T10:31:26Z,Meu Pedaço de Pecado,João Gomes,Meu Pedaço de Pecado,203573,
 2026-09-30T10:34:48Z,Too Good At Goodbyes,Sam Smith,The Thrill Of It All,201000,
 2026-09-30T10:39:12Z,Necio (feat. Carlos Santana),Romeo Santos,"Fórmula, Vol. 2 (Deluxe Edition)",264267,https://i.scdn.co/image/ab67616d00001e02daf6b6b3f482dd7a24b3a6eb
@@ -56871,9 +56871,9 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-09-30T11:51:24Z,Balada Louca [feat. João Neto & Frederico] - Ao Vivo,Munhoz & Mariano,Ao Vivo Em Campo Grande - Vol. II,197773,
 2026-09-30T11:57:09Z,Maneater,Daryl Hall & John Oates,H2O,273173,
 2026-09-30T14:04:03Z,Vai Lá Em Casa Hoje - Ao Vivo,George Henrique & Rodrigo,Vai Lá Em Casa Hoje,170314,
-2026-09-30T14:08:09Z,4 Minutes (feat. Justin Timberlake and Timbaland),Madonna,Hard Candy,245080,
-2026-09-30T14:12:14Z,4 Minutes (feat. Justin Timberlake and Timbaland),Madonna,Hard Candy,245080,
-2026-09-30T14:15:35Z,4 Minutes (feat. Justin Timberlake and Timbaland),Madonna,Hard Candy,199965,
+2026-09-30T14:08:09Z,4 Minutes (feat. Justin Timberlake and Timbaland),Madonna,Hard Candy,245080,https://i.scdn.co/image/ab67616d00001e020254cb69386bd62f83f90c6b
+2026-09-30T14:12:14Z,4 Minutes (feat. Justin Timberlake and Timbaland),Madonna,Hard Candy,245080,https://i.scdn.co/image/ab67616d00001e020254cb69386bd62f83f90c6b
+2026-09-30T14:15:35Z,4 Minutes (feat. Justin Timberlake and Timbaland),Madonna,Hard Candy,199965,https://i.scdn.co/image/ab67616d00001e020254cb69386bd62f83f90c6b
 2026-09-30T14:29:42Z,Dangerous,Kardinal Offishall,Not 4 Sale,246053,
 2026-09-30T14:38:00Z,I Know What You Want (feat. Flipmode Squad),Busta Rhymes,It Ain't Safe No More. . .,324307,
 2026-09-30T14:42:42Z,Sweet Dreams,Beyoncé,I AM...SASHA FIERCE,205166,
@@ -56883,7 +56883,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-09-30T15:17:31Z,Rock This Party (Everybody Dance Now),Bob Sinclar,Rock This Party (Everybody Dance Now),245467,
 2026-09-30T15:21:40Z,Obsessed (feat. Mariah Carey),Gucci Mane,The Gooch,248555,
 2026-09-30T15:25:31Z,What's Luv? (feat. Ashanti),Fat Joe,What's Luv? (feat. Ashanti),230400,
-2026-09-30T16:03:02Z,Promiscuous,Nelly Furtado,Loose,451500,
+2026-09-30T16:03:02Z,Promiscuous,Nelly Furtado,Loose,451500,https://i.scdn.co/image/ab67616d00001e02a6f439c8957170652f9410e2
 2026-09-30T16:07:05Z,SexyBack (feat. Timbaland),Justin Timberlake,FutureSex/LoveSounds,242733,
 2026-09-30T16:14:54Z,Give Me Everything (feat. Nayer),Pitbull,Planet Pit (Deluxe Version),252307,https://i.scdn.co/image/ab67616d00001e021dc7483a9fcfce54822a2f19
 2026-09-30T16:20:36Z,Stereo Love - Original,Edward Maya,Stereo Love,229594,
@@ -57023,12 +57023,12 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-10-01T23:56:29Z,Pump It,Black Eyed Peas,Monkey Business,213067,
 2026-10-01T23:59:47Z,Scream & Shout,will.i.am,#willpower,138734,
 2026-10-02T09:53:07Z,Scream & Shout,will.i.am,#willpower,262756,
-2026-10-02T09:57:55Z,4 Minutes (feat. Justin Timberlake and Timbaland),Madonna,Hard Candy,287486,
+2026-10-02T09:57:55Z,4 Minutes (feat. Justin Timberlake and Timbaland),Madonna,Hard Candy,287486,https://i.scdn.co/image/ab67616d00001e020254cb69386bd62f83f90c6b
 2026-10-02T10:03:33Z,Hung Up,Madonna,Confessions on a Dance Floor,337733,
 2026-10-02T10:58:11Z,Like a Prayer,Madonna,Like a Prayer,550729,
 2026-10-02T11:03:11Z,Eyes Without A Face,Billy Idol,Rebel Yell,299240,https://i.scdn.co/image/ab67616d00001e02ea07dca8b4ca808c1e5b17fb
 2026-10-02T11:27:25Z,"I Don't Want to Miss a Thing - From ""Armageddon"" Soundtrack",Aerosmith,Armageddon - The Album,298760,
-2026-10-02T11:31:35Z,4 Minutes (feat. Justin Timberlake and Timbaland),Madonna,Hard Candy,245080,
+2026-10-02T11:31:35Z,4 Minutes (feat. Justin Timberlake and Timbaland),Madonna,Hard Candy,245080,https://i.scdn.co/image/ab67616d00001e020254cb69386bd62f83f90c6b
 2026-10-02T11:34:59Z,Can't Take My Eyes off You,Frankie Valli,The Very Best of Frankie Valli & The 4 Seasons,203240,
 2026-10-02T11:38:55Z,Boa Sorte / Good Luck (feat. Ben Harper),Vanessa Da Mata,Sim,235600,
 2026-10-02T11:41:55Z,You're The Best,"Joe ""Bean"" Esposito",The Karate Kid: The Original Motion Picture Soundtrack,179667,
@@ -57045,7 +57045,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-10-02T12:54:40Z,DJ Got Us Fallin' In Love (feat. Pitbull),USHER,Raymond v Raymond (Expanded Edition),220800,
 2026-10-02T12:57:37Z,The Nights,Avicii,The Days / Nights,176658,https://i.scdn.co/image/ab67616d00001e020ae4f4d42e4a09f3a29f64ad
 2026-10-02T12:58:13Z,Hello,Martin Solveig,Smash,36033,
-2026-10-02T13:02:21Z,4 Minutes (feat. Justin Timberlake and Timbaland),Madonna,Hard Candy,245080,
+2026-10-02T13:02:21Z,4 Minutes (feat. Justin Timberlake and Timbaland),Madonna,Hard Candy,245080,https://i.scdn.co/image/ab67616d00001e020254cb69386bd62f83f90c6b
 2026-10-02T13:11:37Z,Life's Been Good - Live; 1999 Remaster,Eagles,Eagles Live,536333,
 2026-10-02T13:15:21Z,Go Your Own Way - 2004 Remaster,Fleetwood Mac,Rumours,223613,
 2026-10-02T13:16:37Z,Sultans Of Swing - Live At The BBC,Dire Straits,Live At The BBC,75738,
@@ -57080,7 +57080,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-10-02T17:58:58Z,Sailing To Philadelphia,Mark Knopfler,The Best Of Dire Straits & Mark Knopfler - Private Investigations,353120,
 2026-10-02T21:37:11Z,What It Is,Mark Knopfler,Sailing To Philadelphia,51404,
 2026-10-02T21:41:19Z,What It Is,Mark Knopfler,Sailing To Philadelphia,245104,
-2026-10-02T21:50:53Z,4 Minutes (feat. Justin Timberlake and Timbaland),Madonna,Hard Candy,489093,
+2026-10-02T21:50:53Z,4 Minutes (feat. Justin Timberlake and Timbaland),Madonna,Hard Candy,489093,https://i.scdn.co/image/ab67616d00001e020254cb69386bd62f83f90c6b
 2026-10-02T21:56:31Z,Hung Up,Madonna,Confessions on a Dance Floor,337733,
 2026-10-02T22:02:17Z,Like a Prayer,Madonna,Like a Prayer,340867,
 2026-10-02T22:36:02Z,"Boom, Like That",Mark Knopfler,Shangri-La,349107,
@@ -57088,7 +57088,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-10-03T17:55:58Z,Dreams - 2018 Remaster,Fleetwood Mac,50 Years - Don't Stop,326600,
 2026-10-03T17:59:47Z,Say You Will,Fleetwood Mac,Say You Will,227827,
 2026-10-03T18:01:45Z,Vultures,John Mayer,Continuum,79749,
-2026-10-03T19:32:56Z,4 Minutes (feat. Justin Timberlake and Timbaland),Madonna,Hard Candy,473764,
+2026-10-03T19:32:56Z,4 Minutes (feat. Justin Timberlake and Timbaland),Madonna,Hard Candy,473764,https://i.scdn.co/image/ab67616d00001e020254cb69386bd62f83f90c6b
 2026-10-03T19:36:32Z,Hey Mama,Black Eyed Peas,Elephunk,214893,
 2026-10-03T19:37:03Z,Talk Dirty (feat. 2 Chainz),Jason Derulo,Tattoos,30540,
 2026-10-03T20:15:46Z,Omission,John Frusciante,Shadows Collide With People,273146,
@@ -57263,7 +57263,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-10-06T16:18:39Z,Black Hole Sun,Soundgarden,Superunknown,318587,
 2026-10-06T16:22:25Z,Open Your Eyes,Bobby Caldwell,Cat in the Hat,225493,
 2026-10-06T16:24:08Z,America,Simon & Garfunkel,Bookends,67449,
-2026-10-06T16:29:45Z,4 Minutes (feat. Justin Timberlake and Timbaland),Madonna,Hard Candy,245080,
+2026-10-06T16:29:45Z,4 Minutes (feat. Justin Timberlake and Timbaland),Madonna,Hard Candy,245080,https://i.scdn.co/image/ab67616d00001e020254cb69386bd62f83f90c6b
 2026-10-06T16:34:32Z,Say You Will,Fleetwood Mac,Say You Will,227827,
 2026-10-06T16:39:00Z,Right Down the Line,Gerry Rafferty,City to City,267773,https://i.scdn.co/image/ab67616d00001e02dc60cf9a010f86354e6735dd
 2026-10-06T16:42:43Z,Seven Wonders - 2017 Remaster,Fleetwood Mac,Tango In the Night,222400,
@@ -57277,7 +57277,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-10-06T17:40:40Z,Stay High - Habits Remix,Tove Lo,Queen Of The Clouds,258387,
 2026-10-06T17:44:36Z,Work Out,J. Cole,Cole World: The Sideline Story,235320,https://i.scdn.co/image/ab67616d00001e0299da48a530f6ca2ef86da3cc
 2026-10-06T17:45:18Z,Keep On Rising (feat. Michelle Shellers),Ian Carey,Keep On Rising (feat. Michelle Shellers),41605,
-2026-10-06T17:49:07Z,Electric Feel,MGMT,Oracular Spectacular,229640,
+2026-10-06T17:49:07Z,Electric Feel,MGMT,Oracular Spectacular,229640,https://i.scdn.co/image/ab67616d00001e02abdf7749aeb5229dbf305f03
 2026-10-06T17:53:14Z,Dangerous,Kardinal Offishall,Not 4 Sale,246053,
 2026-10-06T17:55:17Z,Suddenly I See,KT Tunstall,Eye To The Telescope,99523,
 2026-10-06T17:58:45Z,Brandy (You're a Fine Girl),Looking Glass,Looking Glass,189045,https://i.scdn.co/image/ab67616d00001e027d12d6d8dcffd1594123b3bd
@@ -57344,7 +57344,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-10-07T15:08:03Z,Burning Love,Elvis Presley,Elvis (Fool),171534,https://i.scdn.co/image/ab67616d00001e028eb2fc8f0f2e218e2262ca6d
 2026-10-07T15:17:13Z,Waiting in the Weeds,Eagles,Long Road out of Eden,430748,
 2026-10-07T15:28:03Z,Waiting in the Weeds,Eagles,Long Road out of Eden,469303,
-2026-10-07T15:47:00Z,Where Is The Love?,Black Eyed Peas,Elephunk,272533,
+2026-10-07T15:47:00Z,Where Is The Love?,Black Eyed Peas,Elephunk,272533,https://i.scdn.co/image/ab67616d00001e025db09bde92cc685403d7068f
 2026-10-07T16:04:04Z,How U Feel,Huncho Jack,"Huncho Jack, Jack Huncho",171120,
 2026-10-07T16:04:44Z,How U Feel,Huncho Jack,"Huncho Jack, Jack Huncho",34561,
 2026-10-07T16:28:04Z,Delírios,FBC,BAILE,162523,https://i.scdn.co/image/ab67616d00001e02c271d7a3bea39f24885be0af
@@ -57357,7 +57357,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-10-07T16:48:15Z,Azul Da Cor Do Mar,Tim Maia,Tim Maia 1970,198262,
 2026-10-07T16:51:24Z,"Accidentally In Love - From ""Shrek 2"" Soundtrack",Counting Crows,Films About Ghosts: The Best Of...,188387,
 2026-10-07T16:55:18Z,Tá Escrito,Grupo Revelação,Ao Vivo No Morro,233387,
-2026-10-07T17:02:55Z,Promiscuous,Nelly Furtado,Loose,451569,
+2026-10-07T17:02:55Z,Promiscuous,Nelly Furtado,Loose,451569,https://i.scdn.co/image/ab67616d00001e02a6f439c8957170652f9410e2
 2026-10-07T17:05:02Z,a última dança,Link do Zap,a última dança,126512,
 2026-10-07T17:08:27Z,Sinto sua falta - Ao vivo,Ferrugem,"Prazer, eu sou Ferrugem",204681,
 2026-10-07T17:12:33Z,On My Own,Jaden,ERYS,244720,
@@ -57386,7 +57386,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-10-07T19:12:06Z,Let's Get It Started - Spike Mix,Black Eyed Peas,Elephunk,220148,
 2026-10-07T19:17:03Z,Shut Up,Black Eyed Peas,Elephunk,296187,
 2026-10-07T19:22:00Z,Meet Me Halfway,Black Eyed Peas,THE E.N.D. (THE ENERGY NEVER DIES),284373,
-2026-10-07T19:26:33Z,Where Is The Love?,Black Eyed Peas,Elephunk,272533,
+2026-10-07T19:26:33Z,Where Is The Love?,Black Eyed Peas,Elephunk,272533,https://i.scdn.co/image/ab67616d00001e025db09bde92cc685403d7068f
 2026-10-07T19:30:47Z,Just Can’t Get Enough,Black Eyed Peas,The Beginning,219427,https://i.scdn.co/image/ab67616d00001e029efc623f9c64c8efb583b186
 2026-10-07T19:35:44Z,Shut Up,Black Eyed Peas,Elephunk,296187,
 2026-10-07T22:14:48Z,Twist And Shout - Remastered 2009,The Beatles,Please Please Me,115003,
@@ -57398,7 +57398,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-10-07T22:29:39Z,Kill Bill,SZA,SOS,153947,
 2026-10-08T03:47:21Z,SET DO JAPA NK 2.0,DJ Japa NK,SET DO JAPA NK 2.0,348457,
 2026-10-08T09:44:04Z,All Falls Down,Kanye West,The College Dropout,223507,https://i.scdn.co/image/ab67616d00001e0225b055377757b3cdd6f26b78
-2026-10-08T09:46:59Z,Ela Só Quer Paz,Projota,Ela Só Quer Paz,174382,
+2026-10-08T09:46:59Z,Ela Só Quer Paz,Projota,Ela Só Quer Paz,174382,https://i.scdn.co/image/ab67616d00001e02b501713bca9876ca4a1e5fe6
 2026-10-08T09:49:13Z,Barulho Do Foguete - Ao Vivo,Zé Neto & Cristiano,Escolhas,133547,
 2026-10-08T09:52:49Z,Scar Tissue,Red Hot Chili Peppers,Californication,215907,
 2026-10-08T09:56:28Z,Come Quieto,Mc Kevin,Come Quieto,217548,
@@ -57533,7 +57533,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-10-09T20:53:24Z,Postura de Bandido Mau,Mc Anjim,Tropa 7Lc,180976,
 2026-10-09T20:57:08Z,21 Questions,50 Cent,Get Rich Or Die Tryin',224440,
 2026-10-09T21:46:38Z,Planos,BK,Gigantes,219334,
-2026-10-09T23:44:20Z,Ela Só Quer Paz,Projota,Ela Só Quer Paz,53739,
+2026-10-09T23:44:20Z,Ela Só Quer Paz,Projota,Ela Só Quer Paz,53739,https://i.scdn.co/image/ab67616d00001e02b501713bca9876ca4a1e5fe6
 2026-10-10T00:10:04Z,Dreams - 2018 Remaster,Fleetwood Mac,50 Years - Don't Stop,257480,
 2026-10-10T00:14:53Z,Silver Springs - 2004 Remaster,Fleetwood Mac,Rumours,288787,
 2026-10-10T00:18:42Z,Say You Will,Fleetwood Mac,Say You Will,227827,
@@ -58136,7 +58136,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-10-19T17:39:32Z,Renegade,Styx,Pieces Of Eight,257226,
 2026-10-19T17:44:42Z,Pais E Filhos,Legião Urbana,As Quatro Estações,308800,
 2026-10-19T17:45:55Z,Saudade Arregaça,Pixote,Saudade Arregaça,73365,
-2026-10-19T17:50:28Z,Where Is The Love?,Black Eyed Peas,Elephunk,272533,
+2026-10-19T17:50:28Z,Where Is The Love?,Black Eyed Peas,Elephunk,272533,https://i.scdn.co/image/ab67616d00001e025db09bde92cc685403d7068f
 2026-10-19T17:54:07Z,Let's Get It Started - Spike Mix,Black Eyed Peas,Elephunk,217733,
 2026-10-19T17:59:46Z,Shut Up,Black Eyed Peas,Elephunk,87687,
 2026-10-19T18:28:03Z,Shut Up,Black Eyed Peas,Elephunk,297310,
@@ -58185,7 +58185,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-10-20T13:49:02Z,Portland,Drake,More Life,236614,
 2026-10-20T13:58:52Z,Não Quero Dinheiro (Só Quero Amar),Tim Maia,Tim Maia 1971,153790,
 2026-10-20T14:14:50Z,Ouvi Dizer,Melim,Melim,210889,
-2026-10-20T14:21:19Z,Last Night (feat. Keyshia Cole),Diddy,Press Play,388226,
+2026-10-20T14:21:19Z,Last Night (feat. Keyshia Cole),Diddy,Press Play,388226,https://i.scdn.co/image/ab67616d00001e0260c99c564024a5432e81eb5f
 2026-10-20T14:23:56Z,Cobertor de Orelha - Ao Vivo,Turma do Pagode,Misturadin (Ao Vivo),156921,
 2026-10-20T14:27:19Z,Pupila,ANAVITÓRIA,Pupila,202287,
 2026-10-20T14:30:43Z,Troca de Calçada,Marília Mendonça,Troca de Calçada,203158,
@@ -58193,7 +58193,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-10-20T14:39:50Z,Planos,BK,Gigantes,219334,
 2026-10-20T16:04:05Z,Wake Me Up,Avicii,True,247426,
 2026-10-20T16:09:20Z,Crystal,Fleetwood Mac,Fleetwood Mac,314266,https://i.scdn.co/image/ab67616d00001e024fb043195e8d07e72edc7226
-2026-10-20T16:12:15Z,Ela Só Quer Paz,Projota,Ela Só Quer Paz,174382,
+2026-10-20T16:12:15Z,Ela Só Quer Paz,Projota,Ela Só Quer Paz,174382,https://i.scdn.co/image/ab67616d00001e02b501713bca9876ca4a1e5fe6
 2026-10-20T16:17:15Z,Eyes Without A Face,Billy Idol,Rebel Yell,299240,https://i.scdn.co/image/ab67616d00001e02ea07dca8b4ca808c1e5b17fb
 2026-10-20T16:27:59Z,One of These Nights - 2013 Remaster,Eagles,One of These Nights,291685,
 2026-10-20T16:31:12Z,Treasure,Bruno Mars,Unorthodox Jukebox,178560,
@@ -58202,8 +58202,8 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-10-20T16:57:39Z,Edge of Desire,Jonas Blue,Edge of Desire,134905,
 2026-10-20T17:00:13Z,para de falar,Delacruz,Vinho,153863,
 2026-10-20T17:26:33Z,A Horse with No Name,America,America,252239,https://i.scdn.co/image/ab67616d00001e02cc2ef2810c85fde8ec60cbc4
-2026-10-20T17:31:20Z,Electric Feel,MGMT,Oracular Spectacular,85115,
-2026-10-20T17:43:08Z,Electric Feel,MGMT,Oracular Spectacular,232224,
+2026-10-20T17:31:20Z,Electric Feel,MGMT,Oracular Spectacular,85115,https://i.scdn.co/image/ab67616d00001e02abdf7749aeb5229dbf305f03
+2026-10-20T17:43:08Z,Electric Feel,MGMT,Oracular Spectacular,232224,https://i.scdn.co/image/ab67616d00001e02abdf7749aeb5229dbf305f03
 2026-10-20T17:47:08Z,Bigodin Finin 🍀,Mc IG,Feliz no Simples 🍀,240000,
 2026-10-20T17:52:02Z,I Wanna Dance with Somebody (Who Loves Me),Whitney Houston,Whitney,292875,
 2026-10-20T17:54:55Z,Portugal,Kawe,Portugal,172545,
@@ -58661,7 +58661,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-10-31T20:14:01Z,Disco Inferno,50 Cent,The Massacre,214227,
 2026-10-31T20:18:46Z,California Love - Original Version,2Pac,Greatest Hits,284907,
 2026-10-31T20:23:44Z,All I Want Is You (feat. J. Cole),Miguel,All I Want Is You,297507,
-2026-10-31T23:09:36Z,Promiscuous,Nelly Furtado,Loose,206380,
+2026-10-31T23:09:36Z,Promiscuous,Nelly Furtado,Loose,206380,https://i.scdn.co/image/ab67616d00001e02a6f439c8957170652f9410e2
 2026-10-31T23:14:19Z,Don't Cry (Original),Guns N' Roses,Use Your Illusion I,283733,https://i.scdn.co/image/ab67616d00001e02e44963b8bb127552ac761873
 2026-10-31T23:50:11Z,November Rain,Guns N' Roses,Use Your Illusion I,540093,
 2026-10-31T23:54:55Z,Don't Cry (Original),Guns N' Roses,Use Your Illusion I,283733,https://i.scdn.co/image/ab67616d00001e02e44963b8bb127552ac761873
@@ -59121,7 +59121,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-11-08T23:51:48Z,Seven Nation Army,The White Stripes,Elephant,232106,https://i.scdn.co/image/ab67616d00001e027028981d09d2e5833c9c78ad
 2026-11-08T23:55:24Z,Scar Tissue,Red Hot Chili Peppers,Californication,215906,
 2026-11-08T23:58:25Z,Stand By Me,Ben E. King,Don't Play That Song,180055,
-2026-11-09T00:02:44Z,4 Minutes (feat. Justin Timberlake and Timbaland),Madonna,Hard Candy,245080,
+2026-11-09T00:02:44Z,4 Minutes (feat. Justin Timberlake and Timbaland),Madonna,Hard Candy,245080,https://i.scdn.co/image/ab67616d00001e020254cb69386bd62f83f90c6b
 2026-11-09T00:07:25Z,I Follow Rivers,Lykke Li,All 10s Hits,279635,
 2026-11-09T01:00:05Z,"I'm Free (Heaven Helps the Man) - From ""Footloose"" Soundtrack",Kenny Loggins,Footloose (15th Anniversary Collectors' Edition),153531,
 2026-11-09T10:20:58Z,Não Precisa Negar,Josué Bom de Faixa,O Bom é Ser Bom,123686,
@@ -59138,7 +59138,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-11-09T11:31:10Z,Malbec (Part. DENNIS) (feat. DENNIS) - Ao Vivo,Henrique & Diego,De Braços Abertos (Ao Vivo),213600,
 2026-11-09T11:33:40Z,What A Wonderful World,Louis Armstrong,What A Wonderful World,139226,
 2026-11-09T11:37:58Z,Balada Louca [feat. João Neto & Frederico] - Ao Vivo,Munhoz & Mariano,Ao Vivo Em Campo Grande - Vol. II,197773,
-2026-11-09T11:45:34Z,Last Night (feat. Keyshia Cole),Diddy,Press Play,388226,
+2026-11-09T11:45:34Z,Last Night (feat. Keyshia Cole),Diddy,Press Play,388226,https://i.scdn.co/image/ab67616d00001e0260c99c564024a5432e81eb5f
 2026-11-09T11:49:16Z,Zorro do Asfalto,Hungria,Meu Carona,213864,
 2026-11-09T11:55:33Z,Donos da Capital,Mc Kevin,Donos da Capital,376526,
 2026-11-09T12:00:41Z,All Eyez On Me (ft. Big Syke),2Pac,All Eyez On Me,307773,
@@ -59293,7 +59293,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-11-10T16:21:07Z,Everywhere - 2017 Remaster,Fleetwood Mac,Tango In the Night,226653,
 2026-11-10T16:24:43Z,Scar Tissue,Red Hot Chili Peppers,Californication,215906,
 2026-11-10T16:31:26Z,Don't Stop 'Til You Get Enough,Michael Jackson,Off the Wall,364441,
-2026-11-10T16:35:30Z,Electric Feel,MGMT,Oracular Spectacular,229640,
+2026-11-10T16:35:30Z,Electric Feel,MGMT,Oracular Spectacular,229640,https://i.scdn.co/image/ab67616d00001e02abdf7749aeb5229dbf305f03
 2026-11-10T16:40:01Z,House of the Rising Sun,The Animals,The Complete Animals,269906,
 2026-11-10T16:44:55Z,Get Down On It,Kool & The Gang,Something Special,293666,
 2026-11-10T16:49:24Z,Losing My Religion,R.E.M.,Out Of Time,268426,
@@ -59334,7 +59334,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-11-11T03:08:10Z,Roses,The Chainsmokers,Roses,226173,
 2026-11-11T03:14:53Z,Music Sounds Better With You,Stardust,Music Sounds Better With You,402553,
 2026-11-11T03:18:26Z,How Deep Is Your Love,Calvin Harris,96 Months,211933,
-2026-11-11T03:22:28Z,Promiscuous,Nelly Furtado,Loose,241663,
+2026-11-11T03:22:28Z,Promiscuous,Nelly Furtado,Loose,241663,https://i.scdn.co/image/ab67616d00001e02a6f439c8957170652f9410e2
 2026-11-11T03:25:45Z,Please Don't Go,Mike Posner,31 Minutes to Takeoff,195943,
 2026-11-11T03:30:05Z,My Love,Route 94,My Love,259253,
 2026-11-11T03:33:40Z,King,Olly Alexander (Years & Years),Communion,214703,
@@ -59453,7 +59453,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-11-12T01:45:20Z,A Horse with No Name,America,America,252239,https://i.scdn.co/image/ab67616d00001e02cc2ef2810c85fde8ec60cbc4
 2026-11-12T03:04:58Z,Ventura Highway,America,Homecoming,211680,
 2026-11-12T03:08:06Z,Venus,Shocking Blue,At Home,187533,
-2026-11-12T03:11:57Z,Dancing Queen,ABBA,Arrival,230400,
+2026-11-12T03:11:57Z,Dancing Queen,ABBA,Arrival,230400,https://i.scdn.co/image/ab67616d00001e0270f7a1b35d5165c85b95a0e0
 2026-11-12T03:15:07Z,Brandy (You're a Fine Girl),Looking Glass,Looking Glass,189044,https://i.scdn.co/image/ab67616d00001e027d12d6d8dcffd1594123b3bd
 2026-11-12T03:17:30Z,Rich Girl,Daryl Hall & John Oates,Bigger Than Both Of Us,142786,https://i.scdn.co/image/ab67616d00001e023ebc5b9d8942069d3b920550
 2026-11-12T03:21:03Z,Call Me,Blondie,Best Of Blondie,212893,
@@ -60371,7 +60371,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-11-25T12:05:09Z,Burn This Shit Down (from GTAVI: The Album),Travis Scott,Burn This Shit Down (from GTAVI: The Album),174667,
 2026-11-25T12:15:16Z,"Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",Justice,"Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",456814,https://i.scdn.co/image/ab67616d00001e024c4af9f49f2c276dca687ced
 2026-11-25T12:18:37Z,I Had Some Help (Feat. Morgan Wallen),Post Malone,F-1 Trillion,178205,
-2026-11-25T12:22:31Z,Electric Feel,MGMT,Oracular Spectacular,229640,
+2026-11-25T12:22:31Z,Electric Feel,MGMT,Oracular Spectacular,229640,https://i.scdn.co/image/ab67616d00001e02abdf7749aeb5229dbf305f03
 2026-11-25T12:28:11Z,Kids,MGMT,Oracular Spectacular,302840,
 2026-11-25T12:31:53Z,Sick Love,Red Hot Chili Peppers,The Getaway,221440,https://i.scdn.co/image/ab67616d00001e0258406b3f1ac3ceaff7a64fef
 2026-11-25T12:36:38Z,Meet Me Halfway,Black Eyed Peas,THE E.N.D. (THE ENERGY NEVER DIES),284373,
@@ -60512,7 +60512,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-11-26T14:15:09Z,Meu Pedaço de Pecado,João Gomes,Eu Tenho a Senha,157175,https://i.scdn.co/image/ab67616d00001e020d09de3f2862b8d4115a0492
 2026-11-26T14:18:10Z,Bumbum Bate,Mc Pedrinho,Bumbum Bate,180048,
 2026-11-26T14:21:43Z,Malokeiro Sorridente,Mc Kevin,Malokeiro Sorridente,212000,
-2026-11-26T14:27:56Z,Electric Feel,MGMT,Oracular Spectacular,229640,
+2026-11-26T14:27:56Z,Electric Feel,MGMT,Oracular Spectacular,229640,https://i.scdn.co/image/ab67616d00001e02abdf7749aeb5229dbf305f03
 2026-11-26T14:51:56Z,The Great Gig in the Sky,Pink Floyd,The Dark Side of the Moon,284413,
 2026-11-26T14:57:18Z,Shut Up,Black Eyed Peas,Elephunk,296186,
 2026-11-26T15:00:51Z,Pump It,Black Eyed Peas,Monkey Business,213066,
@@ -62049,3 +62049,12 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-12-16T13:43:59.523Z,Lady (Hear Me Tonight),Modjo,Modjo (Remastered),307153,https://i.scdn.co/image/ab67616d00001e02f74c5a565d9496f12b2a9a3c
 2026-12-16T13:47:58.573Z,Disturbia,Rihanna,Good Girl Gone Bad: Reloaded,238626,https://i.scdn.co/image/ab67616d00001e02f9f27162ab1ed45b8d7a7e98
 2026-12-16T13:57:11.114Z,Destination Calabria - Radio Edit,"Alex Gaudino, Crystal Waters",Destination Calabria,223111,https://i.scdn.co/image/ab67616d00001e029ddec2a9c771fcd96ca3fe1d
+2026-12-16T14:14:13.413Z,Last Night (feat. Keyshia Cole),"Diddy, Keyshia Cole",Press Play,388226,https://i.scdn.co/image/ab67616d00001e0260c99c564024a5432e81eb5f
+2026-12-16T14:18:04.311Z,Dancing Queen,ABBA,Arrival,230400,https://i.scdn.co/image/ab67616d00001e0270f7a1b35d5165c85b95a0e0
+2026-12-16T14:22:15.204Z,Yeah! (feat. Lil Jon & Ludacris),"USHER, Lil Jon, Ludacris",Confessions (Expanded Edition),250373,https://i.scdn.co/image/ab67616d00001e02365b3fb800c19f7ff72602da
+2026-12-16T14:26:05.286Z,Electric Feel,MGMT,Oracular Spectacular,229640,https://i.scdn.co/image/ab67616d00001e02abdf7749aeb5229dbf305f03
+2026-12-16T14:29:00.190Z,Ela Só Quer Paz,Projota,Ela Só Quer Paz,174382,https://i.scdn.co/image/ab67616d00001e02b501713bca9876ca4a1e5fe6
+2026-12-16T14:33:33.175Z,Where Is The Love?,Black Eyed Peas,Elephunk,272533,https://i.scdn.co/image/ab67616d00001e025db09bde92cc685403d7068f
+2026-12-16T14:48:50.671Z,Promiscuous,"Nelly Furtado, Timbaland",Loose,242293,https://i.scdn.co/image/ab67616d00001e02a6f439c8957170652f9410e2
+2026-12-16T14:55:38.467Z,4 Minutes (feat. Justin Timberlake and Timbaland),Madonna,Hard Candy,245080,https://i.scdn.co/image/ab67616d00001e020254cb69386bd62f83f90c6b
+2026-12-16T15:00:07.289Z,Nothin' on You (feat. Bruno Mars),"B.o.B, Bruno Mars",B.o.B Presents: The Adventures of Bobby Ray,268320,https://i.scdn.co/image/ab67616d00001e02caa23612279c2d059a0d3a82
