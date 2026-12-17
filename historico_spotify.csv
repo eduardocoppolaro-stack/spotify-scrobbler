@@ -1094,7 +1094,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2020-11-27T22:33:15Z,Blinding Lights,The Weeknd,After Hours,200040,https://i.scdn.co/image/ab67616d00001e028863bc11d2aa12b54f5aeb36
 2020-11-28T01:10:23Z,Back In Black,AC/DC,Back In Black,255493,
 2020-11-28T01:14:33Z,Livin' On A Prayer,Bon Jovi,Slippery When Wet,249293,
-2020-11-28T01:18:05Z,Are You Gonna Go My Way,Lenny Kravitz,Are You Gonna Go My Way,211933,
+2020-11-28T01:18:05Z,Are You Gonna Go My Way,Lenny Kravitz,Are You Gonna Go My Way,211933,https://i.scdn.co/image/ab67616d00001e02542d87e4d1512bf7facb3860
 2020-11-28T01:21:41Z,Butterfly,Crazy Town,The Gift Of Game,216733,
 2020-11-28T01:26:04Z,Ruby,Kaiser Chiefs,"Yours Truly, Angry Mob",202800,https://i.scdn.co/image/ab67616d00001e022f8974892b3dcc162d1a3686
 2020-11-28T01:33:32Z,One,Metallica,...And Justice For All,447440,
@@ -62078,3 +62078,9 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-12-17T10:49:58.663Z,Layla,Derek & The Dominos,Layla And Other Assorted Love Songs (Remastered 2010),423840,https://i.scdn.co/image/ab67616d00001e02fbcaf7402f38faac27610efc
 2026-12-17T10:53:45.883Z,Canalla,"Romeo Santos, El Chaval de la Bachata",Utopia,226681,https://i.scdn.co/image/ab67616d00001e024c5c305418fa5fb2f5f002f5
 2026-12-17T10:57:53.185Z,Money For Nothing - Edit,Dire Straits,Sultans Of Swing - The Very Best Of Dire Straits,246840,https://i.scdn.co/image/ab67616d00001e0233cbcc2fff864ab53ea02292
+2026-12-17T11:53:19.911Z,Devil Woman - 2001 Remaster,Cliff Richard,I'm Nearly Famous,217373,https://i.scdn.co/image/ab67616d00001e02c01f0ad9778d1baa1fd5aca5
+2026-12-17T12:00:56.012Z,Are You Gonna Go My Way,Lenny Kravitz,Are You Gonna Go My Way,211933,https://i.scdn.co/image/ab67616d00001e02542d87e4d1512bf7facb3860
+2026-12-17T12:03:47.209Z,Ghost Song,"Jim Morrison, The Doors",An American Prayer,170666,https://i.scdn.co/image/ab67616d00001e025ff547366ddaa4cd104388b9
+2026-12-17T12:06:31.608Z,Layla,Derek & The Dominos,¡Geniuses Working! Vol. 2,163921,https://i.scdn.co/image/ab67616d00001e026c8876917b19606d70a9a054
+2026-12-17T12:13:34.980Z,Time,Pink Floyd,The Dark Side of the Moon,422853,https://i.scdn.co/image/ab67616d00001e02db216ca805faf5fe35df4ee6
+2026-12-17T12:16:40.500Z,Live And Let Die - Live,Paul McCartney,Back In The U.S.,185000,https://i.scdn.co/image/ab67616d00001e02f33d9f3e33d4ad4a114888e0
