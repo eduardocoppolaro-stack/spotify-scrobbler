@@ -3433,7 +3433,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2021-04-24T00:13:24Z,Smack That,Akon,Konvicted,212360,
 2021-04-24T00:15:36Z,Devil Eyes,Hippie Sabotage,Providence,131272,
 2021-04-24T00:19:39Z,"Sucker for Pain (with Wiz Khalifa, Imagine Dragons, Logic & Ty Dolla $ign feat. X Ambassadors)",Lil Wayne,Sucker for Pain (with Logic & Ty Dolla $ign feat. X Ambassadors),243491,https://i.scdn.co/image/ab67616d00001e027d8dfcfd507069d7f2062caf
-2021-04-24T00:22:43Z,Under Control (feat. Hurts),Calvin Harris,Motion,184280,
+2021-04-24T00:22:43Z,Under Control (feat. Hurts),Calvin Harris,Motion,184280,https://i.scdn.co/image/ab67616d00001e028fba5806a323efd272677c4d
 2021-04-24T00:28:26Z,A Sky Full of Stars,Coldplay,Ghost Stories,267867,
 2021-04-24T00:32:21Z,Burnin,Calvin Harris,Motion,234773,
 2021-04-24T00:36:38Z,White Iverson,Post Malone,Stoney - Deluxe,256533,
@@ -5456,7 +5456,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2022-12-19T22:25:59Z,Pure Water (with Migos),Mustard,Perfect Ten,192447,
 2022-12-19T22:29:21Z,Love Lies (with Normani),Khalid,Love Lies (with Normani),201708,
 2022-12-19T22:32:11Z,I Cannot Be (A Sadder Song) (with Gunna),Post Malone,Twelve Carat Toothache,169581,
-2022-12-19T22:35:49Z,Black and Yellow,Wiz Khalifa,Rolling Papers,217650,
+2022-12-19T22:35:49Z,Black and Yellow,Wiz Khalifa,Rolling Papers,217650,https://i.scdn.co/image/ab67616d00001e02fe3cf32b1320e8ded39d8c74
 2022-12-19T22:39:06Z,Waiting For Never,Post Malone,Twelve Carat Toothache,196914,
 2022-12-19T22:41:46Z,BOP,DaBaby,KIRK,159615,
 2022-12-19T22:45:00Z,Wolves (with NAV),Pop Smoke,Meet The Woo 2,194610,
@@ -14517,7 +14517,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2023-11-25T06:17:49Z,9MM,YUNG LIXO,Cybertapes,63799,
 2023-11-25T06:23:25Z,Radio Songs,Trade Wind,You Make Everything Disappear,336046,
 2023-11-25T06:26:19Z,thankful,bbno$,recess,173899,
-2023-11-25T06:30:18Z,You Were Right,RÜFÜS DU SOL,Bloom,239298,
+2023-11-25T06:30:18Z,You Were Right,RÜFÜS DU SOL,Bloom,239298,https://i.scdn.co/image/ab67616d00001e0260e5059dcab339142d7642bb
 2023-11-25T06:33:18Z,Go Somewhere,KREAM,Go Somewhere,174050,
 2023-11-25T16:59:10Z,DEITY,Aries,WELCOME HOME,127586,
 2023-11-25T17:07:05Z,Fair Trade (with Travis Scott),Drake,Certified Lover Boy,391628,https://i.scdn.co/image/ab67616d00001e02cd945b4e3de57edd28481a3f
@@ -34602,7 +34602,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-12-24T03:57:41Z,Why We Lose,Cartoon,Why We Lose,197365,
 2024-12-24T04:01:28Z,Outside (feat. Ellie Goulding),Calvin Harris,Motion,227174,
 2024-12-24T04:03:56Z,Nevada - Vicetone Lofi Mix,Vicetone,Nevada,147884,
-2024-12-24T04:07:20Z,Lovers on the Sun (feat. Sam Martin),David Guetta,Listen,203397,
+2024-12-24T04:07:20Z,Lovers on the Sun (feat. Sam Martin),David Guetta,Listen,203397,https://i.scdn.co/image/ab67616d00001e02720d368aa9ea6335ca40a6f8
 2024-12-24T04:10:40Z,Levels - Radio Edit,Avicii,Levels,199890,
 2024-12-24T04:14:08Z,Blank,Disfigure,Blank,208842,
 2024-12-24T04:17:49Z,Middle,DJ Snake,Encore,220460,
@@ -34624,7 +34624,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2024-12-24T06:37:26Z,See You Again,Vicetone,See You Again,177753,
 2024-12-24T06:41:14Z,Mortals,Warriyo,Mortals,227792,
 2024-12-24T06:44:20Z,Without You (feat. Sandro Cavazza),Avicii,AVĪCI,181018,
-2024-12-24T06:47:35Z,This Girl (Kungs Vs. Cookin' On 3 Burners),Kungs,Layers,195496,
+2024-12-24T06:47:35Z,This Girl (Kungs Vs. Cookin' On 3 Burners),Kungs,Layers,195496,https://i.scdn.co/image/ab67616d00001e02af72d0856c5527dc97f3ea08
 2024-12-24T06:49:09Z,In My Mind,Dynoro,In My Mind,93660,
 2024-12-24T17:26:34Z,Nevada,Vicetone,Nevada,222541,
 2024-12-24T17:29:59Z,Alive,Empire Of The Sun,Ice On the Dune,204591,
@@ -37026,7 +37026,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-03-26T18:23:38Z,Meet Me Halfway,Black Eyed Peas,THE E.N.D. (THE ENERGY NEVER DIES),284373,
 2025-03-26T18:26:46Z,Maps,Maroon 5,V,189960,https://i.scdn.co/image/ab67616d00001e02442b53773d50e1b5369bb16c
 2025-03-26T18:31:50Z,Lady - Hear Me Tonight,Modjo,Modjo,307153,
-2025-03-26T18:34:51Z,Under Control (feat. Hurts),Calvin Harris,Motion,184280,
+2025-03-26T18:34:51Z,Under Control (feat. Hurts),Calvin Harris,Motion,184280,https://i.scdn.co/image/ab67616d00001e028fba5806a323efd272677c4d
 2025-03-26T18:38:26Z,Without Me,Eminem,The Eminem Show,216524,
 2025-03-26T18:41:42Z,If I Can't,50 Cent,Get Rich Or Die Tryin',196626,
 2025-03-26T18:45:00Z,Play Hard (feat. Ne-Yo & Akon),David Guetta,Nothing but the Beat,201000,
@@ -48776,7 +48776,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-03-14T15:00:12Z,Remember (Na Na Na Hey Hey) - Radio Edit,Summer Love,Remember,255600,
 2026-03-14T15:05:39Z,Five Hours,Deorro,Five Hours,326888,
 2026-03-14T15:09:27Z,Runaway (U & I),Galantis,Pharmacy,227074,
-2026-03-14T15:12:31Z,Under Control (feat. Hurts),Calvin Harris,Motion,184280,
+2026-03-14T15:12:31Z,Under Control (feat. Hurts),Calvin Harris,Motion,184280,https://i.scdn.co/image/ab67616d00001e028fba5806a323efd272677c4d
 2026-03-14T15:19:15Z,Music Sounds Better With You,Stardust,Music Sounds Better With You,403293,
 2026-03-14T15:22:35Z,I Took A Pill In Ibiza - Seeb Remix,Mike Posner,"At Night, Alone.",197933,
 2026-03-14T15:26:17Z,Enjoy The Silence,Santi,Enjoy The Silence,110327,
@@ -49257,7 +49257,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-03-29T20:35:59Z,Destination Calabria - Radio Edit,Alex Gaudino,Destination Calabria,222988,https://i.scdn.co/image/ab67616d00001e029ddec2a9c771fcd96ca3fe1d
 2026-03-29T20:39:08Z,When Love Takes Over (feat. Kelly Rowland),David Guetta,One More Love,188916,https://i.scdn.co/image/ab67616d00001e021813115ff10c5f5ae028321d
 2026-03-29T21:46:06Z,Music Sounds Better With You,Stardust,Music Sounds Better With You,186935,
-2026-03-29T21:50:13Z,Lovers on the Sun (feat. Sam Martin),David Guetta,Listen,203397,
+2026-03-29T21:50:13Z,Lovers on the Sun (feat. Sam Martin),David Guetta,Listen,203397,https://i.scdn.co/image/ab67616d00001e02720d368aa9ea6335ca40a6f8
 2026-03-29T21:53:52Z,Sugar (feat. Francesco Yates),Robin Schulz,Sugar,219006,
 2026-03-29T21:59:06Z,Club Can't Handle Me (feat. David Guetta),Flo Rida,Only One Flo (Part 1),234525,
 2026-03-29T22:04:10Z,Lady - Hear Me Tonight,Modjo,Modjo,304801,
@@ -49269,7 +49269,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-03-29T22:30:30Z,Hear Me Now,Alok,Hear Me Now (feat. Zeeba),194707,
 2026-03-29T22:33:49Z,Love Is Gone - Fred Riester & Joachim Garraud Radio Edit Remix,David Guetta,Pop Life,199351,
 2026-03-29T22:37:36Z,International Love (feat. Chris Brown),Pitbull,Planet Pit (Deluxe Version),227267,
-2026-03-29T22:40:40Z,Under Control (feat. Hurts),Calvin Harris,Motion,184211,
+2026-03-29T22:40:40Z,Under Control (feat. Hurts),Calvin Harris,Motion,184211,https://i.scdn.co/image/ab67616d00001e028fba5806a323efd272677c4d
 2026-03-29T22:43:19Z,Let's Go,Jaden Bojsen,Let's Go,159142,https://i.scdn.co/image/ab67616d00001e02ede22f4cb6c986b5a1512057
 2026-03-29T22:47:23Z,(When You Gonna) Give It Up to Me - Radio Version,Sean Paul,(When You Gonna) Give It Up to Me,243471,
 2026-03-29T22:50:44Z,Play Hard (feat. Ne-Yo & Akon),David Guetta,Nothing but the Beat,200918,
@@ -49328,9 +49328,9 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-03-31T18:25:57Z,Barbra Streisand - Radio Edit,Duck Sauce,Barbra Streisand,193053,
 2026-03-31T18:29:39Z,This Is What You Came For,Calvin Harris,96 Months,221901,
 2026-03-31T18:34:52Z,Sexy Bitch (feat. Akon) - Extended,David Guetta,One Love,312000,
-2026-03-31T18:38:08Z,This Girl (Kungs Vs. Cookin' On 3 Burners),Kungs,Layers,195547,
+2026-03-31T18:38:08Z,This Girl (Kungs Vs. Cookin' On 3 Burners),Kungs,Layers,195547,https://i.scdn.co/image/ab67616d00001e02af72d0856c5527dc97f3ea08
 2026-03-31T18:41:52Z,Say It Right,Nelly Furtado,Loose,223080,https://i.scdn.co/image/ab67616d00001e02a6f439c8957170652f9410e2
-2026-03-31T18:45:51Z,You Were Right,RÜFÜS DU SOL,Bloom,239418,
+2026-03-31T18:45:51Z,You Were Right,RÜFÜS DU SOL,Bloom,239418,https://i.scdn.co/image/ab67616d00001e0260e5059dcab339142d7642bb
 2026-03-31T18:49:12Z,Levels - Radio Edit,Avicii,Levels,199907,
 2026-03-31T18:52:37Z,Dreams (feat. Lanie Gardner),David Guetta,Dreams (feat. Lanie Gardner),204103,
 2026-03-31T18:56:20Z,Summer,Calvin Harris,Motion,222533,
@@ -49395,7 +49395,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-04-03T00:55:04Z,Heartless,Kanye West,808s & Heartbreak,211000,
 2026-04-03T00:55:58Z,I Need Your Love (feat. Ellie Goulding),Calvin Harris,18 Months,53184,
 2026-04-03T00:59:16Z,I Took A Pill In Ibiza - Seeb Remix,Mike Posner,"At Night, Alone.",197933,
-2026-04-03T01:02:54Z,Black and Yellow,Wiz Khalifa,Rolling Papers,217667,
+2026-04-03T01:02:54Z,Black and Yellow,Wiz Khalifa,Rolling Papers,217667,https://i.scdn.co/image/ab67616d00001e02fe3cf32b1320e8ded39d8c74
 2026-04-03T01:06:23Z,Without You (feat. Usher),David Guetta,Nothing but the Beat,208133,
 2026-04-03T01:10:13Z,Feel This Moment (feat. Christina Aguilera),Pitbull,Global Warming: Meltdown (Deluxe Version),229500,
 2026-04-03T01:12:59Z,Light It Up,Major Lazer,Peace Is The Mission : Extended,166138,
@@ -49415,9 +49415,9 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-04-03T02:48:53Z,Innerbloom,RÜFÜS DU SOL,Bloom,578041,
 2026-04-03T02:51:34Z,Let's Go,Jaden Bojsen,Let's Go,159578,https://i.scdn.co/image/ab67616d00001e02ede22f4cb6c986b5a1512057
 2026-04-03T02:54:49Z,Hear Me Now,Alok,Hear Me Now (feat. Zeeba),194840,
-2026-04-03T02:55:53Z,Lovers on the Sun (feat. Sam Martin),David Guetta,Listen,63450,
+2026-04-03T02:55:53Z,Lovers on the Sun (feat. Sam Martin),David Guetta,Listen,63450,https://i.scdn.co/image/ab67616d00001e02720d368aa9ea6335ca40a6f8
 2026-04-03T04:10:53Z,Donos da Capital,Mc Kevin,Donos da Capital,248979,
-2026-04-03T16:40:15Z,Lovers on the Sun (feat. Sam Martin),David Guetta,Listen,204364,
+2026-04-03T16:40:15Z,Lovers on the Sun (feat. Sam Martin),David Guetta,Listen,204364,https://i.scdn.co/image/ab67616d00001e02720d368aa9ea6335ca40a6f8
 2026-04-03T16:44:28Z,Give Me Everything (feat. Nayer),Pitbull,Planet Pit (Deluxe Version),252307,https://i.scdn.co/image/ab67616d00001e021dc7483a9fcfce54822a2f19
 2026-04-03T16:47:47Z,Walking On A Dream,Empire Of The Sun,Walking On A Dream,198440,
 2026-04-03T17:18:31Z,Desire,Ian Asher,Desire,158841,
@@ -49434,7 +49434,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-04-04T04:50:09Z,Adventure of a Lifetime,Coldplay,A Head Full of Dreams,263728,
 2026-04-04T04:53:50Z,No Lie,Sean Paul,Mad Love The Prequel,221113,
 2026-04-04T04:57:29Z,Just Can’t Get Enough,Black Eyed Peas,The Beginning,219401,https://i.scdn.co/image/ab67616d00001e029efc623f9c64c8efb583b186
-2026-04-04T05:00:45Z,This Girl (Kungs Vs. Cookin' On 3 Burners),Kungs,Layers,195496,
+2026-04-04T05:00:45Z,This Girl (Kungs Vs. Cookin' On 3 Burners),Kungs,Layers,195496,https://i.scdn.co/image/ab67616d00001e02af72d0856c5527dc97f3ea08
 2026-04-04T05:04:32Z,International Love (feat. Chris Brown),Pitbull,Planet Pit (Deluxe Version),227267,
 2026-04-04T05:08:05Z,Blame (feat. John Newman),Calvin Harris,Motion,212923,
 2026-04-04T05:11:19Z,Sexy Bitch (feat. Akon),David Guetta,One More Love,193795,https://i.scdn.co/image/ab67616d00001e021813115ff10c5f5ae028321d
@@ -50545,7 +50545,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-05-17T21:34:51Z,Dracula,Tame Impala,Deadbeat,205309,
 2026-05-17T21:38:52Z,"So Fresh, So Clean",Outkast,Stankonia,240027,
 2026-05-17T21:42:50Z,Flashing Lights,Kanye West,Graduation,237507,https://i.scdn.co/image/ab67616d00001e0226f7f19c7f0381e56156c94a
-2026-05-17T21:47:35Z,American Boy,Estelle,Shine,284733,
+2026-05-17T21:47:35Z,American Boy,Estelle,Shine,284733,https://i.scdn.co/image/ab67616d00001e0298dc3e242a818007dd67b7c5
 2026-05-17T21:52:24Z,Superstar (feat. Matthew Santos),Lupe Fiasco,Lupe Fiasco's The Cool,289000,
 2026-05-17T21:56:08Z,Feel Good Inc.,Gorillaz,Demon Days,222640,https://i.scdn.co/image/ab67616d00001e02622aefd794f6fe4d8e714358
 2026-05-17T22:00:01Z,You Know How We Do It,Ice Cube,Lethal Injection,232773,
@@ -50564,7 +50564,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-05-17T23:48:04Z,SexyBack (feat. Timbaland),Justin Timberlake,FutureSex/LoveSounds,242733,
 2026-05-17T23:51:21Z,The Spins,Mac Miller,K.I.D.S. (Deluxe),195873,
 2026-05-17T23:56:12Z,Without Me,Eminem,The Eminem Show,290320,
-2026-05-17T23:59:50Z,Black and Yellow,Wiz Khalifa,Rolling Papers,217667,
+2026-05-17T23:59:50Z,Black and Yellow,Wiz Khalifa,Rolling Papers,217667,https://i.scdn.co/image/ab67616d00001e02fe3cf32b1320e8ded39d8c74
 2026-05-18T00:03:31Z,Through The Wire,Kanye West,The College Dropout,221227,https://i.scdn.co/image/ab67616d00001e0225b055377757b3cdd6f26b78
 2026-05-18T00:07:52Z,It Was A Good Day,Ice Cube,The Predator,260000,
 2026-05-18T00:13:05Z,Hit 'Em Up - Single Version,2Pac,Greatest Hits,312627,
@@ -50641,7 +50641,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-05-19T01:25:52Z,Six Days - Remix,DJ Shadow,Six Days,232533,
 2026-05-19T01:29:17Z,Dracula,Tame Impala,Dracula,205309,
 2026-05-19T01:33:18Z,"So Fresh, So Clean",Outkast,Stankonia,240027,
-2026-05-19T01:38:03Z,American Boy,Estelle,Shine,284733,
+2026-05-19T01:38:03Z,American Boy,Estelle,Shine,284733,https://i.scdn.co/image/ab67616d00001e0298dc3e242a818007dd67b7c5
 2026-05-19T01:42:53Z,Superstar (feat. Matthew Santos),Lupe Fiasco,Lupe Fiasco's The Cool,289000,
 2026-05-19T01:46:46Z,You Know How We Do It,Ice Cube,Greatest Hits,232787,
 2026-05-19T01:50:23Z,The Less I Know The Better,Tame Impala,Currents,216320,
@@ -50987,7 +50987,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-05-31T16:09:53Z,Embarrassed (feat. Travis Scott),Don Toliver,Love Sick,178434,
 2026-05-31T16:11:39Z,Mr.Trouble,BigXthaPlug,Mr.Trouble,108618,
 2026-05-31T16:15:39Z,Touch The Sky,Kanye West,Late Registration,236190,https://i.scdn.co/image/ab67616d00001e02428d2255141c2119409a31b2
-2026-05-31T16:16:56Z,American Boy,Estelle,Shine,81360,
+2026-05-31T16:16:56Z,American Boy,Estelle,Shine,81360,https://i.scdn.co/image/ab67616d00001e0298dc3e242a818007dd67b7c5
 2026-05-31T16:21:21Z,One of These Nights - 2013 Remaster,Eagles,One of These Nights,262405,
 2026-05-31T16:24:51Z,All Falls Down,Kanye West,The College Dropout,211543,https://i.scdn.co/image/ab67616d00001e0225b055377757b3cdd6f26b78
 2026-05-31T16:28:20Z,Rasputin - Single Version,Boney M.,Fantastic Boney M.,213109,
@@ -62197,3 +62197,12 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-12-18T13:48:46.223Z,The Thrill,"Wiz Khalifa, Empire Of The Sun",The Thrill,234333,https://i.scdn.co/image/ab67616d00001e0202b0327e0d514a5ba0f8ae14
 2026-12-18T13:53:31.119Z,Meet Me Halfway,Black Eyed Peas,THE E.N.D. (THE ENERGY NEVER DIES) [Deluxe Version],284373,https://i.scdn.co/image/ab67616d00001e020bd44f5ff9ecc99f7770acc5
 2026-12-18T14:25:07.352Z,What Goes Around.../...Comes Around (Interlude),Justin Timberlake,FutureSex/LoveSounds,448573,https://i.scdn.co/image/ab67616d00001e02c6ba98fd3f3b396a6c6f7091
+2026-12-18T14:43:34.885Z,Under Control (feat. Hurts),"Calvin Harris, Alesso, Hurts",Motion,184280,https://i.scdn.co/image/ab67616d00001e028fba5806a323efd272677c4d
+2026-12-18T14:46:58.903Z,Lovers on the Sun (feat. Sam Martin),"David Guetta, Sam Martin",Listen,203520,https://i.scdn.co/image/ab67616d00001e02720d368aa9ea6335ca40a6f8
+2026-12-18T14:59:04.434Z,Loser,Tame Impala,Deadbeat,223069,https://i.scdn.co/image/ab67616d00001e02208500450dcd0fd294d7bd3b
+2026-12-18T15:03:49.687Z,American Boy,"Estelle, Kanye West",Shine,284733,https://i.scdn.co/image/ab67616d00001e0298dc3e242a818007dd67b7c5
+2026-12-18T15:08:17.585Z,We Are The People,Empire Of The Sun,Walking On A Dream (10th Anniversary Edition),267373,https://i.scdn.co/image/ab67616d00001e02f3aa0e6ca22a382007f61e4d
+2026-12-18T15:12:18.149Z,You Were Right,RÜFÜS DU SOL,Bloom,239417,https://i.scdn.co/image/ab67616d00001e0260e5059dcab339142d7642bb
+2026-12-18T15:15:55.583Z,Black and Yellow,Wiz Khalifa,Rolling Papers,217666,https://i.scdn.co/image/ab67616d00001e02fe3cf32b1320e8ded39d8c74
+2026-12-18T15:20:35.783Z,I Follow Rivers - The Magician Remix,"Lykke Li, The Magician",Wounded Rhymes (Anniversary Edition),279635,https://i.scdn.co/image/ab67616d00001e02c1092756ad28414f138fc244
+2026-12-18T15:23:51.775Z,This Girl (Kungs Vs. Cookin' On 3 Burners),"Kungs, Cookin' On 3 Burners",Layers,195546,https://i.scdn.co/image/ab67616d00001e02af72d0856c5527dc97f3ea08
