@@ -38586,7 +38586,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-04-26T14:56:41Z,Chegando do Nada,Mc Kevin,Chegando do Nada,162461,https://i.scdn.co/image/ab67616d00001e027e0814aa3b77858f2f0b8787
 2025-04-26T15:00:41Z,Saudades do Tempo,Maneva,Tempo de Paz,238889,https://i.scdn.co/image/ab67616d00001e027e88068f20be39f102e19b43
 2025-04-26T15:12:47Z,Um Anjo do Céu,Maskavo,Já,198559,
-2025-04-26T15:18:28Z,Monstro invisível,O Rappa,7 Vezes,280546,
+2025-04-26T15:18:28Z,Monstro invisível,O Rappa,7 Vezes,280546,https://i.scdn.co/image/ab67616d00001e02ed295f9029af12f98b7abb1a
 2025-04-26T15:22:34Z,Pescador de ilusões,O Rappa,Rappa-Mundi,245426,
 2025-04-26T15:27:53Z,Rest of My Life,SOJA,Syr Mahber,319240,
 2025-04-26T15:29:58Z,"Sorri, Sou Rei (feat. Claudia Leitte)",Natiruts,Raçaman,122938,
@@ -38765,7 +38765,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-05-01T21:46:50Z,Desde as Estrelas - Acústico,Planta E Raiz,Segue em Frente,250920,
 2025-05-01T21:52:00Z,Em busca do porrão - Versão 2,O Rappa,7 Vezes,312280,
 2025-05-01T21:56:19Z,Meu Pai É Rastafari,Maneva,Maneva,262163,https://i.scdn.co/image/ab67616d00001e02b7c41bdd5c174806e1aee2cf
-2025-05-02T16:46:39Z,Monstro invisível,O Rappa,7 Vezes,189987,
+2025-05-02T16:46:39Z,Monstro invisível,O Rappa,7 Vezes,189987,https://i.scdn.co/image/ab67616d00001e02ed295f9029af12f98b7abb1a
 2025-05-02T16:51:35Z,Casinha,Armandinho,Casinha,235906,
 2025-05-02T16:55:50Z,Na Positiva,Natiruts,Índigo Cristal,258166,
 2025-05-02T17:06:00Z,Deixa o Menino Jogar - Ao Vivo,Natiruts,Natiruts Acústico no Rio de Janeiro (Ao Vivo),276746,https://i.scdn.co/image/ab67616d00001e02f0b26efb4f60c433c7915d07
@@ -43848,7 +43848,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2025-10-08T08:12:47Z,Lembranças,Maneva,Teu Chão,175171,
 2025-10-08T12:03:08Z,Nunca É Tarde - Acústico,Cidade Verde Sounds,Acústico,248935,
 2025-10-08T12:09:13Z,Minha alma (A paz que eu não quero),O Rappa,Lado B Lado A,357250,
-2025-10-08T12:13:53Z,Monstro invisível,O Rappa,7 Vezes,280547,
+2025-10-08T12:13:53Z,Monstro invisível,O Rappa,7 Vezes,280547,https://i.scdn.co/image/ab67616d00001e02ed295f9029af12f98b7abb1a
 2025-10-08T12:17:42Z,Asas,Maskavo,Asas,228733,
 2025-10-08T12:21:55Z,Reviso Meus Planos - Ao Vivo Em São Paulo,Maneva,Ao Vivo Em São Paulo,252353,
 2025-10-08T16:08:19Z,Sol do Meu Amanhecer,Natiruts,Índigo Cristal,249521,https://i.scdn.co/image/ab67616d00001e028127ee976a8ecd57295a7a15
@@ -48611,7 +48611,7 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-03-05T11:26:19Z,Eu Amo Você,Tim Maia,Tim Maia 1970,247758,
 2026-03-05T11:31:55Z,Clandestino - Live,Tihuana,Tropa De Elite Ao Vivo,334933,https://i.scdn.co/image/ab67616d00001e020b8134fc98e11b25db554a83
 2026-03-05T11:34:55Z,Ela Me Faz,Rael,Ainda Bem Que Eu Segui as Batidas do Meu Coração,179093,
-2026-03-05T11:39:36Z,Monstro invisível,O Rappa,7 Vezes,280547,
+2026-03-05T11:39:36Z,Monstro invisível,O Rappa,7 Vezes,280547,https://i.scdn.co/image/ab67616d00001e02ed295f9029af12f98b7abb1a
 2026-03-05T11:43:50Z,Liberdade Pra Dentro da Cabeça - Ao Vivo,Natiruts,Natiruts Acústico no Rio de Janeiro (Ao Vivo),253467,
 2026-03-05T11:45:22Z,Moving Stones,SOJA,Poetry In Motion,91091,
 2026-03-05T11:49:02Z,For Those About to Rock (We Salute You),AC/DC,For Those About to Rock (We Salute You),184320,
@@ -62160,3 +62160,5 @@ played_at,musica,artista,album,duracao_ms,capa_url
 2026-12-17T21:22:05.300Z,Clandestino - Live,"Tihuana, Laércio da Costa",Tropa De Elite Ao Vivo,334933,https://i.scdn.co/image/ab67616d00001e020b8134fc98e11b25db554a83
 2026-12-17T21:25:26.604Z,O Destino Não Quis,Maneva,#Somosmaneva,200788,https://i.scdn.co/image/ab67616d00001e022ffe17dc81e367d08b213d7c
 2026-12-17T21:28:56.401Z,Analua,Armandinho,Armandinho Ao Vivo,209320,https://i.scdn.co/image/ab67616d00001e02b728d5c9789e7e638a55e36b
+2026-12-17T21:32:24.356Z,Monstro invisível,O Rappa,7 Vezes,280546,https://i.scdn.co/image/ab67616d00001e02ed295f9029af12f98b7abb1a
+2026-12-18T02:05:17.803Z,Monstro invisível,O Rappa,7 Vezes,280546,https://i.scdn.co/image/ab67616d00001e02ed295f9029af12f98b7abb1a
